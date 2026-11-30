@@ -1,4 +1,4 @@
-# Eugene Chernushevich - Digital Delivery & Operations Leader
+# Eugene Chernushevich - Senior Project Manager & Delivery Lead
 
 Personal portfolio and digital hub published at [https://eugene-chernushevich.github.io/](https://eugene-chernushevich.github.io/).
 
