@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light" />
     <meta name="theme-color" content="#3e4933" />
-    <link rel="icon" href="data:," />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <title>Yujin &amp; Yumeko — домашняя кухня, рационы и моти в Минске</title>
     <meta name="description" content="Домашняя семейная кухня в Минске: рационы на 3 и 7 дней, моти, вагаси, торты и выпечка под заказ. Меню, ограничения, цену и дату согласуем заранее." />
     <link rel="canonical" href="https://eugene-chernushevich.github.io/yujin-yumeko/" />
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
     <meta property="og:url" content="https://eugene-chernushevich.github.io/yujin-yumeko/" />
     <meta property="og:title" content="Yujin &amp; Yumeko — домашняя кухня, рационы и моти в Минске" />
     <meta property="og:description" content="Домашняя семейная кухня в Минске: рационы, моти, вагаси, торты и выпечка под заказ. Состав и цену согласуем до предоплаты." />
@@ -97,7 +98,7 @@
       .skip-link:focus { transform: translateY(0); }
       .cover .btn.ghost { color: #fffaf0; border-color: rgba(255,255,255,.5); background: transparent; }
       .cover .btn.ghost:hover { background: rgba(255,255,255,.12); color: #fff; }
-      .btn.mini { min-height: 42px; padding: 9px 15px; font-size: 13px; }
+      .btn.mini { min-height: 44px; padding: 9px 15px; font-size: 13px; }
       button.btn { font-family: inherit; cursor: pointer; }
       .cover-note { margin: 15px 0 0; color: rgba(255,250,240,.72); font-size: 13px; }
       .cover-plate { margin: 0; padding: 9px; background: #f8edda; border-radius: 20px; transform: rotate(1deg); box-shadow: 0 20px 45px rgba(0,0,0,.22); }
@@ -161,6 +162,7 @@
       .price-details > summary { display: grid; grid-template-columns: minmax(0,1fr) auto; grid-template-rows: auto auto; align-items: center; gap: 2px 10px; min-height: 52px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 10px; font-size: 14px; }
       .price-summary-count { grid-column: 1; grid-row: 1; }
       .price-summary-example { grid-column: 1; grid-row: 2; color: #535348; font-size: 12px; font-weight: 500; line-height: 1.35; }
+      .price-clarifier { margin: -5px 0 14px; color: var(--muted); font-size: 14px; }
       .price-details > summary::after { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin-left: 0; }
       .price-details[open] > summary { border-radius: 10px 10px 0 0; }
       .price-details .prices { margin: 0; padding: 0 13px; border: 1px solid var(--line); border-top: 0; background: var(--card); }
@@ -197,9 +199,9 @@
       .contact-strip-inner { display: grid; grid-template-columns: minmax(210px,.9fr) 1.4fr; gap: 8px 20px; align-items: center; padding: 15px 18px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255,253,248,.78); }
       .contact-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 3px 12px; }
       .contact-heading h2 { flex: 1 1 180px; margin: 0; font: 600 21px/1.1 var(--serif); }
-      .contact-number { color: var(--ink); font-size: 14px; font-weight: 800; white-space: nowrap; }
-      .contact-actions { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 7px; }
-      .contact-action { display: flex; align-items: center; justify-content: center; min-height: 43px; padding: 8px 9px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font-size: 12px; font-weight: 700; text-decoration: none; }
+      .contact-number { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-size: 14px; font-weight: 800; white-space: nowrap; }
+      .contact-actions { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 7px; }
+      .contact-action { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 9px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font-size: 12px; font-weight: 700; text-decoration: none; }
       .contact-action:hover { border-color: var(--tomato); color: var(--tomato-dark); }
       .contact-note { grid-column: 2; margin: 0; color: var(--muted); font-size: 11px; }
       .steps { counter-reset: step; display: grid; grid-template-columns: repeat(auto-fit,minmax(185px,1fr)); gap: 12px; margin: 20px 0; }
@@ -207,9 +209,6 @@
       .step h3 { margin: 0 0 6px; font: 700 16px/1.35 var(--sans); }
       .step p { margin: 0 0 8px; color: var(--muted); font-size: 13px; line-height: 1.5; }
       .step .button-row { margin-top: 12px; }
-      .part-head { padding-top: 55px; text-align: center; }
-      .part-head .p-kicker { margin: 0 0 4px; color: var(--olive); font: italic 600 22px var(--serif); }
-      .part-head p.p-sub { max-width: 40em; margin: 8px auto 0; color: var(--muted); }
       section.app .sec-num { color: #52646b; background: var(--blue); }
       .anketa { margin: 0; padding-left: 1.4em; }
       .anketa li { margin-bottom: 10px; }
@@ -221,7 +220,7 @@
       .back-toc a::before { content: "↑ "; }
       .float-nav { position: fixed; z-index: 50; left: 50%; bottom: calc(12px + env(safe-area-inset-bottom,0px)); display: flex; gap: 7px; width: max-content; max-width: calc(100% - 24px); padding: 5px; border: 1px solid rgba(41,43,34,.1); border-radius: 999px; background: rgba(255,253,248,.94); box-shadow: 0 8px 35px rgba(29,31,24,.18); transform: translateX(-50%); backdrop-filter: blur(12px); transition: opacity .2s ease, transform .2s ease; }
       .float-nav.is-hidden { opacity: 0; pointer-events: none; transform: translate(-50%, calc(100% + 24px)); }
-      .float-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 8px 17px; border-radius: 999px; color: var(--olive); font-size: 12px; font-weight: 800; text-decoration: none; white-space: nowrap; }
+      .float-nav a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 17px; border-radius: 999px; color: var(--olive); font-size: 12px; font-weight: 800; text-decoration: none; white-space: nowrap; }
       .float-nav a:first-child { background: var(--tomato); color: white; }
       .float-nav a:hover { background: var(--blush); }
       .float-nav a:first-child:hover { background: var(--tomato-dark); }
@@ -275,7 +274,7 @@
         .contact-strip-inner { padding: 13px; gap: 9px; }
         .contact-heading { display: block; }
         .contact-heading h2 { margin-bottom: 3px; }
-        .contact-actions { grid-template-columns: repeat(2,minmax(0,1fr)); }
+        .contact-actions { grid-template-columns: repeat(3,minmax(0,1fr)); }
         .contact-note { font-size: 11px; }
         .cols, .with-img, .with-img.rev { grid-template-columns: 1fr; gap: 8px; }
         .with-img.rev .side-img { order: 2; }
@@ -304,6 +303,7 @@
         *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
       }
     </style>
+    <noscript><style>.float-nav.is-hidden { opacity: 1; pointer-events: auto; transform: translateX(-50%); }</style></noscript>
   </head>
   <body id="top">
     <a class="skip-link" href="#main-content">К основному содержанию</a>
@@ -403,10 +403,9 @@
       <div class="wrap contact-strip-inner">
         <div class="contact-heading">
           <h2 id="contacts-title">Обсудить заказ</h2>
-          <a class="contact-number" href="tel:+375445732529">+375 44 573-25-29</a>
+          <a class="contact-number" href="tel:+375445732529" aria-label="Позвонить по номеру +375 44 573-25-29">+375 44 573-25-29</a>
         </div>
-        <div class="contact-actions" aria-label="Позвонить или написать по номеру телефона">
-          <a class="contact-action" href="tel:+375445732529">Позвонить</a>
+        <div class="contact-actions" aria-label="Написать в мессенджер">
           <a class="contact-action" href="https://wa.me/375445732529" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           <a class="contact-action" href="viber://chat?number=%2B375445732529">Viber</a>
           <a class="contact-action" href="https://t.me/+375445732529" target="_blank" rel="noopener noreferrer">Telegram</a>
@@ -491,7 +490,7 @@
 
             <p>Хотите рыбу почаще или ингредиенты подороже? Сразу пересчитаем заказ и назовём цену до закупки.</p>
             <p>Контейнеры подписываем, сроки хранения указываем. Подходящие свои контейнеры тоже можно привезти.</p>
-            <div class="note"><b>В неделю берём 3-4 клиентов.</b> Это ручная работа одной мастерской. Если неделя занята - предложим следующую.</div>
+            <div class="note"><b>Для рационов принимаем 3–4 новых заказа в неделю.</b> Это ручная работа одной мастерской. Если ближайшая неделя занята, предложим следующую доступную дату.</div>
           </div>
         </div>
 
@@ -537,7 +536,7 @@
             <ul>
               <li>Для двух человек с разными ограничениями, каждому — свой состав. Недельная база: 42 основные порции (по 21 на человека) и 14 небольших порций сладкого (по 7 каждому).</li>
               <li>Пробный для двоих — 210 BYN за 3 дня: 18 основных порций всего, по 9 на человека (3 в день). Сладкого нет.</li>
-              <li>Точную цену назовём после звонка по обоим - до предоплаты.</li>
+              <li>Состав и точную цену для двоих согласуем до предоплаты.</li>
             </ul>
           </div>
         </div>
@@ -549,13 +548,12 @@
 
         <div class="cols">
           <div>
-            <h3>Детское, пожилое и мягкое меню</h3>
-            <p>Детские меню, меню для пожилых и мягкие пюре-рационы делаем с особым теплом: нежно, легко, без острых специй.</p>
-
+            <h3>Детское и мягкое меню</h3>
+            <p>По запросу готовим блюда с мягкой текстурой и без острых специй. Состав, размер порций и ограничения согласуем заранее; лечебные рационы не назначаем.</p>
           </div>
           <div>
-            <h3>Диеты по назначению врача</h3>
-            <p>Обсуждаем меню по столам Певзнера, при диабете, низком FODMAP, кето и мягком питании. До предоплаты сверим назначение врача и подтвердим, какие условия можем выполнить; КБЖУ не рассчитываем.</p>
+            <h3>Если есть рекомендации врача</h3>
+            <p>Напишите, какие ограничения важно учесть. Мы не составляем лечебные диеты и не рассчитываем КБЖУ; до предоплаты честно скажем, что сможем приготовить.</p>
           </div>
         </div>
               <p class="back-toc"><a href="#soderzhanie">К содержанию</a></p>
@@ -605,7 +603,7 @@
             <details class="price-details"><summary><span class="price-summary-count">Показать цены · 6 позиций</span><span class="price-summary-example">Например: Кимчи — 18 BYN</span></summary><div class="prices">
               <div class="price-row"><span class="what">Кимчи<small>500 г. Квашеные овощи по-корейски, яркие и живые. Остроту уточняем при заказе</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
               <div class="price-row"><span class="what">Комбуча<small>за литр. Живой чайный напиток: кисло-сладкий, лёгкий, освежающий</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
-              <div class="price-row"><span class="what">Темпе<small>Плотный брикет ферментированной сои: ореховый, сытный, хорош жареным</small></span><span class="dots"></span><span class="sum">от <em>12 BYN</em></span></div>
+              <div class="price-row"><span class="what">Темпе<small>Плотный брикет ферментированной сои: ореховый, сытный, хорош жареным. Вес брикета и точную цену подтвердим при заказе</small></span><span class="dots"></span><span class="sum">от <em>12 BYN</em></span></div>
               <div class="price-row"><span class="what">Хумус<small>200 г. Нежная паста из нута с кунжутом и лимоном - мягкая, ореховая</small></span><span class="dots"></span><span class="sum"><em>9 BYN</em></span></div>
               <div class="price-row"><span class="what">Паштеты<small>200 г. Домашние, из птицы и печени: нежные, с чистым вкусом</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
               <div class="price-row"><span class="what">Домашняя колбаса<small>за килограмм. Из птицы и говядины, только мясо и специи. Свинину не используем</small></span><span class="dots"></span><span class="sum"><em>50 BYN</em></span></div>
@@ -614,16 +612,17 @@
         </div>
 
         <h3>Цены: разовые блюда</h3>
+        <p class="price-clarifier">Цены указаны за стандартную порцию, если рядом не указаны вес, штуки или формат набора.</p>
         <div class="cols">
           <div>
             <details class="price-details"><summary><span class="price-summary-count">Показать цены · 10 позиций</span><span class="price-summary-example">Например: Гёдза — 16 BYN</span></summary><div class="prices">
               <div class="price-row"><span class="what">Гёдза<small>8 штук. Хрустящие снизу, сочные внутри - есть горячими с соусом</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
               <div class="price-row"><span class="what">Пельмени и вареники<small>порция. Лепим с нуля, тонкое тесто, много начинки. Начинки - при заказе</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
-              <div class="price-row"><span class="what">Манду и бао<small>Манду - корейские пельмени на пару или жареные. Бао - воздушные булочки с начинкой</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
+              <div class="price-row"><span class="what">Манду и бао<small>Цена за стандартную порцию. Манду - корейские пельмени на пару или жареные; бао - воздушные булочки с начинкой. Количество и начинку подтвердим при заказе</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
               <div class="price-row"><span class="what">Домашняя лапша<small>300 г. Рисовая, удон и для рамена - делаем сами; собу берём готовую</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
               <div class="price-row"><span class="what">Онигири<small>за штуку. Рисовые треугольники с начинкой в листе нори - перекус в ладонь</small></span><span class="dots"></span><span class="sum"><em>7 BYN</em></span></div>
               <div class="price-row"><span class="what">Роллы<small>8 штук. Домашние, щедрые и сытные, ближе к корейскому кимпабу</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
-              <div class="price-row"><span class="what">Суши-сет<small>32 штуки. Летняя позиция: делаем из свежей рыбы, состав - при заказе</small></span><span class="dots"></span><span class="sum">от <em>45 BYN</em></span></div>
+              <div class="price-row"><span class="what">Суши-сет<small>32 штуки. Сезонная позиция из свежей рыбы; наличие и состав уточняйте перед заказом</small></span><span class="dots"></span><span class="sum">от <em>45 BYN</em></span></div>
               <div class="price-row"><span class="what">Рамен<small>Наваристый бульон, своя лапша, яйцо и зелень - обед в одной миске</small></span><span class="dots"></span><span class="sum"><em>22 BYN</em></span></div>
               <div class="price-row"><span class="what">Удон и соба<small>Удон - в лёгком бульоне даси; соба - гречневая, с ореховым привкусом</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
               <div class="price-row"><span class="what">Мисо-суп<small>Лёгкий суп на даси с мисо, тофу и водорослями - глубокий вкус умами</small></span><span class="dots"></span><span class="sum"><em>8 BYN</em></span></div>
@@ -733,6 +732,7 @@
               <div class="price-row"><span class="what">Гречневый хлеб Soft<small>Нежный мякиш, на безлактозном молоке</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
               <div class="price-row"><span class="what">Гречневый хлеб Grain &amp; Fiber<small>Тыквенные семечки и овсяные хлопья, больше клетчатки</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
             </div></details>
+            <p>Цена указана за одну буханку; её точный вес подтвердим при заказе.</p>
             <p><strong>Classic и Grain &amp; Fiber</strong> - полностью постные, без яиц и молочных продуктов.</p>
             <p>Овсяную, гречневую и чечевичную муку мелем сами. Рисовую и нутовую покупаем готовую.</p>
             <h3>Другие виды хлеба</h3>
@@ -820,7 +820,7 @@
               <div class="price-row"><span class="what">Бенто-торт XXL<small>За один торт. Бисквит, безлактозный крем, сезонные ягоды. Срок - 1-2 дня</small></span><span class="dots"></span><span class="sum"><em>75 BYN</em></span></div>
             </div></details>
             <p>Коржи - на рисовой и гречневой муке. Сложный декор и надпись считаются отдельно.</p>
-            <p>Заказ на торт - <strong>за 2-3 дня</strong>.</p>
+            <p>Большинству тортов нужно 2–3 дня; срок для конкретного варианта указан в прайсе ниже.</p>
           </div>
           <div>
             <h3>Шоколад и конфеты</h3>
@@ -889,7 +889,7 @@
             </figure>
             <details class="price-details"><summary><span class="price-summary-count">Показать цены · 4 позиции</span><span class="price-summary-example">Например: Сикибутон — от 300 BYN</span></summary><div class="prices">
               <div class="price-row"><span class="what">Сикибутон<small>Плотный нижний матрас: спать ровно и твёрдо, как в Японии веками</small></span><span class="dots"></span><span class="sum">от <em>300 BYN</em></span></div>
-              <div class="price-row"><span class="what">Футон<small>140x200. Мягкий слой поверх: свежий, проветриваемый, настоящий японский сон</small></span><span class="dots"></span><span class="sum">от <em>450 BYN</em></span></div>
+              <div class="price-row"><span class="what">Футон<small>140 × 200 см. Мягкий слой поверх: свежий, проветриваемый, настоящий японский сон</small></span><span class="dots"></span><span class="sum">от <em>450 BYN</em></span></div>
               <div class="price-row"><span class="what">Какэбутон<small>Тёплое стёганое одеяло с отстёгивающейся нашивкой у лица</small></span><span class="dots"></span><span class="sum">от <em>250 BYN</em></span></div>
               <div class="price-row"><span class="what">Макура<small>на гречневой лузге - тихая поддержка для шеи</small></span><span class="dots"></span><span class="sum">от <em>40 BYN</em></span></div>
             </div></details>
@@ -1075,20 +1075,14 @@
 
       <hr class="divider" />
 
-      <div class="part-head">
-        <p class="p-kicker">Заказ без сюрпризов</p>
-        <h2>Как оформить заказ и что учесть</h2>
-        <p class="p-sub">Сроки, оплата, получение и ответы на частые вопросы.</p>
-      </div>
-
       <!-- ================= КАК ЗАКАЗАТЬ ================= -->
       <section id="zakaz" class="app">
         <div class="sec-head"><span class="sec-num" aria-hidden="true">10</span><h2>Как заказать</h2></div>
-        <div class="note"><b>Как всё устроено.</b> Витрина - меню того, что мы умеем: почти каждый заказ собираем под вас. Финальную цену подтверждаем до предоплаты. Цена без «от» - точная; с «от» - минимум.</div>
-        <p class="sec-intro">Заказы принимаем по телефону, в Telegram, WhatsApp и Viber. До предоплаты согласуем дату, состав, цену и получение. Самовывоз - у Комаровского рынка.</p>
-        <div class="note"><b>Под вас - любую позицию.</b> Моти с разными начинками, торт под вашу задачу, бао и пирожки с вашей начинкой, трюфели с начинкой или без. Хочется чего-то, чего нет на витрине, - напишите.</div>
-        <div class="note"><b>Цена без сюрпризов:</b> до предоплаты подтвердим состав, вес порций, упаковку и итоговую сумму.</div>
-        <div class="note">Когда заказывать: моти - минимум за день, рацион - старт примерно через сутки, торты - за 2-3 дня, пошив - по договорённости.</div>
+        <p class="sec-intro">Сроки, оплата и получение — по шагам, без скрытых условий.</p>
+        <p>Выберите позицию из меню или опишите свою идею. Заказ обсуждаем по телефону, в Telegram, WhatsApp или Viber; готовое забирают у Комаровского рынка или передают выбранным вами такси.</p>
+        <div class="note"><b>До предоплаты всё согласуем:</b> состав, дату, объём, упаковку и итоговую цену. Цена без «от» относится к стандартному варианту; «от» показывает минимальную стоимость. Дополнительные продукты и работа — только после согласования.</div>
+        <p>Можно попросить изменить начинку моти, вкус торта, начинку бао или пирожков и состав подарочного набора. Если нужного нет в каталоге, напишите — обсудим возможность и цену.</p>
+        <div class="note"><b>Сроки:</b> моти — минимум за день, старт рациона — примерно через сутки, большинству тортов нужно 2–3 дня (точный срок указан у позиции); пошив и сезонные блюда — по согласованию.</div>
         <div class="steps">
           <div class="step">
             <h3>Напишите нам</h3>
@@ -1096,8 +1090,8 @@
             <p class="button-row button-row-top-12"><a class="btn mini" href="https://wa.me/375445732529" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn mini ghost no-left-margin" href="viber://chat?number=%2B375445732529">Viber</a><a class="btn mini ghost no-left-margin" href="https://t.me/+375445732529" target="_blank" rel="noopener noreferrer">Telegram по номеру</a><a class="btn mini ghost no-left-margin" href="tel:+375445732529">Позвонить</a></p>
           </div>
           <div class="step">
-            <h3>Ответьте на анкету</h3>
-            <p>Три вопроса: что хочется, на какую дату, запреты и аллергии.</p>
+            <h3>Расскажите о заказе</h3>
+            <p>Достаточно трёх вещей: что хотите, к какой дате и какие ограничения учесть. Подробная анкета необязательна.</p>
           </div>
           <div class="step">
             <h3>Короткий звонок</h3>
@@ -1105,7 +1099,7 @@
           </div>
           <div class="step">
             <h3>Предоплата и закупка</h3>
-            <p>Внесите согласованную предоплату. Продукты закупаем накануне готовки; условия оплаты — ниже.</p>
+            <p>Размер предоплаты согласуем заранее. После её получения закупаем продукты, обычно накануне готовки.</p>
           </div>
           <div class="step">
             <h3>Готовка и получение</h3>
@@ -1113,22 +1107,17 @@
           </div>
         </div>
 
-        <div class="note"><b>Воскресенье - наш выходной:</b> не готовим, но готовое отдадим по договорённости. В будни готовим свежим, без наценок за срочность.</div>
-
         <div class="cols">
           <div>
             <h3>Предоплата</h3>
-            <p>Заказ до 50 BYN оплачивается полностью заранее; размер предоплаты для более крупных заказов согласуем отдельно. Остаток — при получении.</p>
+            <p>Заказ до 50 BYN оплачивается полностью заранее. Для большей суммы размер и способ предоплаты согласуем отдельно; остаток — при получении. Чеки магазина на продукты не предоставляем.</p>
           </div>
           <div>
             <h3>Отмена</h3>
             <p>До закупки предоплату вернём полностью. После закупки - вернём то, что не потрачено, а купленное можно забрать.</p>
-            <p>После начала готовки изменить заказ нельзя - всё важное проговариваем до предоплаты.</p>
+            <p>После начала готовки изменить заказ нельзя. Условия возможной отмены на этом этапе также согласуем до предоплаты.</p>
           </div>
         </div>
-
-        <h3>Честно о деньгах</h3>
-        <p>Итоговая цена фиксируется до предоплаты. Продукты закупаем накануне готовки после предоплаты; чеки на продукты не собираем - говорим об этом заранее.</p>
               <p class="back-toc"><a href="#soderzhanie">К содержанию</a></p>
       </section>
 
@@ -1155,17 +1144,17 @@
           <div class="body">
             <ol class="anketa">
               <li>Как к вам обращаться и как удобнее связаться?</li>
-              <li>Что заказываете: еду, сладости, пошив? <span>Пошив - к вопросу 10.</span></li>
-              <li>На сколько человек и на сколько дней?</li>
+              <li>Что заказываете: еду, сладости, пошив? <span>Если пошив — ответьте также на вопрос 10.</span></li>
+              <li>Для еды: на сколько человек и дней?</li>
               <li>Что вам нельзя? Это вкус или подтверждённая аллергия?</li>
-              <li>Есть назначение врача или диета по столу? Пришлите фото.</li>
+              <li>Есть рекомендации врача по питанию? Напишите, какие ограничения важно учесть; медицинские документы присылать не нужно.</li>
               <li>Есть аллергия с сильной реакцией - даже на следы продукта?</li>
               <li>Нужна говядина или хватит птицы? <span>Свинину не готовим никогда.</span></li>
               <li>Вместо белого сахара используем стевию — подходит? Острое: можно, нельзя, в меру?</li>
               <li>Как забирать: самовывоз у Комаровского рынка, свои контейнеры? Заморозка - нормально?</li>
-              <li>Для пошива: что шьём, ваш рост, ткань есть или покупаем мы, к какой дате?</li>
+              <li>Для пошива: что шьём, ваш рост, ткань есть или ищем мы?</li>
               <li>На какую дату рассчитываете? <span>И запасной вариант дня.</span></li>
-              <li>Предоплата идёт на продукты; меню собираем мы; чеки на продукты не собираем. Подходит?</li>
+              <li>Предоплата идёт на продукты, меню собираем мы. Чеки магазина на продукты не предоставляем — вам подходит?</li>
             </ol>
             <p class="thanks-extra-top"><strong>Спасибо!</strong> Созвонимся на 10-15 минут, назовём цену и подтвердим дату - всё до предоплаты.</p>
           </div>
@@ -1254,9 +1243,15 @@
         var obs = new IntersectionObserver(function (entries) {
           entries.forEach(function (e) {
             if (e.isIntersecting) {
-              links.forEach(function (a) { a.classList.remove('active'); });
+              links.forEach(function (a) {
+                a.classList.remove('active');
+                a.removeAttribute('aria-current');
+              });
               var link = map[e.target.id];
-              if (link) link.classList.add('active');
+              if (link) {
+                link.classList.add('active');
+                link.setAttribute('aria-current', 'location');
+              }
             }
           });
         }, { rootMargin: '-30% 0px -60% 0px' });
