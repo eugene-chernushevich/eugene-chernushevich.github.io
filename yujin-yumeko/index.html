@@ -9,6 +9,8 @@
     <title>Yujin &amp; Yumeko — домашняя кухня, рационы и моти в Минске</title>
     <meta name="description" content="Домашняя семейная кухня в Минске: рационы на 3 и 7 дней, моти, вагаси, торты и выпечка под заказ. Меню, ограничения, цену и дату согласуем заранее." />
     <link rel="canonical" href="https://eugene-chernushevich.github.io/yujin-yumeko/" />
+    <link rel="alternate" hreflang="ru" href="https://eugene-chernushevich.github.io/yujin-yumeko/" />
+    <link rel="alternate" hreflang="en" href="https://eugene-chernushevich.github.io/yujin-yumeko/en/" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:url" content="https://eugene-chernushevich.github.io/yujin-yumeko/" />
@@ -77,6 +79,10 @@
       p { margin: 0 0 14px; }
       h1, h2, h3, h4 { text-wrap: balance; }
       .cover { padding: 26px 0 24px; }
+      .lang-switch { display: flex; justify-content: flex-end; gap: 6px; margin: 0 0 13px; }
+      .lang-switch a, .lang-switch span { min-width: 44px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; padding: 7px 12px; border: 1px solid rgba(255,250,240,.32); border-radius: 999px; color: #fffaf0; font: 700 12px/1 var(--sans); letter-spacing: .06em; text-decoration: none; }
+      .lang-switch a:hover, .lang-switch a:focus-visible { background: rgba(255,250,240,.16); color: #fff; }
+      .lang-switch [aria-current="page"] { color: var(--olive); background: #f4c77e; border-color: #f4c77e; }
       .cover-sheet { position: relative; overflow: hidden; padding: clamp(25px, 5vw, 68px); border-radius: 28px; color: #fffaf0; background: var(--olive); box-shadow: var(--shadow); text-align: left; }
       .cover-sheet::after { content: ""; position: absolute; width: 360px; height: 360px; right: -160px; top: -225px; border: 1px solid rgba(255,255,255,.13); border-radius: 50%; box-shadow: 0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025); pointer-events: none; }
       .cover-main { position: relative; z-index: 1; display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(28px, 5vw, 70px); align-items: center; }
@@ -310,6 +316,7 @@
     <header class="cover">
       <div class="wrap">
                 <div class="cover-sheet">
+          <nav class="lang-switch" aria-label="Язык сайта"><span lang="ru" aria-current="page">RU</span><a href="en/" lang="en" hreflang="en">EN</a></nav>
           <div class="cover-main">
             <div class="cover-copy">
               <p class="cover-orn">УМАМИ · МИНСК</p>
