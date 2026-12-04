@@ -39,7 +39,7 @@
             { "@type": "Question", "name": "Вы считаете калории и КБЖУ?", "acceptedAnswer": { "@type": "Answer", "text": "Калории и КБЖУ не рассчитываем, медицинских рекомендаций не даём. Назначение врача заранее обсудим и до предоплаты подтвердим, какие условия можем выполнить." } },
             { "@type": "Question", "name": "У меня аллергия. Вы возьмётесь?", "acceptedAnswer": { "@type": "Answer", "text": "Напишите об аллергии до заказа. Кухня домашняя: при тяжёлой целиакии в обострении и высокой чувствительности к следам орехов заказы не принимаем. Состав обсудим заранее." } },
             { "@type": "Question", "name": "Можно ли заказать на воскресенье?", "acceptedAnswer": { "@type": "Answer", "text": "Воскресенье — выходной: не готовим, но готовое отдадим по договорённости." } },
-            { "@type": "Question", "name": "Вы готовите свинину, если очень попросить?", "acceptedAnswer": { "@type": "Answer", "text": "Нет, никогда. Свинину не используем. Работаем с птицей и говядиной; продукты подбираем халяльные." } },
+            { "@type": "Question", "name": "Вы готовите свинину, если очень попросить?", "acceptedAnswer": { "@type": "Answer", "text": "Нет. Свинину не используем ни в каком виде, включая желатин. Готовим из птицы и говядины. Если важно соблюдение халяльных требований, скажите об этом заранее: отдельно согласуем, что можем подтвердить по конкретным продуктам." } },
             { "@type": "Question", "name": "Есть ли доставка?", "acceptedAnswer": { "@type": "Answer", "text": "Своей доставки нет: самовывоз у Комаровского рынка или такси, которое заказываете вы." } }
           ]
         }
@@ -93,6 +93,8 @@
       .cover .btn:hover { background: #ffdda2; border-color: #ffdda2; color: #292b22; }
       .btn.ghost { margin: 0; color: var(--tomato-dark); border-color: var(--line); background: transparent; }
       .btn.ghost:hover { background: var(--blush); color: var(--tomato-dark); }
+      .skip-link { position: fixed; z-index: 100; top: 10px; left: 10px; padding: 10px 14px; border: 2px solid var(--tomato); border-radius: 10px; background: var(--card); color: var(--ink); font-weight: 700; text-decoration: none; transform: translateY(-160%); }
+      .skip-link:focus { transform: translateY(0); }
       .cover .btn.ghost { color: #fffaf0; border-color: rgba(255,255,255,.5); background: transparent; }
       .cover .btn.ghost:hover { background: rgba(255,255,255,.12); color: #fff; }
       .btn.mini { min-height: 42px; padding: 9px 15px; font-size: 13px; }
@@ -289,6 +291,7 @@
     </style>
   </head>
   <body id="top">
+    <a class="skip-link" href="#main-content">К основному содержанию</a>
     <header class="cover">
       <div class="wrap">
                 <div class="cover-sheet">
@@ -378,7 +381,7 @@
         <details class="toc-details">
           <summary>Открыть все 12 разделов</summary>
           <ol class="toc-list">
-          <li><a href="#baza"><span class="t-num">一</span><span class="t-main"><span class="t-name">Наша база - честно и сразу</span><span class="t-note">Что мы не используем и как устроена кухня</span></span></a></li>
+          <li><a href="#baza"><span class="t-num">一</span><span class="t-main"><span class="t-name">Что важно знать перед заказом</span><span class="t-note">Что мы не используем и как устроена кухня</span></span></a></li>
           <li><a href="#racion"><span class="t-num">二</span><span class="t-main"><span class="t-name">Домашние рационы на 3 и 7 дней</span><span class="t-note">Четыре формата рационов и цены - главный продукт мастерской</span></span></a></li>
           <li><a href="#kuhnya"><span class="t-num">三</span><span class="t-main"><span class="t-name">Кухня: что умеет наша мастерская</span><span class="t-note">Японская и корейская кухня; индийские и китайские блюда - по запросу</span></span></a></li>
           <li><a href="#vagasi"><span class="t-num">四</span><span class="t-main"><span class="t-name">Вагаси и моти</span><span class="t-note">Моти XXL, дораяки, тайяки и сеты от 4 штук</span></span></a></li>
@@ -388,7 +391,7 @@
           <li><a href="#remesla"><span class="t-num">八</span><span class="t-main"><span class="t-name">Ремёсла и мелкая ручная работа</span><span class="t-note">Вышивка сасико, куклы, свечи, мыло и бумага ручной работы</span></span></a></li>
           <li><a href="#podarki"><span class="t-num">九</span><span class="t-main"><span class="t-name">Подарочные наборы и культурная программа</span><span class="t-note">Наборы от 1 штуки, культурный показ традиции и готовые изделия</span></span></a></li>
         </ol>
-        <p class="toc-part">Приложение - практическая часть</p>
+        <p class="toc-part">Заказ и ответы на вопросы</p>
         <ol class="toc-list">
           <li><a href="#zakaz"><span class="t-num">十</span><span class="t-main"><span class="t-name">Как заказать</span><span class="t-note">Пять шагов, предоплата и правила отмены</span></span></a></li>
           <li><a href="#anketa"><span class="t-num">十一</span><span class="t-main"><span class="t-name">Сначала просто напишите или позвоните</span><span class="t-note">Три вопроса на входе, подробная анкета - по желанию</span></span></a></li>
@@ -398,11 +401,11 @@
       </div>
     </section>
 
-    <main class="wrap">
+    <main class="wrap" id="main-content">
 
       <!-- ================= БАЗА ================= -->
       <section id="baza">
-        <div class="sec-head"><span class="sec-num">一</span><h2>Наша база - честно и сразу</h2></div>
+        <div class="sec-head"><span class="sec-num">一</span><h2>Что важно знать перед заказом</h2></div>
         <p class="sec-intro">Небольшая семейная кухня, где каждое блюдо проходит через наши руки. Готовим из свежих продуктов; состав, ограничения и цену согласуем заранее.</p>
         <figure class="plate chapter-plate">
           <img src="assets/board-base.webp" alt="Акварельная иллюстрация: миски с гречневой крупой и мукой, бутылка масла, яйца и горшочек со стевией на деревянном столе" width="1400" height="933" loading="lazy" />
@@ -442,8 +445,8 @@
           <img class="side-img" src="assets/board-ration.webp" alt="Акварельная иллюстрация: недельный рацион в стеклянных контейнерах - суп, котлеты с гречкой, свежий салат и десерт с ягодами" width="1400" height="933" loading="lazy" />
           <div>
             <p class="sec-intro intro-tight">Три готовые основные порции в день на человека: суп, горячее с гарниром и салат. В недельной базе — ещё одна небольшая сладость на каждый день.</p>
-            <p>Состав меню подбираем под ваши вкусы и ограничения. Ниже — точные объёмы каждого формата и цены.</p>
-            <p>Особенно любят паровые котлеты из курицы и индейки: мягкие, сочные, с лёгким домашним вкусом.</p>
+            <p>Состав меню подбираем под ваши вкусы и ограничения. Ниже — состав каждого формата и цены.</p>
+            <p>Паровые котлеты из курицы и индейки — мягкий вариант горячего в домашнем меню.</p>
 
             <p>Хотите рыбу почаще или ингредиенты подороже? Сразу пересчитаем заказ и назовём цену до закупки.</p>
             <p>Контейнеры подписываем, сроки хранения указываем. Подходящие свои контейнеры тоже можно привезти.</p>
@@ -511,7 +514,7 @@
           </div>
           <div>
             <h3>Диеты по назначению врача</h3>
-            <p>Обсуждаем меню по столам Певзнера, при диабете, низком FODMAP, кето и мягком питании. Опыт мастерской — 7 лет. До предоплаты сверим назначение врача и подтвердим, какие условия можем выполнить; КБЖУ не рассчитываем.</p>
+            <p>Обсуждаем меню по столам Певзнера, при диабете, низком FODMAP, кето и мягком питании. До предоплаты сверим назначение врача и подтвердим, какие условия можем выполнить; КБЖУ не рассчитываем.</p>
           </div>
         </div>
               <p class="back-toc"><a href="#soderzhanie">К содержанию</a></p>
@@ -527,7 +530,7 @@
         <figure class="plate chapter-plate">
           <img src="assets/kitchen.webp" alt="Акварельная иллюстрация: миска рамена, тарелка гёдза, онигири и мисо-суп в керамической посуде" width="1400" height="933" loading="lazy" />
         </figure>
-        <p>Всё делаем сами и с нуля: ферментируем натто, готовим йогурты и кефир без лактозы, квас, соленья и маринады; муку - овсяную, гречневую и чечевичную - мелем сами. Рыбу и морепродукты готовим охотно, дорогие виды согласуем до закупки.</p>
+        <p>Многое готовим сами: ферментируем натто, делаем йогурты и кефир без лактозы, квас, соленья и маринады; овсяную, гречневую и чечевичную муку мелем сами. Собу, мисо-пасту и соевый соус покупаем готовыми. Рыбу и морепродукты готовим охотно, дорогие виды согласуем до закупки.</p>
         <p>Кроме меню в списке, по запросу готовим японское карри, инари, тайское карри на кокосе, свежую пасту, а также индийские и китайские блюда. Можно обсудить остроту и вегетарианский состав; меню и цену подтвердим заранее.</p>
 
         <div class="cols">
@@ -545,7 +548,7 @@
             </figure>
           </div>
         </div>
-        <div class="note matcha"><b>Домашнее, а не покупное.</b> Ветчина, паштеты и колбаса - свои, домашние. Мисо-пасту и соевый соус покупаем японские.</div>
+        <div class="note matcha"><b>Домашнее приготовление.</b> Ветчину, паштеты и колбасу готовим сами.</div>
 
         <h3>Цены: заготовки и основы</h3>
         <div class="cols">
@@ -631,7 +634,7 @@
           <div>
             <h3>Моти XXL</h3>
             <p>Моти - мягкие, тягучие пирожные из рисового теста с начинкой. Текстура особая, японская - проще один раз попробовать.</p>
-            <p>Большие, <strong>80-90 граммов</strong>. Тесто - своё, на стевии. Сет - <strong>4 штуки одного вкуса</strong> или ассорти; заказ минимум за день.</p>
+            <p>Крупные моти с собственным тестом на стевии. Сет - <strong>4 штуки одного вкуса</strong> или ассорти; заказ минимум за день.</p>
             <details class="price-details"><summary>Показать цены · 6 позиций</summary><div class="prices">
               <div class="price-row"><span class="what">Аутентичные японские и азиатские вкусы<small>10 BYN за штуку, сет из 4 штук - 40 BYN. Адзуки, батат, вьетнамский кофе</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
               <div class="price-row"><span class="what">Сливочно-ягодные<small>11 BYN за штуку, сет из 4 штук - 44 BYN. Безлактозный крем, свежие ягоды и фрукты</small></span><span class="dots"></span><span class="sum"><em>11 BYN</em></span></div>
@@ -664,8 +667,8 @@
               <div class="price-row"><span class="what">Анмицу<small>Желе, анко, фрукты по сезону и тёмный сироп - лёгкий десерт жаркого дня</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
               <div class="price-row"><span class="what">Сезонные фигурные вагаси<small>за штуку. Форма, цвет и начинка меняются с сезоном - спрашивайте, что есть сейчас</small></span><span class="dots"></span><span class="sum">от <em>8 BYN</em></span></div>
               <div class="price-row"><span class="what">Дегустационный сет вагаси<small>По 4 штуки каждого вкуса, что есть сейчас - попробовать всё сразу</small></span><span class="dots"></span><span class="sum">от <em>20 BYN</em></span></div>
-              <div class="price-row"><span class="what">Ёкан Kuro<small>классический, с пастой адзуки; брусок около 200 г. Плотное желе к горькому чаю</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
-              <div class="price-row"><span class="what">Ёкан Ringo<small>яблочный; брусок около 200 г, на агар-агаре</small></span><span class="dots"></span><span class="sum"><em>13 BYN</em></span></div>
+              <div class="price-row"><span class="what">Ёкан Kuro<small>классический, с пастой адзуки. Плотное желе к горькому чаю</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
+              <div class="price-row"><span class="what">Ёкан Ringo<small>яблочный, на агар-агаре</small></span><span class="dots"></span><span class="sum"><em>13 BYN</em></span></div>
             </div></details>
             <p>Финальную цену называем до предоплаты.</p>
           </div>
@@ -685,23 +688,23 @@
             <h3>Гречневый хлеб - наш главный</h3>
             <p>Он делается <strong>не из муки</strong>: цельная гречка замачивается на 10-12 часов и измельчается с дрожжами, солью и каплей масла. Аромат - как до промышленных мельниц.</p>
             <details class="price-details"><summary>Показать цены · 3 позиции</summary><div class="prices">
-              <div class="price-row"><span class="what">Гречневый хлеб Classic<small>буханка около 500 г. Из цельной замоченной гречки: плотный, ароматный, постный</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
-              <div class="price-row"><span class="what">Гречневый хлеб Soft<small>буханка около 500 г. Нежный мякиш, на безлактозном молоке</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
-              <div class="price-row"><span class="what">Гречневый хлеб Grain &amp; Fiber<small>буханка около 500 г. Тыквенные семечки и овсяные хлопья, больше клетчатки</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
+              <div class="price-row"><span class="what">Гречневый хлеб Classic<small>Из цельной замоченной гречки: плотный, ароматный, постный</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
+              <div class="price-row"><span class="what">Гречневый хлеб Soft<small>Нежный мякиш, на безлактозном молоке</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
+              <div class="price-row"><span class="what">Гречневый хлеб Grain &amp; Fiber<small>Тыквенные семечки и овсяные хлопья, больше клетчатки</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
             </div></details>
             <p><strong>Classic и Grain &amp; Fiber</strong> - полностью постные, без яиц и молочных продуктов.</p>
             <p>Овсяную, гречневую и чечевичную муку мелем сами. Рисовую и нутовую покупаем готовую.</p>
-            <h3>Другие хлеба - без глютена</h3>
+            <h3>Другие виды хлеба</h3>
             <ul class="tight">
-              <li><strong>Чечевичный</strong> - плотный, сытный, любимый в нашей семье.</li>
+              <li><strong>Чечевичный</strong> - плотный и сытный, с выраженным вкусом чечевицы.</li>
               <li><strong>Рисовый</strong> и <strong>овсяно-гречневый</strong> - на смесях муки, где основа - гречневая.</li>
             </ul>
             <details class="price-details"><summary>Показать цены · 5 позиций</summary><div class="prices">
               <div class="price-row"><span class="what">Чечевичный хлеб<small>Плотный и сытный, с глубоким ореховым вкусом чечевицы</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
               <div class="price-row"><span class="what">Рисовый хлеб<small>Нежный, слегка клейкий, мягкий вкус - хорош к супу и сладким намазкам</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
               <div class="price-row"><span class="what">Овсяно-гречневый хлеб<small>Повседневный: овёс смягчает вкус, гречка даёт аромат и плотность</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
-              <div class="price-row"><span class="what">Ржаной хлеб<small>буханка 600-900 г. Плотный, ароматный, с кислинкой. Позиция с глютеном, по запросу</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
-              <div class="price-row"><span class="what">Цельнозерновой хлеб<small>буханка 600-900 г. Тяжёлый, зерновой, очень сытный. Позиция с глютеном, по запросу</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
+              <div class="price-row"><span class="what">Ржаной хлеб<small>Плотный, ароматный, с кислинкой. Содержит глютен; готовим по запросу</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
+              <div class="price-row"><span class="what">Цельнозерновой хлеб<small>Тяжёлый, зерновой, очень сытный. Содержит глютен; готовим по запросу</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
             </div></details>
             <p><strong>Для тех, кому глютен можно:</strong> ржаной и цельнозерновой хлеб и блины на обычном молоке - по запросу, вне нашей базы.</p>
             <div class="note"><b>Чего здесь нет:</b> нутовый хлеб и хлеб на закваске мы не делаем.</div>
@@ -732,7 +735,7 @@
         </div></details>
         <h3>Пирожки и японская выпечка</h3>
         <ul class="tight">
-          <li><strong>Пирожки с птицей</strong> - с курицей или индейкой и марокканскими специями; те самые, что клиенты заказывают повторно.</li>
+          <li><strong>Пирожки с птицей</strong> - с курицей или индейкой, луком и марокканскими специями.</li>
           <li><strong>Японская выпечка</strong> - по запросу: мелонпан, анпан, японский молочный хлеб.</li>
         </ul>
         <details class="price-details"><summary>Показать цены · 4 позиции</summary><div class="prices">
@@ -773,7 +776,7 @@
               <div class="price-row"><span class="what">Фруктовый заливной торт<small>за килограмм. Свежие фрукты и ягоды в прозрачном желе. Срок - 2-3 дня</small></span><span class="dots"></span><span class="sum"><em>95 BYN</em></span></div>
               <div class="price-row"><span class="what">Моти-торт<small>за килограмм. Торт покрыт тонким тянущимся моти-тестом. Срок - 2-3 дня</small></span><span class="dots"></span><span class="sum"><em>100 BYN</em></span></div>
               <div class="price-row"><span class="what">Арт-торт «Остров»<small>за килограмм. Шоколадные скалы, мусс, желейная лагуна. Срок - 3-4 дня</small></span><span class="dots"></span><span class="sum"><em>125 BYN</em></span></div>
-              <div class="price-row"><span class="what">Бенто-торт XXL<small>850-900 г, за один торт. Бисквит, безлактозный крем, сезонные ягоды. Срок - 1-2 дня</small></span><span class="dots"></span><span class="sum"><em>75 BYN</em></span></div>
+              <div class="price-row"><span class="what">Бенто-торт XXL<small>За один торт. Бисквит, безлактозный крем, сезонные ягоды. Срок - 1-2 дня</small></span><span class="dots"></span><span class="sum"><em>75 BYN</em></span></div>
             </div></details>
             <p>Коржи - на рисовой и гречневой муке. Сложный декор и надпись считаются отдельно.</p>
             <p>Заказ на торт - <strong>за 2-3 дня</strong>.</p>
@@ -909,16 +912,16 @@
             <h3>Свечи</h3>
             <p><strong>В банках и столбики</strong> — из натуральных восков, с натуральными ароматами на выбор. Для вечернего света и тихих ужинов; фигурных свечей не делаем.</p>
             <details class="price-details"><summary>Показать цены · 4 позиции</summary><div class="prices">
-              <div class="price-row"><span class="what">Свеча соевая, 60 мл<small>Маленькая, в банке - на один уютный вечер или в подарок</small></span><span class="dots"></span><span class="sum"><em>20 BYN</em></span></div>
-              <div class="price-row"><span class="what">Свеча соевая, 120 мл<small>Средняя - на несколько вечеров; натуральный соевый воск, ровное горение</small></span><span class="dots"></span><span class="sum"><em>25 BYN</em></span></div>
-              <div class="price-row"><span class="what">Свеча соевая, 250 мл<small>Большая - надолго, для тех, кто любит живой огонь каждый вечер</small></span><span class="dots"></span><span class="sum"><em>35 BYN</em></span></div>
+              <div class="price-row"><span class="what">Свеча соевая, 60 мл<small>Компактная свеча в банке</small></span><span class="dots"></span><span class="sum"><em>20 BYN</em></span></div>
+              <div class="price-row"><span class="what">Свеча соевая, 120 мл<small>Свеча среднего размера в банке; соевый воск</small></span><span class="dots"></span><span class="sum"><em>25 BYN</em></span></div>
+              <div class="price-row"><span class="what">Свеча соевая, 250 мл<small>Большая свеча в банке</small></span><span class="dots"></span><span class="sum"><em>35 BYN</em></span></div>
               <div class="price-row"><span class="what">Свечи из вощины<small>набор. Скручены вручную из восковых листов, с лёгким медовым ароматом</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
 
             </div></details>
             <h3>Мыло ручной работы</h3>
-            <p>Мыло из готовой основы: натуральные составы, не сушит кожу. Сорта - при заказе. Редкость: мыло «с нуля» на зольной щёлочи - появляется примерно раз в год.</p>
+            <p>Мыло из готовой основы; доступные сорта уточняйте при заказе. Мыло «с нуля» на зольной щёлочи появляется редко - примерно раз в год.</p>
             <details class="price-details"><summary>Показать цены · 2 позиции</summary><div class="prices">
-              <div class="price-row"><span class="what">Мыло «с нуля»<small>на щёлоке из древесной золы, по-старому; появляется редко, примерно раз в год. Около 100 г</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
+              <div class="price-row"><span class="what">Мыло «с нуля»<small>на щёлоке из древесной золы, по-старому; появляется редко, примерно раз в год</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
               <div class="price-row"><span class="what">Мыло из основы<small>нежное мыло на готовой основе - на каждый день</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
             </div></details>
             <div class="note matcha"><b>Упаковка - часть изделия.</b> Фуросики, открытка с составом, засушенный цветок и визитка. Минимум пластика.</div>
@@ -1032,23 +1035,23 @@
       <hr class="divider" />
 
       <div class="part-head">
-        <p class="p-kicker">Приложение</p>
-        <h2>Практическая часть</h2>
-        <p class="p-sub">Как заказать, анкета и честные ответы - коротко.</p>
+        <p class="p-kicker">Заказ без сюрпризов</p>
+        <h2>Как оформить заказ и что учесть</h2>
+        <p class="p-sub">Сроки, оплата, получение и ответы на частые вопросы.</p>
       </div>
 
       <!-- ================= КАК ЗАКАЗАТЬ ================= -->
       <section id="zakaz" class="app">
         <div class="sec-head"><span class="sec-num">十</span><h2>Как заказать</h2></div>
         <div class="note"><b>Как всё устроено.</b> Витрина - меню того, что мы умеем: почти каждый заказ собираем под вас. Финальную цену подтверждаем до предоплаты. Цена без «от» - точная; с «от» - минимум.</div>
-        <p class="sec-intro">Заказы принимаем в Telegram и по телефону. Перед предоплатой согласуем дату, состав, цену и условия получения. Самовывоз - у Комаровского рынка.</p>
+        <p class="sec-intro">Заказы принимаем по телефону, в Telegram, WhatsApp и Viber. До предоплаты согласуем дату, состав, цену и получение. Самовывоз - у Комаровского рынка.</p>
         <div class="note"><b>Под вас - любую позицию.</b> Моти с разными начинками, торт под вашу задачу, бао и пирожки с вашей начинкой, трюфели с начинкой или без. Хочется чего-то, чего нет на витрине, - напишите.</div>
         <div class="note"><b>Цена без сюрпризов:</b> до предоплаты подтвердим состав, вес порций, упаковку и итоговую сумму.</div>
         <div class="note">Когда заказывать: моти - минимум за день, рацион - старт примерно через сутки, торты - за 2-3 дня, пошив - по договорённости.</div>
         <div class="steps">
           <div class="step">
             <h4>Напишите нам</h4>
-            <p>В Telegram или по телефону: что хочется и на какую дату.</p>
+            <p>Позвоните или напишите в WhatsApp, Viber либо Telegram: расскажите, что хочется и на какую дату.</p>
             <p class="button-row button-row-top-12"><a class="btn mini" href="https://wa.me/375445732529" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="btn mini ghost no-left-margin" href="viber://chat?number=%2B375445732529">Viber</a><a class="btn mini ghost no-left-margin" href="https://t.me/+375445732529" target="_blank" rel="noopener noreferrer">Telegram по номеру</a><a class="btn mini ghost no-left-margin" href="tel:+375445732529">Позвонить</a></p>
           </div>
           <div class="step">
@@ -1093,7 +1096,7 @@
       <!-- ================= АНКЕТА ================= -->
       <section id="anketa" class="app">
         <div class="sec-head"><span class="sec-num">十一</span><h2>Сначала просто напишите или позвоните</h2></div>
-        <p class="sec-intro">Напишите в Telegram или позвоните - и ответьте на три вопроса:</p>
+        <p class="sec-intro">Позвоните или напишите удобным способом и ответьте на три вопроса:</p>
         <div class="note">
           <b>Три вопроса на входе</b>
           <ol class="anketa anketa-extra-top">
@@ -1161,7 +1164,7 @@
 
         <details>
           <summary>Вы готовите свинину, если очень попросить?</summary>
-          <div class="body">Нет, никогда. Свинину не используем. Работаем с птицей и говядиной; продукты подбираем халяльные.</div>
+          <div class="body">Нет. Свинину не используем ни в каком виде, включая желатин. Готовим из птицы и говядины. Если важно соблюдение халяльных требований, скажите об этом заранее: отдельно согласуем, что можем подтвердить по конкретным продуктам.</div>
         </details>
 
 
@@ -1184,7 +1187,7 @@
         <hr class="divider divider-compact" />
         <div class="f-title">Yujin &amp; Yumeko</div>
         <div class="two-col-foot">
-          <p>Семейная мастерская в Минске. Заказы принимаем в Telegram и по телефону; состав, цену и дату согласуем до предоплаты.</p>
+          <p>Семейная мастерская в Минске. Заказы принимаем по телефону, в Telegram, WhatsApp и Viber; состав, цену и дату согласуем до предоплаты.</p>
           <p>Самовывоз: Минск, у Комаровского рынка. Воскресенье - наш выходной: не готовим, но готовое отдадим по договорённости.</p>
         </div>
         <p class="button-row button-row-top-16">
