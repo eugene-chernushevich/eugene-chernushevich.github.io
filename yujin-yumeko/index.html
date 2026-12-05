@@ -88,6 +88,9 @@
       .cover-main { position: relative; z-index: 1; display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(28px, 5vw, 70px); align-items: center; }
       .cover-copy { min-width: 0; }
       .cover-orn { color: #d9bd8b; font: 700 12px/1.3 var(--sans); letter-spacing: .22em; text-transform: uppercase; margin: 0 0 18px; }
+      .cover-signature { display: flex; align-items: center; gap: 10px; margin: 0 0 16px; }
+      .cover-signature .cover-orn { margin: 0; }
+      .cover-signature img { flex: 0 0 auto; width: 46px; height: 52px; padding: 2px; border: 1px solid rgba(255,250,240,.35); border-radius: 11px; background: #f6f1e7; object-fit: contain; }
       .cover h1 { margin: 0 0 3px; font: 600 clamp(47px, 7vw, 82px)/.92 var(--serif); letter-spacing: -.045em; color: #fffaf0; }
       .cover-sub { color: #e9d8b9; font: italic 500 clamp(21px, 2.8vw, 29px)/1.22 var(--serif); margin: 12px 0 20px; }
       .cover .lead { max-width: 31em; font-size: clamp(16px,1.45vw,18px); line-height: 1.65; margin: 0 0 18px; color: rgba(255,250,240,.86); }
@@ -128,6 +131,13 @@
       .plate { margin: 18px 0 25px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--card); box-shadow: var(--shadow); }
       .plate img { width: 100%; height: auto; }
       .chapter-plate { max-width: 760px; margin-inline: auto; }
+      .fan-feature { display: grid; grid-template-columns: minmax(0,1fr) minmax(190px,.52fr); gap: clamp(14px,3vw,30px); align-items: center; margin: 25px 0; padding: 15px clamp(14px,2.5vw,24px); border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(115deg, rgba(228,233,217,.5), rgba(255,253,248,.72)); }
+      .fan-feature h3 { margin: 0 0 8px; color: var(--olive); font-size: clamp(24px,3vw,31px); }
+      .fan-feature p { max-width: 62ch; margin: 0; color: var(--muted); }
+      .fan-art { display: grid; place-items: center; width: min(100%,250px); aspect-ratio: 1.2; margin: 0 auto; border-radius: 14px; isolation: isolate; position: relative; }
+      .fan-art::before { position: absolute; z-index: -1; width: 78%; aspect-ratio: 1; border: 1px solid rgba(101,113,77,.2); border-radius: 50%; content: ""; }
+      .fan-art img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; filter: drop-shadow(0 7px 10px rgba(48,42,29,.08)); }
+      .craft-note { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
       .plate figcaption { padding: 10px 15px; color: var(--muted); font-size: 12px; }
       ul.tight { margin: 0 0 16px; padding-left: 1.25em; }
       ul.tight li { margin-bottom: 7px; }
@@ -259,6 +269,9 @@
         .wrap { width: calc(100% - 30px); }
         .cover { padding: 10px 0 10px; }
         .cover-sheet { padding: 25px 20px 22px; border-radius: 21px; }
+        .cover-signature { gap: 8px; margin-bottom: 13px; }
+        .cover-signature img { width: 40px; height: 46px; border-radius: 9px; }
+        .cover-signature .cover-orn { font-size: 10px; letter-spacing: .15em; }
         .cover-main { grid-template-columns: 1fr; gap: 22px; }
         .cover-copy { order: 1; }
         .cover-plate { order: 2; transform: rotate(.3deg); }
@@ -287,6 +300,10 @@
         .with-img.rev .side-img { order: 2; }
         .side-img { max-height: 320px; object-fit: cover; }
         .chapter-plate { margin: 13px auto 20px; }
+        .fan-feature { grid-template-columns: minmax(0,1fr) 104px; gap: 9px; margin: 18px 0; padding: 12px; }
+        .fan-feature h3 { margin-bottom: 6px; font-size: 21px; }
+        .fan-feature p { font-size: 12px; line-height: 1.5; }
+        .fan-art { width: 100%; aspect-ratio: 1; }
         .cards { grid-template-columns: 1fr; gap: 10px; }
         .card { padding: 18px; }
         .price-row { gap: 8px; }
@@ -320,7 +337,7 @@
           <nav class="lang-switch" aria-label="Язык сайта"><span lang="ru" aria-current="page">RU</span><a href="en/" lang="en" hreflang="en">EN</a></nav>
           <div class="cover-main">
             <div class="cover-copy">
-              <p class="cover-orn">УМАМИ · МИНСК</p>
+              <div class="cover-signature"><img src="assets/fan-uchiwa.webp" alt="Знак мастерской — веер утива" width="750" height="886" decoding="async" /><p class="cover-orn">УМАМИ · МИНСК</p></div>
               <h1>Yujin &amp; Yumeko</h1>
               <p class="cover-sub">Домашняя кухня и японские сладости в Минске</p>
               <p class="lead">Рационы на 3 и 7 дней, моти, торты и домашняя кухня — под заказ. Выберите нужное и сразу посмотрите цену.</p>
@@ -1067,16 +1084,14 @@
         <div class="note"><b>О-сэти</b> — японские новогодние наборы: каждое блюдо — пожелание удачи и здоровья. Заказывать сильно заранее. Цена — от 350 BYN.</div>
 
 
-        <div class="cols">
+        <div class="fan-feature">
           <div>
             <h3>Чайная традиция — культурный показ</h3>
             <p>На культурных площадках мы участвуем как гости с <strong>некоммерческим показом японской чайной традиции</strong>: церемония, фуросики, разговор о культуре. К показу можно приобрести вагаси и изделия мастерской.</p>
           </div>
-          <div>
-            <h3>Оригами — только готовые изделия</h3>
-            <p>Оригами и открытки делаем как готовые изделия. Мастер-классов не проводим; с традицией знакомим на бесплатном культурном показе.</p>
-          </div>
+          <figure class="fan-art"><img src="assets/fan-sensu.webp" alt="" width="900" height="750" loading="lazy" decoding="async" /></figure>
         </div>
+        <p class="craft-note"><strong>Оригами:</strong> готовые изделия и открытки; мастер-классов не проводим. С традицией знакомим на бесплатном культурном показе.</p>
               <p class="back-toc"><a href="#soderzhanie">К содержанию</a></p>
       </section>
 
