@@ -16,8 +16,10 @@
     <meta property="og:url" content="https://eugene-chernushevich.github.io/yujin-yumeko/" />
     <meta property="og:title" content="Yujin &amp; Yumeko — японские десерты без сахара и домашние рационы в Минске" />
     <meta property="og:description" content="Моти XXL, вагаси, новогодние боксы в фуросики и домашние рационы в Минске — без добавленного белого сахара, пшеничной муки и лактозы, халяль-friendly." />
-    <meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/hero-feast.jpg" />
-    <meta property="og:image:alt" content="Иллюстративный домашний стол с японскими блюдами и сладостями" />
+    <meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/og-yujin-yumeko.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Реальное фото: японские моти XXL с клубникой, манго, шоколадом и ханами-данго ручной работы Yujin &amp; Yumeko" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -262,7 +264,40 @@
       .ny-sheet { padding: clamp(22px, 3.6vw, 38px); border: 1px solid #dfcca8; border-radius: 24px; background: linear-gradient(155deg, #fffdf8 0%, #f8efe0 100%); box-shadow: var(--shadow); }
       .ny-head { max-width: 680px; margin: 0 auto 18px; text-align: center; }
       .ny-head p:last-child { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
-      .ny-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 18px 0 16px; }
+      .ny-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 18px 0 16px; }
+      .ny-grid .card { display: flex; flex-direction: column; }
+      .ny-card-photo { margin: -4px -4px 12px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(48, 42, 29, .10); background: var(--paper-deep); aspect-ratio: 3 / 2; position: relative; }
+      .ny-card-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s cubic-bezier(.22, 1, .36, 1); cursor: zoom-in; }
+      .ny-grid .card:hover .ny-card-photo img { transform: scale(1.035); }
+      .ny-card-cta { margin-top: auto; padding-top: 12px; }
+      .card-order-link { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; min-height: 44px; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--tomato); background: transparent; color: var(--tomato-dark); font-size: 13px; font-weight: 700; text-decoration: none; transition: background .2s ease, color .2s ease, transform .15s ease; }
+      .card-order-link:hover { background: var(--tomato); color: #fffaf0; }
+      .card-order-link.primary { background: var(--tomato); color: #fffaf0; }
+      .card-order-link.primary:hover { background: var(--tomato-dark); border-color: var(--tomato-dark); color: #fffaf0; }
+      .cards .card { display: flex; flex-direction: column; }
+      .ny-grid .card .tag, .cards .card .tag { align-self: flex-start; }
+      .photo-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; margin: 16px 0 22px; }
+      .photo-gallery.cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .photo-gallery.cols-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .photo-tile { margin: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--card); box-shadow: 0 8px 24px rgba(48, 42, 29, .06); display: flex; flex-direction: column; }
+      .photo-tile-img { overflow: hidden; aspect-ratio: 3 / 2; background: var(--paper-deep); }
+      .photo-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s cubic-bezier(.22, 1, .36, 1); cursor: zoom-in; }
+      .photo-tile:hover img { transform: scale(1.04); }
+      .photo-tile figcaption { padding: 9px 12px 10px; font-size: 12px; line-height: 1.42; color: var(--muted); }
+      .photo-tile figcaption strong { color: var(--ink); font-weight: 700; }
+      img[data-zoom] { cursor: zoom-in; }
+      .plate img[data-zoom], .side-img[data-zoom] { transition: transform .35s ease; }
+      .plate:hover img[data-zoom] { transform: scale(1.015); }
+      .lightbox { max-width: min(920px, calc(100vw - 24px)); width: 100%; padding: 0; border: 1px solid rgba(255, 250, 240, .2); border-radius: 18px; background: #1e2119; color: #fffaf0; box-shadow: 0 28px 80px rgba(0, 0, 0, .55); overflow: hidden; }
+      .lightbox::backdrop { background: rgba(20, 22, 17, .82); backdrop-filter: blur(6px); }
+      .lightbox-inner { position: relative; display: flex; flex-direction: column; }
+      .lightbox-close { position: absolute; top: 10px; right: 10px; z-index: 2; width: 42px; height: 42px; border: 1px solid rgba(255, 250, 240, .3); border-radius: 999px; background: rgba(24, 27, 20, .78); color: #fffaf0; font-size: 24px; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+      .lightbox-close:hover { background: var(--tomato); border-color: var(--tomato); }
+      .lightbox-img { width: 100%; max-height: 74vh; object-fit: contain; background: #161812; }
+      .lightbox-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 12px 16px 14px; background: #22261c; }
+      .lightbox-cap { margin: 0; font-size: 14px; line-height: 1.45; color: #ece6d9; flex: 1 1 240px; }
+      .lightbox-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 16px; border-radius: 999px; background: #f4c77e; color: #24291c; font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+      .lightbox-cta:hover { background: #ffd899; color: #1b1f15; }
       .card .tag.wave2 { background: var(--blush); color: var(--tomato-dark); }
       .ny-subprice { margin: -6px 0 10px; color: var(--olive); font-size: 13px; font-weight: 700; }
       .ny-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
@@ -286,6 +321,7 @@
         .wrap { width: min(100% - 36px, 720px); }
         .quick-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
         .review-grid { grid-template-columns: 1fr; }
+        .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
         .cover-main { gap: 28px; }
         .contact-strip-inner { grid-template-columns: 1fr; }
         .contact-note { grid-column: 1; }
@@ -295,7 +331,9 @@
         .cover { padding: 10px 0 10px; }
         .cover-sheet { padding: 25px 20px 22px; border-radius: 21px; }
         .ny-sheet { padding: 20px 16px; border-radius: 18px; }
-        .ny-grid { grid-template-columns: 1fr; gap: 10px; }
+        .ny-grid { grid-template-columns: 1fr; gap: 12px; }
+        .photo-gallery, .photo-gallery.cols-2, .photo-gallery.cols-4 { grid-template-columns: 1fr; gap: 10px; }
+        .lightbox-cta { width: 100%; }
         .secondary-body { padding: 14px 12px 8px; }
         .cover-signature { gap: 8px; margin-bottom: 13px; }
         .cover-signature img { width: 40px; height: 46px; border-radius: 9px; }
@@ -378,8 +416,8 @@
               <p class="cover-note">Самозанятый (НПД, чек при каждой оплате) · самовывоз у Комаровки или Яндекс Доставка по Минску</p>
             </div>
             <figure class="plate cover-plate">
-              <img src="assets/hero-feast.jpg" alt="Иллюстративный домашний стол: терияки с рисом, гёдза, суп и моти" width="1264" height="848" fetchpriority="high" decoding="async" />
-              <figcaption>Визуальный образ домашнего стола. Иллюстрация, не фото конкретного заказа.</figcaption>
+              <img src="assets/real-hero-wagashi.webp" alt="Реальное фото: японские моти XXL с клубникой, манго и тёмным шоколадом и ханами-данго в подарочных коробках" width="1400" height="933" fetchpriority="high" decoding="async" data-zoom data-caption="Реальное фото готового заказа · моти XXL (клубника, манго, шоколад) и ханами-данго с матчей" />
+              <figcaption>Реальное фото готовых заказов · моти XXL (клубника, манго, шоколад) и ханами-данго. Нажмите на фото, чтобы рассмотреть ближе.</figcaption>
             </figure>
           </div>
         </div>
@@ -399,6 +437,9 @@
           </div>
           <div class="ny-grid">
             <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/real-yokan.webp" alt="Реальное фото: яблочный ёкан Ringo на агар-агаре с золотой ложкой-сакурой" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Яблочный ёкан Ringo на агар-агаре — основа набора «Зимний Киото» (хранится до 14 дней)" />
+              </div>
               <span class="tag">Волна 1 · 10–28 дек. · до 14 дней</span>
               <h3>«Зимний Киото» (без скоропорта)</h3>
               <div class="card-price">55 <small>BYN</small></div>
@@ -409,8 +450,14 @@
                 <li>4 шоколадных трюфеля ручной работы.</li>
                 <li>Удобно дарить заранее коллегам, учителям, врачам и к Рождеству 25 декабря.</li>
               </ul>
+              <div class="ny-card-cta">
+                <a class="card-order-link" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D0%9A%D0%B8%D0%BE%D1%82%D0%BE%C2%BB%20%2855%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Зимний Киото» →</a>
+              </div>
             </article>
             <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/real-mochi-strawberry.webp" alt="Реальное фото: два крупных моти XXL с клубникой и мятой в подарочной коробке" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · 2 крупных моти XXL (85–90 г) с клубникой и свежей мятой" />
+              </div>
               <span class="tag wave2">Волна 2 · 24–25, 29–31 дек. · 48 ч</span>
               <h3>Комплимент «Зимний чай»</h3>
               <div class="card-price">45 <small>BYN</small></div>
@@ -420,8 +467,14 @@
                 <li>2 шоколадных трюфеля ручной работы.</li>
                 <li>Крафтовая подарочная коробка, открытка с ханко и сухоцвет.</li>
               </ul>
+              <div class="ny-card-cta">
+                <a class="card-order-link" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D1%87%D0%B0%D0%B9%C2%BB%20%2845%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Зимний чай» →</a>
+              </div>
             </article>
             <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/real-mochi-cut.webp" alt="Реальное фото: разрез моти XXL с воздушным безлактозным кремом и ягодной начинкой" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Разрез моти XXL: тончайшее рисовое тесто на стевии, нежный безлактозный крем и ягодная начинка" />
+              </div>
               <span class="tag wave2">Волна 2 · 24–25, 29–31 дек. · хит</span>
               <h3>Бокс «Первое знакомство»</h3>
               <div class="card-price">65 <small>BYN</small></div>
@@ -431,8 +484,14 @@
                 <li>2 японских бисквита дораяки с томлёной пастой адзуки.</li>
                 <li>2 шоколадных трюфеля ручной работы в подарочной коробке.</li>
               </ul>
+              <div class="ny-card-cta">
+                <a class="card-order-link primary" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B1%D0%BE%D0%BA%D1%81%20%C2%AB%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%C2%BB%20%2865%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать хит в Telegram →</a>
+              </div>
             </article>
             <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/real-truffles.webp" alt="Реальное фото: ремесленные шоколадные трюфели в кокосе и какао без белого сахара" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · ремесленные трюфели на стевии в кокосовой стружке и тёмном какао" />
+              </div>
               <span class="tag wave2">Волна 2 · 24–25, 29–31 дек. · большой</span>
               <h3>«Тёплый вечер 2027»</h3>
               <div class="card-price">99 <small>BYN</small></div>
@@ -442,6 +501,9 @@
                 <li>4 шоколадных трюфеля + 250 г домашнего печенья без сахара и пшеничной муки.</li>
                 <li>Также доступен «Бокс выходного дня» с 4 тайяки — <strong>125 BYN</strong> (140 BYN в фуросики).</li>
               </ul>
+              <div class="ny-card-cta">
+                <a class="card-order-link" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A2%D1%91%D0%BF%D0%BB%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%202027%C2%BB%20%2899%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Тёплый вечер» →</a>
+              </div>
             </article>
           </div>
           <div class="note matcha"><b>Новогодние ПП-торты (лимит до 4 тортов на 30–31 декабря):</b> Новогодний Миди-торт 850 г (на 4–6 человек) — <strong>75 BYN</strong> · Фруктовый заливной — <strong>95 BYN/кг</strong> · Моти-торт — <strong>120 BYN/кг</strong> · Арт-торт «Остров» (1,2 кг) — <strong>130 BYN</strong>. Новогодний сет <strong>О-сэти</strong> — от <strong>350 BYN</strong> (строго 1 слот, предзаказ до 20 декабря).</div>
@@ -462,8 +524,8 @@
         <div class="quick-grid">
           <a class="quick-card" href="#racion">
             <figure class="quick-visual" aria-hidden="true">
-              <img src="assets/board-ration.webp" alt="" width="1400" height="933" loading="lazy" />
-              <figcaption>Иллюстрация</figcaption>
+              <img src="assets/real-meals.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" />
+              <figcaption>Реальное фото</figcaption>
             </figure>
             <div class="quick-copy">
               <span class="tag">Ядро меню</span>
@@ -475,8 +537,8 @@
           </a>
           <a class="quick-card" href="#vagasi">
             <figure class="quick-visual" aria-hidden="true">
-              <img src="assets/mochi-tea.jpg" alt="" width="1264" height="848" loading="lazy" />
-              <figcaption>Иллюстрация</figcaption>
+              <img src="assets/real-mochi-strawberry.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" />
+              <figcaption>Реальное фото</figcaption>
             </figure>
             <div class="quick-copy">
               <span class="tag">Японские сладости</span>
@@ -488,8 +550,8 @@
           </a>
           <a class="quick-card" href="#torty">
             <figure class="quick-visual" aria-hidden="true">
-              <img src="assets/truffle-box.jpg" alt="" width="1264" height="848" loading="lazy" />
-              <figcaption>Иллюстрация</figcaption>
+              <img src="assets/real-jelly-cake.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" />
+              <figcaption>Реальное фото</figcaption>
             </figure>
             <div class="quick-copy">
               <span class="tag">К празднику и чаю</span>
@@ -501,8 +563,8 @@
           </a>
           <a class="quick-card" href="#ny2027">
             <figure class="quick-visual" aria-hidden="true">
-              <img src="assets/gifts.webp" alt="" width="1400" height="933" loading="lazy" />
-              <figcaption>Иллюстрация</figcaption>
+              <img src="assets/real-dango-gift.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" />
+              <figcaption>Реальное фото</figcaption>
             </figure>
             <div class="quick-copy">
               <span class="tag">Подарки 2027</span>
@@ -625,7 +687,7 @@
       <section id="racion">
         <div class="sec-head"><span class="sec-num" aria-hidden="true">02</span><h2>Домашние рационы на 3 и 7 дней</h2></div>
         <div class="with-img rev">
-          <img class="side-img" src="assets/board-ration.webp" alt="Акварельная иллюстрация: недельный рацион в стеклянных контейнерах — суп, котлеты с гречкой, свежий салат и десерт с ягодами" width="1400" height="933" loading="lazy" />
+          <img class="side-img" src="assets/real-meals.webp" alt="Реальное фото домашнего рациона: запечённая птица с гречкой, суп, свежий салат, домашний хлеб и выпечка" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · пример блюд домашнего рациона: горячее, суп, свежий салат и выпечка" />
           <div>
             <p class="sec-intro intro-tight">Три готовые основные порции в день на человека: суп, горячее с гарниром и салат. В недельном формате — ещё одна небольшая сладость на каждый день.</p>
             <p><strong>Свежая выдача 2 раза в неделю:</strong> недельный рацион готовится и передаётся в два этапа (например, понедельник и четверг — по 3–4 дня), чтобы супы и салаты всегда оставались свежими и безопасными.</p>
@@ -635,10 +697,6 @@
           </div>
         </div>
 
-        <figure class="plate chapter-plate">
-          <img src="assets/board-formats.webp" alt="Акварельная иллюстрация: ряды стеклянных контейнеров с разными блюдами недельного рациона" width="1400" height="933" loading="lazy" />
-          <figcaption>Иллюстрация акварелью — не фотография. Рационы мастерской: от пробных трёх дней до полной недели</figcaption>
-        </figure>
         <h3>Форматы и цены</h3>
         <div class="cards">
           <div class="card">
@@ -650,6 +708,9 @@
               <li>Сладкое в пробный рацион не входит.</li>
               <li>Один раз для нового клиента — чтобы спокойно оценить вкус и порции до заказа на неделю.</li>
             </ul>
+            <div class="ny-card-cta">
+              <a class="card-order-link primary" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%D0%BD%D0%B0%203%20%D0%B4%D0%BD%D1%8F%20%28110%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать пробный 3 дня →</a>
+            </div>
           </div>
           <div class="card">
             <span class="tag">основной формат</span>
@@ -660,6 +721,9 @@
               <li>Сезонное меню на птице, безлактозная база и стандартные контейнеры включены.</li>
               <li>Выдача свежеприготовленного рациона — <strong>2 раза в неделю</strong> (на 3–4 дня).</li>
             </ul>
+            <div class="ny-card-cta">
+              <a class="card-order-link" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%D0%BD%D0%B0%207%20%D0%B4%D0%BD%D0%B5%D0%B9%20%28250%20BYN%29." target="_blank" rel="noopener noreferrer">Обсудить 7 дней в Telegram →</a>
+            </div>
           </div>
           <div class="card">
             <span class="tag">говядина, рыба и индив. меню</span>
@@ -669,6 +733,9 @@
               <li>Тот же объём (21 основная порция + 7 сладостей) с акцентом на говядину, рыбу или расширенный индивидуальный подбор блюд.</li>
               <li>Выдача 2 раза в неделю; состав и точную стоимость подтверждаю до предоплаты.</li>
             </ul>
+            <div class="ny-card-cta">
+              <a class="card-order-link" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%D0%BD%D0%B0%207%20%D0%B4%D0%BD%D0%B5%D0%B9." target="_blank" rel="noopener noreferrer">Подобрать меню в Telegram →</a>
+            </div>
           </div>
           <div class="card">
             <span class="tag">для семьи</span>
@@ -679,6 +746,9 @@
               <li>Пробный для двоих — 210 BYN за 3 дня: 18 основных порций (по 9 на человека), без сладкого.</li>
               <li>Состав и итоговую цену для двоих согласуем до предоплаты.</li>
             </ul>
+            <div class="ny-card-cta">
+              <a class="card-order-link" href="https://t.me/YUJIN_YUMEKO?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%B2%D0%BE%D0%B8%D1%85." target="_blank" rel="noopener noreferrer">Обсудить для двоих →</a>
+            </div>
           </div>
         </div>
         <p class="space-top-16">Базовые цены рассчитаны на сезонное меню на птице и стандартную упаковку. Говядина, рыба, дорогие продукты и сложные индивидуальные замены рассчитываются отдельно; точную сумму подтверждаю до предоплаты.</p>
@@ -708,26 +778,13 @@
         <p class="sec-intro">Хрустящая гёдза, наваристый рамен, блестящий терияки — всё готовится свежим под заказ. Любимое блюдо можно собрать под ваш вкус и ограничения.</p>
 
         <figure class="plate chapter-plate">
-          <img src="assets/kitchen.webp" alt="Акварельная иллюстрация: миска рамена, тарелка гёдза, онигири и мисо-суп в керамической посуде" width="1400" height="933" loading="lazy" />
+          <img src="assets/real-ramen.webp" alt="Реальное фото: горячий домашний суп с лапшой, золотистым тофу, ростками и кунжутом" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · домашний суп с лапшой, золотистым тофу, ростками и кунжутом" />
+          <figcaption>Реальное фото · домашний суп с лапшой, золотистым тофу, ростками и обжаренным кунжутом.</figcaption>
         </figure>
         <p>Многое делается с нуля: ферментированное натто, йогурты и кефир без лактозы, квас, соленья и маринады; овсяная, гречневая и чечевичная мука перемалываются самостоятельно. Соба, мисо-паста и соевый соус покупаются готовыми. Рыба и морепродукты готовятся только с полной термической обработкой (сырую рыбу дома не использую).</p>
         <p>Помимо основного списка, по запросу готовятся японское карри, инари, тайское карри на кокосе, свежая паста, а также индийские и китайские блюда (в том числе вегетарианские и без мяса). Остроту, состав и цену подтверждаю заранее.</p>
 
-        <div class="cols">
-          <div>
-            <figure class="plate plate-compact">
-              <img src="assets/board-teriyaki.webp" alt="Акварельная иллюстрация: тарелка курицы в блестящем соусе терияки с кунжутом, миска риса и палочки" width="1400" height="933" loading="lazy" />
-              <figcaption>Иллюстрация акварелью — не фотография. Курица в соусе терияки с рисом</figcaption>
-            </figure>
-            <div class="note"><b>Только в готовом виде.</b> Пельмени, вареники, манду и гёдза выдаются готовыми к употреблению; сырые замороженные полуфабрикаты не продаются.</div>
-          </div>
-          <div>
-            <figure class="plate plate-compact">
-              <img src="assets/board-bento.webp" alt="Акварельная иллюстрация: деревянная коробочка бэнто с рисом, рыбой, яйцом и овощами, рядом узелок фуросики" width="1400" height="933" loading="lazy" />
-              <figcaption>Иллюстрация акварелью — не фотография. Бэнто — обед в коробочке с отделениями, рядом свёрток в фуросики</figcaption>
-            </figure>
-          </div>
-        </div>
+        <div class="note"><b>Только в готовом виде.</b> Пельмени, вареники, манду и гёдза выдаются готовыми к употреблению; сырые замороженные полуфабрикаты не продаются.</div>
         <div class="note matcha"><b>Домашнее приготовление.</b> Ветчина, паштеты и колбаса из птицы и говядины готовятся самостоятельно, без свинины.</div>
 
         <h3>Цены: заготовки и основы</h3>
@@ -801,14 +858,24 @@
         <div class="sec-head"><span class="sec-num" aria-hidden="true">04</span><h2>Вагаси и моти XXL</h2></div>
         <p class="sec-intro">Первый укус — тонкое рисовое тесто на стевии, потом нежная начинка. Моти и вагаси готовятся свежими небольшими партиями в день выдачи.</p>
 
-        <figure class="plate chapter-plate">
-          <img src="assets/mochi-tea.jpg" alt="Акварельная иллюстрация клубничного дайфуку и моти с чаем маття" width="1264" height="848" loading="lazy" />
-          <figcaption>Акварельная иллюстрация — не фотография конкретного заказа.</figcaption>
-        </figure>
-
-        <figure class="plate chapter-plate">
-          <img src="assets/board-mochi.webp" alt="Акварельная иллюстрация: три моти — розовый, зелёный с матча и бежевый — на керамической тарелке, рядом чашка матча и ветка сакуры" width="1400" height="933" loading="lazy" />
-        </figure>
+        <div class="photo-gallery cols-4">
+          <figure class="photo-tile">
+            <div class="photo-tile-img"><img src="assets/real-mochi-strawberry.webp" alt="Реальное фото: два крупных моти XXL с клубникой и мятой" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Моти XXL (85–90 г) · клубника со свежими ягодами и мятой в подарочной коробке" /></div>
+            <figcaption><strong>Клубничные моти XXL</strong> · 85–90 г каждое</figcaption>
+          </figure>
+          <figure class="photo-tile">
+            <div class="photo-tile-img"><img src="assets/real-mochi-cut.webp" alt="Реальное фото: разрез моти XXL с нежным безлактозным кремом и ягодным центром" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Разрез моти XXL · тонкое рисовое тесто, воздушный безлактозный крем и ягодная начинка" /></div>
+            <figcaption><strong>В разрезе</strong> · воздушный крем без лактозы</figcaption>
+          </figure>
+          <figure class="photo-tile">
+            <div class="photo-tile-img"><img src="assets/real-mochi-mango.webp" alt="Реальное фото: два крупных моти XXL с манго и мятой в коробке" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Моти XXL с манго и свежей мятой · без добавленного белого сахара" /></div>
+            <figcaption><strong>Манго и мята</strong> · нежная фруктовая начинка</figcaption>
+          </figure>
+          <figure class="photo-tile">
+            <div class="photo-tile-img"><img src="assets/real-mochi-choco.webp" alt="Реальное фото: шоколадный моти «День и ночь» в какао и тёмной глазури" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Шоколадный моти «День и ночь» · тёмный шоколад на стевии и бархатное какао" /></div>
+            <figcaption><strong>«День и ночь»</strong> · тёмный шоколад на стевии</figcaption>
+          </figure>
+        </div>
 
         <div class="cols">
           <div>
@@ -833,6 +900,16 @@
           </div>
           <div>
             <h3>Вагаси — японская классика к чаю</h3>
+            <div class="photo-gallery cols-2">
+              <figure class="photo-tile">
+                <div class="photo-tile-img"><img src="assets/real-yokan.webp" alt="Реальное фото: яблочный ёкан Ringo на агар-агаре" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Яблочный ёкан Ringo на агар-агаре — без желатина, хранится до 14 дней" /></div>
+                <figcaption><strong>Ёкан Ringo</strong> · на агар-агаре</figcaption>
+              </figure>
+              <figure class="photo-tile">
+                <div class="photo-tile-img"><img src="assets/real-taiyaki.webp" alt="Реальное фото: золотистые японские вафли-рыбки тайяки" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Свежеиспечённые японские рыбки тайяки с начинкой" /></div>
+                <figcaption><strong>Тайяки</strong> · тёплые вафли-рыбки</figcaption>
+              </figure>
+            </div>
             <ul class="tight">
               <li><strong>Дораяки</strong> — два нежных бисквита с начинкой из сладкой фасоли адзуки.</li>
               <li><strong>Тайяки</strong> — вафля-рыбка с начинкой.</li>
@@ -896,11 +973,12 @@
               <div class="price-row"><span class="what">Блины, оладьи и сырники без пшеничной муки и лактозы<small>Оладьи — пышные и тёплые; сырники — нежные, из безлактозного творога</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
             </div></details>
           </div>
-          <img class="side-img" src="assets/buckwheat-bread.jpg" alt="Акварельная иллюстрация разрезанного гречневого хлеба с золотистой корочкой" width="1264" height="848" loading="lazy" />
+          <img class="side-img" src="assets/real-buckwheat-bread.webp" alt="Реальное фото: свежеиспечённый гречневый хлеб из цельной крупы в разрезе" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · гречневый хлеб из цельной замоченной крупы (~500 г), без пшеничной муки" />
         </div>
 
         <figure class="plate chapter-plate chapter-plate-extra-top">
-          <img src="assets/board-cookies.webp" alt="Акварельная иллюстрация: стопка овсяного печенья на тарелке, одно печенье разломлено пополам, рядом стакан молока" width="1400" height="933" loading="lazy" />
+          <img src="assets/real-cookies.webp" alt="Реальное фото: золотистое домашнее печенье с кунжутом без белого сахара и пшеничной муки" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · домашнее печенье с кунжутом на стевии (фасовка 300 г и 500 г)" />
+          <figcaption>Реальное фото · домашнее печенье без пшеничной муки и белого сахара (фасовки 300 г и 500 г).</figcaption>
         </figure>
         <h3>Печенье — 300 г и 500 г под заказ</h3>
         <p>Выпекается свежим под заказ: на жидкой стевии, без пшеничной муки и лактозы, на безлактозном твороге и собственной овсяной муке. Удобно брать упаковку <strong>300 г на пробу</strong> или <strong>500 г для семьи</strong> (хранится до 10 дней).</p>
@@ -935,10 +1013,20 @@
       <section id="torty">
         <div class="sec-head"><span class="sec-num" aria-hidden="true">06</span><h2>Торты, шоколад и конфеты на стевии</h2></div>
         <p class="sec-intro">Нежный мусс, сочные ягоды, ремесленный шоколад и трюфели на стевии — без добавленного белого сахара, пшеничной муки и лактозы.</p>
-        <figure class="plate chapter-plate">
-          <img src="assets/truffle-box.jpg" alt="Акварельная иллюстрация подарочной коробки с шоколадными конфетами и трюфелями" width="1264" height="848" loading="lazy" />
-          <figcaption>Акварельная иллюстрация — не фотография конкретного заказа.</figcaption>
-        </figure>
+        <div class="photo-gallery">
+          <figure class="photo-tile">
+            <div class="photo-tile-img"><img src="assets/real-jelly-cake.webp" alt="Реальное фото: фруктовый заливной ПП-торт с ягодами в прозрачном желе на агар-агаре" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Фруктовый заливной ПП-торт на агар-агаре (95 BYN/кг) · без желатина и белого сахара" /></div>
+            <figcaption><strong>Заливной ягодный</strong> · на агар-агаре</figcaption>
+          </figure>
+          <figure class="photo-tile">
+            <div class="photo-tile-img"><img src="assets/real-coconut-cake.webp" alt="Реальное фото: снежный бисквитный ПП-торт с кокосом, ягодным декором и мятой" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Бисквитный ПП-торт с кокосом, ягодным желе и мятой · без пшеничной муки и лактозы" /></div>
+            <figcaption><strong>Зимний бисквитный</strong> · кокос и ягоды</figcaption>
+          </figure>
+          <figure class="photo-tile">
+            <div class="photo-tile-img"><img src="assets/real-truffles.webp" alt="Реальное фото: шоколадные трюфели ручной работы в кокосе и какао" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Трюфели ручной работы на стевии (6,50–7 BYN/шт., набор 10 шт. — 62 BYN)" /></div>
+            <figcaption><strong>Трюфели на стевии</strong> · кокос и какао</figcaption>
+          </figure>
+        </div>
         <div class="cols">
           <div>
             <h3>ПП-торты на заказ</h3>
@@ -991,7 +1079,8 @@
         <div class="sec-head"><span class="sec-num" aria-hidden="true">07</span><h2>Подарочные наборы и культурная программа</h2></div>
         <p class="sec-intro">Не просто коробка, а бережный подарок к дню рождения, Новому году, Рождеству или просто к чаю. В каждый набор вкладывается открытка с японской печатью ханко и сухоцвет.</p>
         <figure class="plate chapter-plate">
-          <img src="assets/gifts.webp" alt="Акварельная иллюстрация: подарочный набор — коробка, завёрнутая в фуросики цвета индиго, открытая коробочка вагаси, свеча в банке и открытка ручной работы" width="1400" height="933" loading="lazy" />
+          <img src="assets/real-dango-gift.webp" alt="Реальное фото: праздничный бокс ханами-данго с глазурью матча, ягодами и красной лентой" width="1200" height="800" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · праздничный бокс ханами-данго с матчей, ягодами и красной лентой" />
+          <figcaption>Реальное фото · праздничный бокс ханами-данго с матчей, ягодами и красной лентой.</figcaption>
         </figure>
         <div class="cards">
           <div class="card">
@@ -1106,7 +1195,7 @@
                 </div></details>
                 <p><strong>Мерки:</strong> для кимоно достаточно дистанционных мерок (рост). Для остальных изделий понадобятся 1–2 примерки в Минске.</p>
               </div>
-              <img class="side-img" src="assets/board-kimono.webp" alt="Акварельная иллюстрация: кимоно и хаори на деревянной стойке, рядом сложенные отрезы натуральных тканей и корзинка с нитками" width="1400" height="933" loading="lazy" />
+              <img class="side-img" src="assets/real-kimono.webp" alt="Реальное фото: юката ручного пошива из натурального хлопка с поясом оби" width="1000" height="750" loading="lazy" decoding="async" data-zoom data-caption="Реальное фото · японская юката и пояс оби ручного пошива из натуральных тканей" />
             </div>
 
             <div class="cols cols-extra-top">
@@ -1508,6 +1597,43 @@
           if (link) window.setTimeout(function () { link.blur(); }, 180);
         });
       })();
+      (function () {
+        function initLightbox() {
+          var dlg = document.getElementById('photo-lightbox');
+          if (!dlg || typeof dlg.showModal !== 'function') return;
+          var imgEl = document.getElementById('lightbox-img');
+          var capEl = document.getElementById('lightbox-cap');
+          var ctaEl = document.getElementById('lightbox-cta');
+          var closeBtn = document.getElementById('lightbox-close');
+          document.addEventListener('click', function (e) {
+            var target = e.target.closest('img[data-zoom]');
+            if (!target) return;
+            var src = target.getAttribute('src');
+            var cap = target.getAttribute('data-caption') || target.getAttribute('alt') || '';
+            imgEl.src = src;
+            imgEl.alt = target.getAttribute('alt') || cap;
+            capEl.textContent = cap;
+            ctaEl.href = 'https://t.me/YUJIN_YUMEKO?text=' + encodeURIComponent('Здравствуйте! Понравилось фото на сайте («' + cap + '»). Хочу обсудить заказ.');
+            dlg.showModal();
+          });
+          if (closeBtn) closeBtn.addEventListener('click', function () { dlg.close(); });
+          dlg.addEventListener('click', function (e) {
+            if (e.target === dlg) dlg.close();
+          });
+        }
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initLightbox);
+        else initLightbox();
+      })();
     </script>
+    <dialog class="lightbox" id="photo-lightbox" aria-label="Просмотр фотографии">
+      <div class="lightbox-inner">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть фото">&times;</button>
+        <img class="lightbox-img" id="lightbox-img" src="assets/real-hero-wagashi.webp" alt="" />
+        <div class="lightbox-bar">
+          <p class="lightbox-cap" id="lightbox-cap"></p>
+          <a class="lightbox-cta" id="lightbox-cta" href="https://t.me/YUJIN_YUMEKO" target="_blank" rel="noopener noreferrer">Хочу такой заказ · Telegram →</a>
+        </div>
+      </div>
+    </dialog>
   </body>
 </html>
