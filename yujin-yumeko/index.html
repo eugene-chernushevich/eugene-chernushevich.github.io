@@ -393,7 +393,12 @@
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
       }
-    </style>
+    
+.full-menu-details{max-width:1100px;margin:28px auto;padding:0 16px}
+.full-menu-details>summary{font-weight:700;font-size:1.15rem;cursor:pointer;padding:18px 20px;background:#f3ead9;border:1px solid #d8c9a3;border-radius:12px;text-align:center}
+.full-menu-details[open]>summary{border-radius:12px 12px 0 0}
+.full-menu-details .wrap{max-width:none;margin:0;padding:0}
+</style>
     <noscript><style>.float-nav.is-hidden { opacity: 1; pointer-events: auto; transform: translateX(-50%); }</style></noscript>
   </head>
   <body id="top">
