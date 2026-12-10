@@ -1324,6 +1324,28 @@ img[data-zoom]:focus-visible,a:focus-visible,summary:focus-visible,button:focus-
 .yy-gift img[src*="yukata-full"],.yy-gift img[src*="real-kimono-apple"]{aspect-ratio:3/4!important}
 main>section{padding-top:clamp(36px,6vw,64px)!important;padding-bottom:clamp(36px,6vw,64px)!important}
 </style>
+
+<style id="stage17-mobile-soft">
+/* Stage 17: no burning red anywhere, readable mobile grids, no empty card bottoms */
+.card,.cards .card,#podarki .cards .card,#gifts .cards .card,.quick-card.yy-priority{
+  background:linear-gradient(165deg,#fffdf8,#fbf4e6)!important;background-image:linear-gradient(165deg,#fffdf8,#fbf4e6)!important;
+  color:#34352c!important;border:1px solid #ddd0ba!important;box-shadow:0 6px 18px rgba(100,84,56,.07)!important;min-height:0!important}
+.card h3,.card p,.card li,.quick-card.yy-priority h3,.quick-card.yy-priority .quick-desc{color:#34352c!important}
+.card .card-price,.quick-price{color:#3d5568!important}
+.tag{background:#f3e9dc!important;color:#6b5a44!important;border:1px solid #e0d0b4!important}
+.yy-nav-order{background:#46586a!important;color:#fffdf8!important;border-color:#46586a!important}
+.btn,.card-order-link{white-space:normal!important;text-align:center;hyphens:none!important}
+.quick-desc,.card p,.card li{hyphens:none!important;text-overflow:clip!important;-webkit-line-clamp:unset!important}
+.yy-ill-label{font-size:.85rem;padding:3px 10px}
+.review-card,.yy-sell-card,.yy-dir{min-height:0!important}
+@media(max-width:640px){
+  .quick-grid{grid-template-columns:1fr!important}
+  .cards,.review-grid{grid-template-columns:1fr!important}
+  .photo-gallery,.photo-gallery.cols-4,.yy-gift-grid,.yy-ill-grid{grid-template-columns:1fr 1fr!important}
+  .sec-head{margin-bottom:16px!important}
+  .quick-copy,.card{padding:14px!important}
+}
+</style>
 </head>
   <body id="top">
     <a class="skip-link" href="#main-content">К основному содержанию</a>
@@ -1356,39 +1378,7 @@ main>section{padding-top:clamp(36px,6vw,64px)!important;padding-bottom:clamp(36p
 
 
     <main id="main-content">
-    <section class="quick-start" id="povsednevnoe" aria-labelledby="povsednevnoe-title">
-      <div class="wrap">
-        <div class="quick-head">
-          <p class="quick-kicker">Декабрь: сначала подарки, дальше по сценариям</p>
-          <h2 id="povsednevnoe-title">С чего начать</h2>
-          <p>Сначала подарочные наборы к Новому году 2027, затем рационы для повторных заказов, моти и шоколад для удовольствия, торты к событию и хлеб на каждый день.</p>
-        </div>
-        <div class="quick-grid"><a class="quick-card yy-priority" href="#podarki"><figure class="quick-visual" aria-hidden="true"><img src="assets/ill-gift-set.svg?v=stage8" alt="Иллюстрация: подарочный набор в деревянной коробке" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Хит декабря · Новый год 2027</span><h3>Подарочные наборы к Новому году 2027</h3><span class="quick-desc">Сначала подарки: моти, шоколад и трюфели, ёкан, печенье и чай в коробке или фуросики. Подарок не только еда: кимоно и юката, фуросики, свечи, мыло, бумага и открытки ручной работы. На картинке иллюстрация набора.</span><span class="quick-price">от 45 BYN<br>О-сэти от 350 BYN</span><span class="quick-link">Смотреть подарки →</span></div></a><a class="quick-card" href="#racion">
-            <figure class="quick-visual" aria-hidden="true">
-              <img src="assets/quick-rations.webp?v=stage8" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: домашние блюда рациона" width="1200" height="800" loading="lazy" decoding="async">
-              
-            </figure>
-            <div class="quick-copy">
-              <span class="tag">Рационы и подписка</span>
-              <h3>Рацион на 3 и 7 дней</h3><span class="quick-desc">Готовая домашняя еда на несколько дней, меню под ваши ограничения.</span>
-              <span class="quick-price">110 BYN <small>/ пробные 3 дня</small><br>250 BYN <small>/ 7 дней</small><br>900 BYN <small>/ подписка на 4 недели</small></span>
-              <span class="quick-link">Состав и форматы →</span>
-            </div>
-          </a><a class="quick-card" href="#vagasi">
-            <figure class="quick-visual" aria-hidden="true">
-              <img src="assets/ill-daifuku.svg" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Иллюстрация: дайфуку с клубникой на тарелке" width="1200" height="800" loading="lazy" decoding="async">
-              
-            </figure>
-            <div class="quick-copy">
-              <span class="tag">Моти про запас</span>
-              <h3>Сет моти 8 штук</h3><span class="quick-desc">Моти - мягкий десерт из рисового теста с начинкой, большой, 80-90 г. На картинке иллюстрация тарелки моти.</span>
-              <span class="quick-price">от 10 BYN <small>/ шт.</small><br>-10 % <small>/ сет 8 шт.</small><br>-15 % <small>/ сет 12 шт.</small></span>
-              <span class="quick-link">Вкусы и цены →</span>
-            </div>
-          </a><a class="quick-card" href="#torty"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-coconut-cake.webp?v=stage8" alt="Реальное фото: кокосовый торт" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Хит мастерской</span><h3>Торты на стевии</h3><span class="quick-desc">Торты с муссом и ягодами под ваши ограничения, без пшеничной муки.</span><span class="quick-price">миди-бенто 850 г - 75 BYN<br>торты от 1 кг - от 95 BYN / кг</span><span class="quick-link">Торты и цены →</span></div></a></div><p class="yy-custom"><b>Не нашли нужное?</b> Напишите нам - соберем индивидуально. Обсудим в переписке или на созвоне, что еще умеет мастерская, в рамках закона и наших возможностей: еда под ваши ограничения, пошив и ремесла.</p></div>
-    </section>
-
-<section id="podarki">
+    <section id="podarki">
         <div class="sec-head"><span class="sec-num" aria-hidden="true">01</span><h2>Новый год 2027 и подарочные наборы</h2></div>
 <p class="price-line">готовые наборы - от 45 BYN, О-сэти - от 350 BYN.</p><div class="yy-shide" aria-hidden="true"></div><div class="yy-ny-theme"><figure><img width="720" height="480" src="assets/ill-kadomatsu.svg" alt="Иллюстрация: Кадомацу - сосна, бамбук и слива к Новому году" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br><b>Кадомацу</b> - сосна, бамбук и слива у входа: долголетие, стойкость и обновление. Так в Японии встречают Новый год, тихо и с теплом.</figcaption></figure></div><div class="yy-ny-open" id="ny2027"><div class="ny-head">
             <p class="quick-kicker">Новый год 2027 · предзаказ до 26 декабря</p>
@@ -1502,6 +1492,39 @@ main>section{padding-top:clamp(36px,6vw,64px)!important;padding-bottom:clamp(36p
         
               
 <div class="order-cta-row"><a data-goal="order_telegram" class="card-order-link primary" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80." target="_blank" rel="noopener noreferrer">Обсудить подарок →</a><a data-goal="call_click" class="card-order-link" href="tel:+375447431413">Позвонить</a></div></section>
+<section class="quick-start" id="povsednevnoe" aria-labelledby="povsednevnoe-title">
+      <div class="wrap">
+        <div class="quick-head">
+          <p class="quick-kicker">Декабрь: сначала подарки, дальше по сценариям</p>
+          <h2 id="povsednevnoe-title">С чего начать</h2>
+          <p>Сначала подарочные наборы к Новому году 2027, затем рационы для повторных заказов, моти и шоколад для удовольствия, торты к событию и хлеб на каждый день.</p>
+        </div>
+        <div class="quick-grid"><a class="quick-card yy-priority" href="#podarki"><figure class="quick-visual" aria-hidden="true"><img src="assets/ill-gift-set.svg?v=stage8" alt="Иллюстрация: подарочный набор в деревянной коробке" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="yy-ill-label">Иллюстрация</span><span class="tag">Хит декабря · Новый год 2027</span><h3>Подарочные наборы к Новому году 2027</h3><span class="quick-desc">Сначала подарки: моти, шоколад и трюфели, ёкан, печенье и чай в коробке или фуросики. Подарок не только еда: кимоно и юката, фуросики, свечи, мыло, бумага и открытки ручной работы. На картинке иллюстрация набора.</span><span class="quick-price">от 45 BYN<br>О-сэти от 350 BYN</span><span class="quick-link">Смотреть подарки →</span></div></a><a class="quick-card" href="#racion">
+            <figure class="quick-visual" aria-hidden="true">
+              <img src="assets/quick-rations.webp?v=stage8" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: домашние блюда рациона" width="1200" height="800" loading="lazy" decoding="async">
+              
+            </figure>
+            <div class="quick-copy">
+              <span class="tag">Рационы и подписка</span>
+              <h3>Рацион на 3 и 7 дней</h3><span class="quick-desc">Готовая домашняя еда на несколько дней, меню под ваши ограничения.</span>
+              <span class="quick-price">110 BYN <small>/ пробные 3 дня</small><br>250 BYN <small>/ 7 дней</small><br>900 BYN <small>/ подписка на 4 недели</small></span>
+              <span class="quick-link">Состав и форматы →</span>
+            </div>
+          </a><a class="quick-card" href="#vagasi">
+            <figure class="quick-visual" aria-hidden="true">
+              <img src="assets/ill-daifuku.svg" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Иллюстрация: дайфуку с клубникой на тарелке" width="1200" height="800" loading="lazy" decoding="async">
+              
+            </figure>
+            <div class="quick-copy"><span class="yy-ill-label">Иллюстрация</span>
+              <span class="tag">Моти про запас</span>
+              <h3>Сет моти 8 штук</h3><span class="quick-desc">Моти - мягкий десерт из рисового теста с начинкой, большой, 80-90 г. На картинке иллюстрация тарелки моти.</span>
+              <span class="quick-price">от 10 BYN <small>/ шт.</small><br>-10 % <small>/ сет 8 шт.</small><br>-15 % <small>/ сет 12 шт.</small></span>
+              <span class="quick-link">Вкусы и цены →</span>
+            </div>
+          </a><a class="quick-card" href="#torty"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-coconut-cake.webp?v=stage8" alt="Реальное фото: кокосовый торт" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Хит мастерской</span><h3>Торты на стевии</h3><span class="quick-desc">Торты с муссом и ягодами под ваши ограничения, без пшеничной муки.</span><span class="quick-price">миди-бенто 850 г - 75 BYN<br>торты от 1 кг - от 95 BYN / кг</span><span class="quick-link">Торты и цены →</span></div></a></div><p class="yy-custom"><b>Не нашли нужное?</b> Напишите нам - соберем индивидуально. Обсудим в переписке или на созвоне, что еще умеет мастерская, в рамках закона и наших возможностей: еда под ваши ограничения, пошив и ремесла.</p></div>
+    </section>
+
+
 
       <section class="reviews-strip" id="otzyvy" aria-label="Отзывы и репутация">
       <div class="wrap">
