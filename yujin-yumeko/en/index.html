@@ -385,6 +385,318 @@
 .full-menu-details>summary{font-weight:700;font-size:1.15rem;cursor:pointer;padding:18px 20px;background:#f3ead9;border:1px solid #d8c9a3;border-radius:12px;text-align:center}
 .full-menu-details[open]>summary{border-radius:12px 12px 0 0}
 .full-menu-details .wrap{max-width:none;margin:0;padding:0}
+
+      /* Design pass 2026-12-10: warm cookbook, hanko seal, editorial chapters. */
+      :root {
+        --paper: #f7f0e2;
+        --paper-deep: #eadfc9;
+        --card: #fffaf0;
+        --ink: #282b21;
+        --olive: #39462f;
+        --olive-deep: #2d3827;
+        --gold: #c99a4b;
+        --gold-soft: #e5c98f;
+        --hanko: #a93e2c;
+        --indigo: #2f4858;
+        --line: #d8c9ad;
+        --shadow: 0 22px 55px rgba(64, 48, 25, .13);
+      }
+      body {
+        background-color: var(--paper);
+        background-image:
+          radial-gradient(circle at 18% 8%, rgba(201, 154, 75, .10), transparent 30rem),
+          radial-gradient(rgba(101, 84, 55, .055) .65px, transparent .75px),
+          linear-gradient(180deg, #f8f1e4 0%, #f5eddc 46%, #f7f0e2 100%);
+        background-size: auto, 7px 7px, auto;
+      }
+      ::selection { background: #e8c98d; color: #2d3827; }
+      .cover { padding-top: 22px; }
+      .cover-sheet {
+        border: 1px solid rgba(229, 201, 143, .34);
+        border-radius: 30px;
+        background:
+          radial-gradient(circle at 82% 18%, rgba(244, 199, 126, .22), transparent 24rem),
+          radial-gradient(rgba(255, 250, 240, .045) .7px, transparent .8px),
+          linear-gradient(145deg, #46543a 0%, var(--olive) 48%, var(--olive-deep) 100%);
+        background-size: auto, 8px 8px, auto;
+        box-shadow: 0 30px 75px rgba(54, 48, 28, .24);
+      }
+      .cover-sheet::before {
+        content: "";
+        position: absolute;
+        inset: 13px;
+        border: 1px solid rgba(229, 201, 143, .34);
+        border-radius: 22px;
+        pointer-events: none;
+      }
+      .lang-switch { position: relative; z-index: 2; }
+      .cover-signature img {
+        width: 54px;
+        height: 54px;
+        padding: 5px;
+        border: 1px solid rgba(229, 201, 143, .72);
+        border-radius: 50%;
+        background: #f7f0e2;
+        box-shadow: 0 0 0 4px rgba(247, 240, 226, .10), 0 8px 20px rgba(0, 0, 0, .18);
+      }
+      .cover-orn { color: var(--gold-soft); }
+      .cover h1 { text-shadow: 0 2px 24px rgba(0, 0, 0, .16); }
+      .cover-sub { max-width: 19em; color: #f0ddba; }
+      .cover .hero-facts {
+        padding: 13px 0;
+        border-top: 1px solid rgba(229, 201, 143, .34);
+        border-bottom: 1px solid rgba(229, 201, 143, .34);
+      }
+      .cover .btn { box-shadow: 0 10px 24px rgba(0, 0, 0, .20); }
+      .cover-plate {
+        padding: 11px 11px 7px;
+        border: 1px solid rgba(229, 201, 143, .55);
+        border-radius: 22px;
+        background: linear-gradient(160deg, #fff8ea, #f3e5cb);
+        transform: rotate(.65deg);
+        box-shadow: 0 28px 60px rgba(0, 0, 0, .30);
+      }
+      .cover-plate img { border-radius: 15px; filter: saturate(1.06) contrast(1.03); }
+      .cover-plate figcaption, .plate figcaption, .photo-tile figcaption {
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 14px;
+      }
+      section { padding-top: 68px; }
+      #racion, #torty, #podarki, #zakaz, #poshiv,
+      #meals, #cakes, #gifts, #ordering, #sewing {
+        background: rgba(228, 233, 217, .34);
+        box-shadow: 0 0 0 100vmax rgba(228, 233, 217, .34);
+        clip-path: inset(0 -100vmax);
+      }
+      #vagasi, #hleb, #otzyvy, #kuhnya, #remesla,
+      #wagashi, #bread, #reviews, #kitchen, #crafts {
+        background: rgba(243, 225, 217, .30);
+        box-shadow: 0 0 0 100vmax rgba(243, 225, 217, .30);
+        clip-path: inset(0 -100vmax);
+      }
+      .sec-head { gap: 11px; margin-bottom: 24px; }
+      .sec-head::after {
+        width: min(190px, 52vw);
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--gold), var(--hanko), var(--gold), transparent);
+        opacity: 1;
+      }
+      .sec-num {
+        width: 43px;
+        height: 43px;
+        flex-basis: 43px;
+        border: 1px solid rgba(255, 250, 240, .55);
+        border-radius: 8px;
+        background: var(--hanko);
+        color: #fffaf0;
+        box-shadow: inset 0 0 0 3px rgba(255, 250, 240, .16), 0 7px 16px rgba(135, 53, 34, .22);
+        transform: rotate(-2.5deg);
+      }
+      .sec-num.sec-num-index { font-size: 8px; letter-spacing: .04em; }
+      section.app .sec-num { background: var(--indigo); color: #fffaf0; }
+      h2 { letter-spacing: -.02em; }
+      .price-line {
+        padding: 11px 18px;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        font-family: var(--serif);
+        font-size: 19px;
+        font-style: italic;
+        font-weight: 600;
+      }
+      .sec-intro { line-height: 1.62; }
+      section > h3, .cols h3, .sweet-week > h3 {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+      section > h3::after, .cols h3::after, .sweet-week > h3::after {
+        content: "";
+        flex: 1 1 auto;
+        height: 1px;
+        background: linear-gradient(90deg, var(--line), transparent);
+      }
+      .quick-kicker { color: var(--hanko); }
+      .quick-card, .card, .step, .review-card {
+        border-color: #ddcfb4;
+        border-radius: 19px;
+        background: linear-gradient(165deg, #fffdf7, #fff8ea);
+        box-shadow: 0 12px 32px rgba(64, 48, 25, .08);
+      }
+      .quick-card { border-top: 3px solid var(--gold); }
+      .quick-visual img, .photo-tile img, .ny-card-photo img, .side-img {
+        filter: saturate(1.07) contrast(1.035);
+      }
+      .quick-visual { height: 205px; }
+      .quick-visual img { height: 205px; }
+      .quick-visual figcaption {
+        right: 11px;
+        bottom: 11px;
+        padding: 4px 9px;
+        border: 1px solid rgba(255, 250, 240, .38);
+        background: rgba(45, 56, 39, .78);
+        font-family: var(--serif);
+        font-style: italic;
+        font-size: 13px;
+      }
+      .card .tag, .quick-card .tag {
+        border: 1px solid rgba(101, 113, 77, .28);
+        background: rgba(228, 233, 217, .72);
+        letter-spacing: .055em;
+        text-transform: uppercase;
+      }
+      .quick-price, .card .card-price {
+        font-family: var(--serif);
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: .005em;
+      }
+      .card .card-price { font-size: 31px; }
+      .quick-price small, .card .card-price small { font-family: var(--sans); }
+      .card { box-shadow: inset 0 3px 0 rgba(201, 154, 75, .72), 0 12px 32px rgba(64, 48, 25, .07); }
+      .plate, .photo-tile {
+        padding: 9px;
+        border-color: #ddcfb4;
+        border-radius: 20px;
+        background: linear-gradient(165deg, #fffdf7, #f8eed9);
+        box-shadow: 0 16px 38px rgba(64, 48, 25, .11);
+      }
+      .plate img, .photo-tile-img { border-radius: 14px; }
+      .photo-tile figcaption { padding: 10px 6px 4px; }
+      .side-img {
+        border: 9px solid #fff8ea;
+        border-radius: 21px;
+        outline: 1px solid #ddcfb4;
+        box-shadow: 0 20px 45px rgba(64, 48, 25, .15);
+      }
+      .note { border-left: 4px solid var(--gold); border-radius: 8px 14px 14px 8px; }
+      .note.matcha { border-left-color: var(--olive-2); }
+      .note.indigo { border-left-color: var(--indigo); }
+      .prices { border-top-color: #cbb98f; }
+      .price-row { padding: 12px 3px; }
+      .price-row .dots { border-bottom-color: #b7a37c; }
+      .price-row .sum { font-family: var(--serif); font-size: 19px; font-weight: 700; }
+      details { border-color: #ddcfb4; border-radius: 15px; background: rgba(255, 250, 240, .88); }
+      summary::after {
+        display: inline-grid;
+        place-items: center;
+        width: 30px;
+        height: 30px;
+        border: 1px solid rgba(169, 62, 44, .34);
+        border-radius: 50%;
+        background: #f7ead9;
+        font-size: 19px;
+      }
+      .toc-list a { border-radius: 12px; }
+      .t-num { color: var(--hanko); }
+      .ny-sheet {
+        border-color: #d9bd83;
+        background:
+          radial-gradient(circle at 88% 8%, rgba(201, 154, 75, .18), transparent 18rem),
+          linear-gradient(155deg, #fffdf7 0%, #f8ecd6 100%);
+      }
+      .review-card { position: relative; overflow: hidden; padding: 22px; }
+      .review-card::before {
+        content: "“";
+        position: absolute;
+        top: -24px;
+        right: 14px;
+        color: rgba(169, 62, 44, .13);
+        font: 700 92px/1 var(--serif);
+        pointer-events: none;
+      }
+      .review-badge {
+        border: 1px solid rgba(169, 62, 44, .30);
+        background: #f7e4d7;
+        color: #873522;
+        text-transform: uppercase;
+      }
+      .review-quote { position: relative; font-family: var(--serif); font-size: 19px; font-style: italic; line-height: 1.45; }
+      .contact-strip-inner {
+        border-color: #d9bd83;
+        background: linear-gradient(140deg, rgba(255, 253, 247, .96), rgba(248, 236, 214, .94));
+        box-shadow: 0 14px 34px rgba(64, 48, 25, .09);
+      }
+      .step::before {
+        display: inline-grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        border-radius: 8px;
+        background: var(--indigo);
+        color: #fffaf0;
+        font-size: 20px;
+        box-shadow: inset 0 0 0 3px rgba(255, 250, 240, .15);
+        transform: rotate(-2deg);
+      }
+      .fan-feature { border-color: #d9bd83; background: linear-gradient(115deg, rgba(228, 233, 217, .66), rgba(255, 248, 234, .88)); }
+      .float-nav {
+        border-color: rgba(216, 201, 173, .92);
+        background: rgba(255, 250, 240, .96);
+        box-shadow: 0 14px 38px rgba(45, 56, 39, .22);
+      }
+      .float-nav a:first-child { background: linear-gradient(145deg, #bd4b35, var(--hanko)); }
+      footer .f-title { display: flex; align-items: center; gap: 12px; font-size: 34px; }
+      footer .f-title img {
+        width: 46px;
+        height: 46px;
+        margin: 0;
+        padding: 4px;
+        border: 1px solid #d9bd83;
+        border-radius: 50%;
+        background: #fffaf0;
+        object-fit: contain;
+        vertical-align: middle;
+      }
+      @media (hover: hover) and (pointer: fine) {
+        .card, .review-card, .photo-tile { transition: transform .22s ease, box-shadow .22s ease; }
+        .card:hover, .review-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(64, 48, 25, .13); }
+        .photo-tile:hover { transform: translateY(-3px); }
+        .toc-list a:hover { transform: translateX(3px); }
+      }
+      @media (max-width: 900px) {
+        section { padding-top: 58px; }
+        .quick-visual, .quick-visual img { height: 190px; }
+      }
+      @media (max-width: 640px) {
+        .cover { padding-top: 10px; }
+        .cover-sheet { padding: 22px 20px 24px; border-radius: 24px; }
+        .cover-sheet::before { inset: 8px; border-radius: 18px; }
+        .cover-main { display: flex; flex-direction: column; gap: 16px; }
+        .cover-copy { display: contents; }
+        .cover-signature { order: 1; margin-bottom: 0; }
+        .cover h1 { order: 2; margin: 0; font-size: clamp(52px, 15vw, 66px); }
+        .cover-plate { order: 3; width: 100%; margin: 2px 0; transform: rotate(.35deg); }
+        .cover-plate img { aspect-ratio: 4 / 3; }
+        .cover-sub { order: 4; margin: 2px 0 0; font-size: 23px; line-height: 1.28; }
+        .cover .lead { order: 5; margin: 0; }
+        .cover .hero-facts { order: 6; }
+        .cover-btns { order: 7; margin-top: 2px; }
+        .cover-note { order: 8; margin-top: 0; }
+        .cover-signature img { width: 46px; height: 46px; }
+        section { padding-top: 52px; }
+        .sec-head { margin-bottom: 20px; }
+        .sec-num { width: 38px; height: 38px; flex-basis: 38px; }
+        .price-line { padding-inline: 8px; font-size: 18px; }
+        .quick-visual, .quick-visual img { height: 218px; min-height: 218px; }
+        .quick-copy { padding: 17px 18px 19px; }
+        .card { padding: 20px; }
+        .photo-gallery { gap: 14px; }
+        .photo-tile { padding: 8px; }
+        .side-img { border-width: 7px; }
+        .review-card { padding: 20px; }
+        footer .f-title { font-size: 31px; }
+      }
+
+      .mascot-seal { display: flex; align-items: center; gap: 14px; margin: 22px 0 4px; }
+      .mascot-seal img { width: 64px; height: 64px; border-radius: 14px; box-shadow: 0 8px 20px rgba(135, 53, 34, .18); transform: rotate(-2deg); }
+      .mascot-seal figcaption { color: var(--muted); font-family: var(--serif); font-size: 17px; font-style: italic; }
+
+      @media (max-width: 640px) {
+        .full-menu-details { padding-left: 20px; padding-right: 20px; }
+        .sec-intro { padding-left: 4px; padding-right: 4px; }
+      }
 </style>
 <noscript><style>.float-nav.is-hidden{opacity:1;pointer-events:auto;transform:translateX(-50%)}</style></noscript>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FoodEstablishment","@id":"https://eugene-chernushevich.github.io/yujin-yumeko/#business","name":"Yujin & Yumeko","url":"https://eugene-chernushevich.github.io/yujin-yumeko/en/","telephone":"+375445732529","priceRange":"BYN","image":"https://eugene-chernushevich.github.io/yujin-yumeko/assets/og-yujin-yumeko.jpg","logo":"https://eugene-chernushevich.github.io/yujin-yumeko/assets/favicon.svg","openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"10:00","closes":"21:00"},"description":"Home kitchen & Japanese sweets made to order in Minsk (self-employed Yauheni Charnushevich, NPD UNP AE5032106). No added white sugar, wheat flour or lactose; vegetarian options. Weekly meal prep handed over in full, at once.","address":{"@type":"PostalAddress","addressLocality":"Minsk","addressCountry":"BY"},"areaServed":{"@type":"City","name":"Minsk"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are sugar-free desserts suitable for diabetes?","acceptedAnswer":{"@type":"Answer","text":"Desserts contain no added white sugar (sweetened with liquid stevia), but they are not certified diabetic food. Rice flour, buckwheat flour, adzuki paste and fruit naturally contain carbohydrates that raise blood glucose — please consult your doctor. Tell us in advance and we can recommend lower-carb choices (stevia chocolate truffles, agar yokan, cottage-cheese treats)."}},{"@type":"Question","name":"Do you count calories or macros?","acceptedAnswer":{"@type":"Answer","text":"No calorie/macro counting and no medical advice. Share any dietary restrictions from your doctor and we will confirm what can be safely accommodated before deposit."}},{"@type":"Question","name":"Can you accommodate allergies?","acceptedAnswer":{"@type":"Answer","text":"Please disclose allergies before ordering. This is a home kitchen without a sterile allergen-free zone: severe active celiac disease or high sensitivity to nut traces cannot be accommodated."}},{"@type":"Question","name":"How should orders be stored?","acceptedAnswer":{"@type":"Answer","text":"All food is preservative-free. Homemade soups and fresh salads stay safe at +2…+6 °C for 48–72 hours, and 7-day meal plans are handed over in full, at once - most dishes (soups, hot dishes, bread) freeze well, so the food comfortably lasts the whole week. Fresh XXL mochi: +2…+6 °C up to 48 h; cakes: up to 72 h; “Winter Kyoto” box, craft chocolate & cookies: 7–14 days."}},{"@type":"Question","name":"Can I order for Sunday?","acceptedAnswer":{"@type":"Answer","text":"Normally no cooking on Sundays; if schedule allows, Sunday cooking can be arranged ahead by agreement. Ready orders can be handed over by arrangement."}},{"@type":"Question","name":"Do you use pork or gelatin?","acceptedAnswer":{"@type":"Answer","text":"Never. Zero pork and zero pork gelatin — only agar-agar (yokan, marmalade), beef gelatin (jelly cakes), poultry, beef, seafood or vegetarian ingredients. If strict halal sourcing matters, mention it upfront to verify specific products."}},{"@type":"Question","name":"How do pickup and delivery work?","acceptedAnswer":{"@type":"Answer","text":"Pickup is in Minsk’s Sovetsky District, 5 minutes from Komarovsky Market (Yakub Kolas Square metro); exact address shared after confirming your order. Across Minsk, we can send your order via Yandex Delivery at the service tariff paid by the buyer."}}]}]}</script>
@@ -528,7 +840,7 @@
 </div></details>
 <section id="faq"><div class="sec-head"><span class="sec-num" aria-hidden="true">13</span><h2>Frequently asked questions</h2></div><p class="sec-intro">Diabetes &amp; carbs, allergies, storage, timing and delivery — honest answers.</p><details><summary>Are sugar-free desserts suitable for diabetes?</summary><div class="body">Desserts contain no added white sugar (sweetened with liquid stevia), but they are not certified diabetic food. Rice flour, buckwheat flour, adzuki paste and fruit naturally contain carbohydrates that raise blood glucose — please consult your doctor. Tell us in advance and we can recommend lower-carb choices (stevia chocolate truffles, agar yokan, cottage-cheese treats).</div></details><details><summary>Do you count calories or macros?</summary><div class="body">No calorie/macro counting and no medical advice. Share any dietary restrictions from your doctor and we will confirm what can be safely accommodated before deposit.</div></details><details><summary>Can you accommodate allergies?</summary><div class="body">Please disclose allergies before ordering. This is a home kitchen without a sterile allergen-free zone: severe active celiac disease or high sensitivity to nut traces cannot be accommodated.</div></details><details><summary>How should orders be stored?</summary><div class="body">All food is preservative-free. Homemade soups and fresh salads stay safe at +2…+6 °C for 48–72 hours, and 7-day meal plans are handed over in full, at once - most dishes (soups, hot dishes, bread) freeze well, so the food comfortably lasts the whole week. Fresh XXL mochi: +2…+6 °C up to 48 h; cakes: up to 72 h; “Winter Kyoto” box, craft chocolate &amp; cookies: 7–14 days.</div></details><details><summary>Can I order for Sunday?</summary><div class="body">Normally no cooking on Sundays; if schedule allows, Sunday cooking can be arranged ahead by agreement. Ready orders can be handed over by arrangement.</div></details><details><summary>Do you use pork or gelatin?</summary><div class="body">Never. Zero pork and zero pork gelatin — only agar-agar (yokan, marmalade), beef gelatin (jelly cakes), poultry, beef, seafood or vegetarian ingredients. If strict halal sourcing matters, mention it upfront to verify specific products.</div></details><details><summary>How do pickup and delivery work?</summary><div class="body">Pickup is in Minsk’s Sovetsky District, 5 minutes from Komarovsky Market (Yakub Kolas Square metro); exact address shared after confirming your order. Across Minsk, we can send your order via Yandex Delivery at the service tariff paid by the buyer.</div></details></section>
 </main>
-<footer><div class="wrap"><hr class="divider divider-compact" /><div class="f-title"><img src="../assets/fan-uchiwa.webp" srcset="../assets/fan-uchiwa-600.webp 600w, ../assets/fan-uchiwa.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="" width="750" height="886" loading="lazy" decoding="async" />Yujin &amp; Yumeko</div><div class="two-col-foot"><p>Home kitchen &amp; Japanese sweets made to order in Minsk. Contact via phone, Telegram, WhatsApp or Viber; menu, price and date confirmed in advance.</p><p>Pickup: Sovetsky District, 5 min from Komarovsky Market (Yakub Kolas Square metro), or assisted Yandex Delivery across Minsk at service rate.</p></div><p class="button-row button-row-top-16"><a data-goal="telegram_click" class="btn mini" href="https://t.me/YUJIN_YUMEKO" target="_blank" rel="noopener noreferrer">Message on Telegram</a><a data-goal="call_click" class="btn mini ghost no-left-margin" href="tel:+375445732529">Call +375 44 573-25-29</a><a class="btn mini ghost no-left-margin" href="#top">Back to top</a></p><p class="footer-note">All prices are in BYN. Individual consumer orders only (no B2B invoices). Final price is always confirmed before deposit.</p><div class="legal-box" role="contentinfo" aria-label="Provider legal details"><p><strong>Official showcase information:</strong> informational showcase website (not an e-commerce store; order details and dates are agreed directly via messenger or phone).</p><p><strong>Provider:</strong> Yauheni Charnushevich (Чернушевич Евгений Юрьевич), individual self-employed payer of Belarus Professional Income Tax (NPD), <strong>UNP AE5032106</strong>. Minsk, Sovetsky District (pickup near Komarovsky Market). All settlements in BYN with an official NPD receipt.</p><p><strong>Storage &amp; delivery:</strong> fresh mochi +2…+6 °C (up to 48 h); cakes +2…+6 °C (up to 72 h); meal-plan dishes +2…+6 °C (48–72 h; most freeze well, plans handed over in full); craft chocolate, yokan &amp; cookies 7–14 days. Assisted Minsk dispatch via Yandex Delivery at service tariff paid by the buyer.</p></div></div></footer>
+<footer><div class="wrap"><hr class="divider divider-compact" /><div class="f-title"><img src="../assets/fan-uchiwa.webp" srcset="../assets/fan-uchiwa-600.webp 600w, ../assets/fan-uchiwa.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="" width="750" height="886" loading="lazy" decoding="async" />Yujin &amp; Yumeko</div><div class="two-col-foot"><p>Home kitchen &amp; Japanese sweets made to order in Minsk. Contact via phone, Telegram, WhatsApp or Viber; menu, price and date confirmed in advance.</p><p>Pickup: Sovetsky District, 5 min from Komarovsky Market (Yakub Kolas Square metro), or assisted Yandex Delivery across Minsk at service rate.</p></div><p class="button-row button-row-top-16"><a data-goal="telegram_click" class="btn mini" href="https://t.me/YUJIN_YUMEKO" target="_blank" rel="noopener noreferrer">Message on Telegram</a><a data-goal="call_click" class="btn mini ghost no-left-margin" href="tel:+375445732529">Call +375 44 573-25-29</a><a class="btn mini ghost no-left-margin" href="#top">Back to top</a></p><figure class="mascot-seal"><img src="../assets/shiba-hanko.svg" alt="Mascot seal: Genshi-san, a shiba inu" width="120" height="120" loading="lazy" decoding="async" /><figcaption>Genshi-san, guardian of the workshop</figcaption></figure><p class="footer-note">All prices are in BYN. Individual consumer orders only (no B2B invoices). Final price is always confirmed before deposit.</p><div class="legal-box" role="contentinfo" aria-label="Provider legal details"><p><strong>Official showcase information:</strong> informational showcase website (not an e-commerce store; order details and dates are agreed directly via messenger or phone).</p><p><strong>Provider:</strong> Yauheni Charnushevich (Чернушевич Евгений Юрьевич), individual self-employed payer of Belarus Professional Income Tax (NPD), <strong>UNP AE5032106</strong>. Minsk, Sovetsky District (pickup near Komarovsky Market). All settlements in BYN with an official NPD receipt.</p><p><strong>Storage &amp; delivery:</strong> fresh mochi +2…+6 °C (up to 48 h); cakes +2…+6 °C (up to 72 h); meal-plan dishes +2…+6 °C (48–72 h; most freeze well, plans handed over in full); craft chocolate, yokan &amp; cookies 7–14 days. Assisted Minsk dispatch via Yandex Delivery at service tariff paid by the buyer.</p></div></div></footer>
 <nav class="float-nav is-hidden" id="float-nav" aria-label="Quick order"><a data-goal="panel_telegram" href="https://t.me/YUJIN_YUMEKO" target="_blank" rel="noopener noreferrer">Telegram</a><a data-goal="panel_call" href="tel:+375445732529">Call</a><a data-goal="panel_menu" href="#contents">Menu</a></nav>
 <dialog class="lightbox" id="photo-lightbox" aria-label="Photo preview"><div class="lightbox-inner"><button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">&times;</button><img class="lightbox-img" id="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" /><div class="lightbox-bar"><p class="lightbox-cap" id="lightbox-cap"></p><a data-goal="lightbox_order" class="lightbox-cta" id="lightbox-cta" href="https://t.me/YUJIN_YUMEKO" target="_blank" rel="noopener noreferrer">Order similar · Telegram →</a></div></div></dialog>
 <script>

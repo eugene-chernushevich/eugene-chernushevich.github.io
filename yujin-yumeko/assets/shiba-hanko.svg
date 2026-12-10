@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Генши-сан, сиба-ину и хранитель мастерской Yujin and Yumeko</title>
+  <desc id="desc">Маленькая печать в стиле ханко с мордой рыжей сиба-ину.</desc>
+  <rect x="5" y="5" width="110" height="110" rx="16" fill="#a93e2c"/>
+  <rect x="12" y="12" width="96" height="96" rx="11" fill="none" stroke="#fff3df" stroke-width="2" opacity=".68"/>
+  <path d="M35 50 26 15l31 20Zm50 0 9-35-31 20Z" fill="#e9b96f"/>
+  <path d="M36 43 32 26l16 10Zm48 0 4-17-16 10Z" fill="#7c2d20"/>
+  <path d="M29 58c0-21 13-34 31-34s31 13 31 34c0 24-13 38-31 38S29 82 29 58Z" fill="#cf7a3e"/>
+  <path d="M35 67c5 15 13 23 25 23s20-8 25-23c-7 2-12 0-16-5-5-5-13-5-18 0-4 5-9 7-16 5Z" fill="#fff3df"/>
+  <path d="M39 57c3-3 8-3 11 0-3 3-8 3-11 0Zm31 0c3-3 8-3 11 0-3 3-8 3-11 0Z" fill="#2b211b"/>
+  <path d="M51 73c2-4 16-4 18 0 1 5-4 8-9 8s-10-3-9-8Z" fill="#2b211b"/>
+  <path d="M60 81v4m0 0c-3 3-7 3-10 1m10-1c3 3 7 3 10 1" fill="none" stroke="#7c2d20" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M39 48c4-2 8-2 11 0m20 0c3-2 7-2 11 0" fill="none" stroke="#fff3df" stroke-width="2.6" stroke-linecap="round" opacity=".9"/>
+</svg>
