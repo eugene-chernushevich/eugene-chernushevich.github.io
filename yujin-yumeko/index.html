@@ -50,6 +50,8 @@ header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1p
 .head-in{display:flex;align-items:center;gap:14px;min-height:64px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);margin-right:auto}
 .hanko{width:40px;height:40px;flex:0 0 40px;background:var(--kaki);color:#fff7ea;display:grid;place-items:center;border-radius:9px;font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.02em}
+.fan-logo{width:46px;height:46px;flex:0 0 46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+.foot-brand .fan-logo{width:54px;height:54px;flex-basis:54px}
 .brand-name{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.05}
 .brand-sub{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:2px}
 nav.main{display:flex;gap:22px}
@@ -84,6 +86,19 @@ figcaption{color:var(--muted);font-size:14px;margin-top:10px}
 .ny-strip strong{color:#fff}
 .ny-strip a.btn{background:#fff7ea;color:var(--indigo);border-color:#fff7ea}
 .ny-strip a.btn:hover{background:#fff;color:var(--indigo)}
+/* fairy-tale chapters and photo strips */
+.chapter-mark{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.chapter-mark .no{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--kaki-dark);white-space:nowrap}
+.chapter-mark .rule{flex:1;border-top:1px solid var(--line)}
+.chapter-mark img{width:54px;height:auto;mix-blend-mode:multiply;opacity:.92}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,72%);gap:14px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.strip figure{margin:0;scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.strip figcaption{font-family:var(--serif);font-style:italic;font-size:16.5px;color:var(--muted)}
+.story-line{font-family:var(--serif);font-style:italic;font-size:clamp(20px,4.6vw,26px);line-height:1.35;color:var(--indigo);max-width:34em;margin:34px auto 0;text-align:center}
+.meeting-photos{display:grid;gap:14px}
+.meeting-photos figure{margin:0}
+.final-fan{width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto 16px;box-shadow:0 0 0 3px rgba(255,247,234,.55)}
 /* sections */
 section{padding:42px 0 4px}
 .sec-head{max-width:44em;margin-bottom:22px}
@@ -203,22 +218,29 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 /* sticky mobile bar */
 .sticky-bar{display:none}
 @media (max-width:760px){
+  html{scroll-padding-top:118px}
   body{padding-bottom:0}
-  nav.main{display:none}
-  .brand-sub{display:none}
-  .brand-name{font-size:21px}
-  header .btn{display:none}
+  .head-in{flex-wrap:wrap;gap:6px 8px;padding:7px 0 0;min-height:0}
+  .fan-logo{width:36px;height:36px;flex-basis:36px}
+  .brand{gap:8px;margin-right:0}
+  .lang{margin-left:auto}
+  .brand-sub{font-size:8.5px;letter-spacing:.08em;white-space:nowrap}
+  .brand-name{font-size:16.5px;white-space:nowrap}
+  header .btn{min-height:38px;padding:6px 9px;font-size:12.5px;white-space:nowrap}
+  .lang{gap:2px;font-size:13px}.lang a,.lang span{padding:5px 7px}
+  nav.main{order:5;flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;padding:1px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
   .hero{padding-top:22px}
   .hero-grid{display:flex;flex-direction:column;gap:13px}
   .hero-copy{display:contents}
   .hero-copy .eyebrow{order:1;margin:0}
-  .hero-copy h1{order:2;margin:0;font-size:37px}
+  .hero-copy h1{order:2;margin:0;font-size:35px}
   .hero-copy .lead{order:3;margin:0}
-  .hero-photo{order:4}
-  .hero-photo figcaption{display:none}
-  .hero-copy .cta-row{order:5;margin:0}
-  .hero-copy .price-line{order:6;margin:0}
-  .hero-copy .quiet{order:7;margin:0}
+  .hero-copy .cta-row{order:4;margin:0}
+  .hero-copy .price-line{order:5;margin:0}
+  .hero-copy .quiet{order:6;margin:0}
+  .hero-photo{order:7}
   .hero-copy .chips{order:8;margin:0}
   .cta-row .btn{flex:1 1 42%;padding:12px 10px;font-size:15.5px}
   .gifts{grid-template-columns:1fr 1fr;gap:12px}
@@ -243,12 +265,17 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .doors{grid-template-columns:1fr 1fr;gap:12px}
   .door{flex-direction:column;align-items:stretch;gap:10px}
   .door img,.door .ill{width:100%;height:96px;flex-basis:96px}
-  .door .arrow{display:none}
+  .door .arrow{font-size:18px;padding:0}
   .door h3{font-size:21px}
-  .starts{gap:12px}
+  .starts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,74%);overflow-x:auto;gap:12px;padding-bottom:12px;scroll-snap-type:x mandatory}
+  .start{scroll-snap-align:start}
   .review{margin-top:20px}
   .review blockquote{font-size:23px}
-  .tariff{padding:12px 2px}
+  .tariff{padding:10px 2px}
+  .terms ul{gap:7px}
+  .step{padding:16px}
+  .final{margin-top:40px}
+  .meeting{margin-top:34px}
   .steps{gap:12px}
   .step{padding:18px}
   .step .n{margin-bottom:8px}
@@ -256,7 +283,14 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   footer{font-size:14px}
   .legal{font-size:12.5px}
   .ny-strip .btn{width:100%}
-  section{padding-top:44px}
+  section{padding-top:32px}
+  .strip img{aspect-ratio:16/10}
+  .story-line{margin-top:20px}
+  .meeting-photos{grid-template-columns:1fr 1fr}
+  .meeting-photos figure:first-child{grid-column:1/-1}
+  .meeting-photos figure:nth-child(n+2) img{aspect-ratio:1/1!important}
+  .gift img{aspect-ratio:16/10}
+  .sec-head{margin-bottom:16px}
   .sticky-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);transform:translateY(115%);transition:transform .25s ease}
   .sticky-bar.show{transform:none}
   .sticky-bar .btn{flex:1;min-height:54px;font-size:17px}
@@ -268,6 +302,9 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .row .pr{margin-left:auto}
 }
 @media (min-width:761px){
+  .strip{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible}
+  .meeting-photos{grid-template-columns:1fr 1fr}
+  .meeting-photos figure:first-child{grid-column:1/-1}
   .hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:44px}
   .gifts{grid-template-columns:1fr 1fr}
   .starts{grid-template-columns:repeat(3,1fr)}
@@ -288,10 +325,10 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 <header>
   <div class="wrap head-in">
     <a class="brand" href="#top" aria-label="Yujin &amp; Yumeko">
-      <span class="hanko" aria-hidden="true">Y&amp;Y</span>
+      <img class="fan-logo" src="assets/logo-fan-uchiwa.svg" alt="" width="46" height="46">
       <span><span class="brand-name">Yujin &amp; Yumeko</span><span class="brand-sub">Минск · семейная мастерская</span></span>
     </a>
-    <nav class="main" aria-label="Main"><a href="#season">Подарки</a><a href="#rations">Рационы</a><a href="#catalog">Каталог</a><a href="#order">Как заказать</a></nav>
+    <nav class="main" aria-label="Main"><a href="#season">Подарки</a><a href="#doors">Двери</a><a href="#rations">Рационы</a><a href="#catalog">Каталог</a><a href="#order">Как заказать</a><a href="#contacts">Контакты</a></nav>
     <div class="lang"><span aria-current="true">RU</span><a href="en/" hreflang="en">EN</a></div>
     <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91">Заказать</a>
   </div>
@@ -300,9 +337,9 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   <div class="wrap hero" id="top">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Минск, у Комаровки · семейная мастерская</p>
-        <h1>Японская еда из дома, где вас встретят <em>с чаем</em></h1>
-        <p class="lead">Моти и вагаси, домашние рационы, торты, гречневый хлеб и пошив кимоно. Без добавленного белого сахара и пшеничной муки. Готовим дома, малыми партиями, под ваш заказ.</p>
+        <p class="eyebrow">Кулинарная сказка из Минска · у Комаровки</p>
+        <h1>Жила-была мастерская, где делают моти и <em>шьют кимоно</em></h1>
+        <p class="lead">Мы, Yujin и Yumeko, готовим дома японские сладости, торты, хлеб и еду на неделю, а еще шьем кимоно. Без добавленного белого сахара, пшеничной муки и свинины. Малыми партиями, под ваш заказ, и встречаем с чаем.</p>
         <ul class="chips"><li>Без добавленного белого сахара</li><li>Без пшеничной муки</li><li>Без лактозы в профильных позициях</li><li>Без свинины</li><li>Чек НПД</li></ul>
         <div class="cta-row">
           <a class="btn" data-goal="cover_telegram" href="https://t.me/BlackBox91">Заказать в Telegram</a>
@@ -313,7 +350,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       </div>
       <figure class="hero-photo">
         <img src="assets/real-hero-wagashi.svg" alt="Большие моти и вагаси в подарочных коробках на мраморном столе" width="1400" height="933" fetchpriority="high">
-        <figcaption>Наши моти XXL и вагаси. Живое фото, без постановки ради витрины.</figcaption>
+        <figcaption>Стол мастерской перед приходом гостей: моти XXL, вагаси и чай. Живое фото нашей работы.</figcaption>
       </figure>
     </div>
     <div class="ny-strip">
@@ -324,8 +361,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="season"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Декабрь · подарки</p>
-      <h2>Подарок, который не лежит на полке</h2>
+      <p class="eyebrow">Глава первая · декабрь и подарки</p>
+      <h2>Коробка, которую открывают за столом</h2>
       <p>Наборы японских сладостей к Новому году в спокойной упаковке, с открыткой с печатью ханко и сухоцветом. Сладко, но без белого сахара - приятно и дарить, и есть самому. Любой набор завернем в фуросики, платок вместо подарочной бумаги, за +7 BYN.</p>
     </div>
     <div class="gifts">
@@ -374,10 +411,36 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <p><strong>О-сэти - от 350 BYN.</strong> Японский новогодний набор еды в коробке, как принято встречать год в Японии. Предзаказ до 26 декабря, состав соберем под вас. Индивидуальные сборки с печеньем, свечами и фуросики - от 69 BYN.</p>
       <a class="btn small ghost" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%9E-%D1%81%D1%8D%D1%82%D0%B8%20%D0%BA%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D1%83%20%D0%B3%D0%BE%D0%B4%D1%83.">Обсудить О-сэти</a>
     </div>
+    <div class="strip"><figure><img src="assets/real-wa0136.webp" alt="Тайяки, вафли-рыбки с начинкой" width="800" height="600" loading="lazy"><figcaption>Тайяки румянятся в форме-рыбке.</figcaption></figure><figure><img src="assets/real-wa0040.webp" alt="Торт со свежей клубникой" width="800" height="600" loading="lazy"><figcaption>Клубничный торт ждет своего праздника.</figcaption></figure><figure><img src="assets/real-cookies.webp" alt="Домашнее печенье с кунжутом" width="800" height="600" loading="lazy"><figcaption>Печенье к чаю, еще теплое.</figcaption></figure><figure><img src="assets/real-wa0135.webp" alt="Подарочная коробка с тортом-сердцем" width="800" height="600" loading="lazy"><figcaption>Коробка перед дорогой к имениннику.</figcaption></figure></div>
+    <p class="story-line">За окном декабрь и рано темнеет. Внутри пахнет выпечкой, а чайник снова поставили на плиту.</p>
   </div></section>
 
-  <section id="start" style="padding-top:26px"><div class="wrap">
-    <div class="review" style="margin-top:0">
+  <section id="start"><div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Глава вторая · первый заказ</p>
+      <h2>Первая страница пишется за чаем</h2>
+    </div>
+    <div class="starts">
+        <article class="start">
+          <span class="num">01</span>
+          <h3>Пробный мини-сет моти</h3>
+          <p>Мягкие рисовые пирожные XXL по 85‑90 г, одного хватает на двоих к чаю. Сет из 2 штук, при самовывозе.</p>
+          <div class="price">24 BYN</div>
+        </article>
+        <article class="start">
+          <span class="num">02</span>
+          <h3>Пробный рацион, 3 дня</h3>
+          <p>Суп, горячее и салат ежедневно, плюс 3 сладости. Меню под вас, можно полностью без мяса.</p>
+          <div class="price">110 BYN</div>
+        </article>
+        <article class="start">
+          <span class="num">03</span>
+          <h3>Подарочный набор</h3>
+          <p>Соберем набор под повод, бюджет и человека, с открыткой от мастерской.</p>
+          <div class="price">от 45 BYN</div>
+        </article>
+    </div>
+    <div class="review">
       <div class="stars" aria-hidden="true">★★★★★</div>
       <blockquote>«Моти с клубникой заказали за два дня, как просили. Дороговато, но размер большой, одного хватило на вечер»</blockquote>
       <p>Мария, заказ моти XXL, отзыв 5 из 5 на Mofmarket, октябрь 2026</p>
@@ -386,8 +449,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="doors"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Все направления</p>
-      <h2>Семь дверей в одну мастерскую</h2>
+      <p class="eyebrow">Глава третья · все направления</p>
+      <h2>Семь дверей, один дом</h2>
       <p>Еда, пошив и ремесла стоят рядом и равноправно. Выберите дверь - внутри каталога коротко: что это, из чего и сколько стоит.</p>
     </div>
     <div class="doors">
@@ -432,12 +495,13 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
         </a>
     </div>
     <p class="quiet" style="margin-top:18px">Не нашли нужное - напишите. Почти любую позицию можно адаптировать под вас, цену назовем до предоплаты.</p>
+    <div class="strip"><figure><img src="assets/new-bread.webp" alt="Гречневый хлеб в разрезе" width="800" height="600" loading="lazy"><figcaption>Гречневый хлеб: плотный, теплый, свой.</figcaption></figure><figure><img src="assets/real-wa0105.webp" alt="Нарезанный домашний хлеб на доске" width="800" height="600" loading="lazy"><figcaption>Хлеб режут толсто, как в детстве.</figcaption></figure><figure><img src="assets/real-coconut-cake.webp" alt="Кокосовый торт с ягодами и мятой" width="800" height="600" loading="lazy"><figcaption>Кокосовый торт с ягодами и мятой.</figcaption></figure><figure><img src="assets/real-wa0162.webp" alt="Торт со свежей клубникой у окна" width="800" height="600" loading="lazy"><figcaption>Клубника, крем и декабрьский свет.</figcaption></figure></div>
   </div></section>
 
   <section id="rations"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Рационы</p>
-      <h2>Домашняя еда на неделю, без готовки</h2>
+      <p class="eyebrow">Глава четвертая · рационы</p>
+      <h2>Неделя, когда кухня отдыхает</h2>
       <p>Три готовые порции в день: суп, горячее с гарниром и салат. Меню собираем индивидуально: курица, индейка, рыба, мясо или полностью без мяса по тем же тарифам. Выдаем целиком сразу, большинство блюд хорошо замораживается.</p>
     </div>
     <div class="ration-grid">
@@ -458,28 +522,40 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
         <p style="margin:20px 0 0"><a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD.">Обсудить рацион в Telegram</a></p>
       </div>
     </div>
+    <div class="strip"><figure><img src="assets/real-rations-table.webp" alt="Стол с блюдами недельного рациона" width="800" height="600" loading="lazy"><figcaption>Неделя еды одним столом.</figcaption></figure><figure><img src="assets/real-kitchen-table.webp" alt="Домашние блюда: суп, горячее и салат" width="800" height="600" loading="lazy"><figcaption>Суп, горячее и салат - как дома.</figcaption></figure><figure><img src="assets/real-wa0073.webp" alt="Завтрак с кашей, тостами и чаем" width="800" height="600" loading="lazy"><figcaption>Утро начинается с теплого завтрака.</figcaption></figure><figure><img src="assets/real-wa0176.webp" alt="Домашние булочки и хлеб на противне" width="800" height="600" loading="lazy"><figcaption>Булочки и хлеб из нашей духовки.</figcaption></figure></div>
+    <p class="story-line">Все здесь проходит через руки: тесто, ткань, бумага для коробок. Поэтому два заказа редко выходят одинаковыми, и нам это нравится.</p>
   </div></section>
 
   <div class="wrap"><section class="meeting" id="meeting" style="padding-top:30px">
     <div class="meeting-grid">
       <div>
-        <p class="eyebrow">Как мы встречаем</p>
-        <h2>За заказом приходят как в гости</h2>
+        <p class="eyebrow">Глава пятая · как мы встречаем</p>
+        <h2>За заказом - как в гости</h2>
         <p>Yumeko встречает в кимоно, как хозяйка дома. При выдаче и примерках - чай и короткое чаепитие, а к заказу мы кладем маленький сладкий подарок. Это не акция, а наш уклад: еда и вещи уходят из дома, где их сделали с вниманием.</p>
         <p>Мы - Yujin и Yumeko, семейная мастерская в Минске. Рецепты и вкус пришли через Yumeko и ее непереносимость лактозы, поэтому сладость у нас дает стевия, а в профильных позициях нет лактозы. Японский уклад для нас не декор, а способ жить: футон, чай, кимоно каждый день. Заказы принимает и оформляет Евгений, он плательщик НПД и выдает чек.</p>
         <p class="sig">- Yujin &amp; Yumeko</p>
       </div>
-      <figure style="margin:0">
-        <img src="assets/real-kimono.svg" alt="Кимоно с рисунком ветвей и плодов, сшитое в мастерской" width="1000" height="750" loading="lazy">
-        <figcaption style="color:#cfc4ab">Кимоно нашей работы. Лицо хозяйки мы не показываем, а кимоно - с удовольствием.</figcaption>
-      </figure>
+      <div class="meeting-photos">
+        <figure>
+          <img src="assets/real-kimono.svg" alt="Кимоно с рисунком ветвей и плодов, сшитое в мастерской" width="1000" height="750" loading="lazy">
+          <figcaption style="color:#cfc4ab">Кимоно нашей работы. Лицо хозяйки мы не показываем, а кимоно - с удовольствием.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/yukata-full.webp" alt="Юката нашей работы на хозяйке, лицо вне кадра" width="600" height="800" loading="lazy" style="aspect-ratio:3/4;object-position:50% 18%">
+          <figcaption style="color:#cfc4ab">Юката нашей работы. Примерка проходит у нас, с чаем.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/fan-sensu.svg" alt="" width="480" height="400" loading="lazy" style="aspect-ratio:3/4;object-fit:contain;background:#f3ecdd">
+          <figcaption style="color:#cfc4ab">Веер сенсу - второй знак нашей сказки.</figcaption>
+        </figure>
+      </div>
     </div>
   </section></div>
 
   <section id="order"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Заказ</p>
-      <h2>Заказать просто</h2>
+      <p class="eyebrow">Глава шестая · заказ</p>
+      <h2>Написать - и дело пойдет</h2>
     </div>
     <div class="steps">
         <article class="step"><div class="n">1</div><h3>Напишите Евгению</h3><p>Telegram @BlackBox91, телефон +375 44 743-14-13, WhatsApp и Viber на том же номере. Писать можно в любой день и в удобное время.</p></article>
@@ -497,8 +573,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="catalog"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Весь каталог</p>
-      <h2>Каталог по главам</h2>
+      <p class="eyebrow">Глава седьмая · весь каталог</p>
+      <h2>Все, что умеют наши руки</h2>
       <p>Откройте нужную главу. Цены без слова «от» точные за стандартный вариант, со словом «от» - минимум, финальную цифру подтверждаем до предоплаты.</p>
     </div>
     
@@ -677,7 +753,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   </div></section>
 
   <section id="faq"><div class="wrap">
-    <div class="sec-head"><h2>Частые вопросы</h2></div>
+    <div class="sec-head"><p class="eyebrow">Глава восьмая · вопросы</p><h2>Вопросы перед чаем</h2></div>
     
       <details class="faq">
         <summary>Подходят ли сладости без белого сахара при диабете?<span class="plus" aria-hidden="true">+</span></summary>
@@ -702,16 +778,18 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   </div></section>
 
   <div class="wrap"><div class="final">
-    <h2>Напишите, что хочется к чаю</h2>
-    <p>Или что нужно на неделю, на праздник или в подарок. Евгений ответит, подберем под ваш вкус и дату и назовем точную цену до предоплаты.</p>
+    <img class="final-fan" src="assets/logo-fan-uchiwa.svg" alt="" width="92" height="92" loading="lazy">
+    <p class="eyebrow" style="color:#f3d9c8">Глава девятая · последняя страница - ваша</p>
+    <h2>Ваша страница начинается с сообщения</h2>
+    <p>Расскажите, что хочется к чаю, на неделю или к празднику. Евгений ответит, подберем под ваш вкус и дату и назовем точную цену до предоплаты.</p>
     <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91">Заказать в Telegram @BlackBox91</a>
     <p class="quiet">Телефон, WhatsApp и Viber: <a href="tel:+375447431413">+375 44 743-14-13</a> · Самовывоз у Комаровки, Минск</p>
   </div></div>
 </main>
-<footer><div class="wrap">
+<footer id="contacts"><div class="wrap">
   <div class="foot-grid">
     <div>
-      <div class="foot-brand"><span class="hanko" aria-hidden="true">Y&amp;Y</span><span class="brand-name">Yujin &amp; Yumeko</span></div>
+      <div class="foot-brand"><img class="fan-logo" src="assets/logo-fan-uchiwa.svg" alt="" width="54" height="54" loading="lazy"><span class="brand-name">Yujin &amp; Yumeko</span></div>
       <p>Семейная мастерская в Минске: японские сладости, домашняя еда, хлеб, торты, пошив и ремесла. Рецепты и вкус пришли через Yumeko, заказы принимает Евгений.</p>
       <p class="genshi"><img src="assets/shiba-hanko.svg" alt="" width="44" height="44" loading="lazy"> Генши-сан, хранитель мастерской</p>
     </div>

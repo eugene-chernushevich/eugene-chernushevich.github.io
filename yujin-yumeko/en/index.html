@@ -50,6 +50,8 @@ header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1p
 .head-in{display:flex;align-items:center;gap:14px;min-height:64px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);margin-right:auto}
 .hanko{width:40px;height:40px;flex:0 0 40px;background:var(--kaki);color:#fff7ea;display:grid;place-items:center;border-radius:9px;font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.02em}
+.fan-logo{width:46px;height:46px;flex:0 0 46px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px var(--line)}
+.foot-brand .fan-logo{width:54px;height:54px;flex-basis:54px}
 .brand-name{font-family:var(--serif);font-size:24px;font-weight:600;line-height:1.05}
 .brand-sub{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:2px}
 nav.main{display:flex;gap:22px}
@@ -84,6 +86,19 @@ figcaption{color:var(--muted);font-size:14px;margin-top:10px}
 .ny-strip strong{color:#fff}
 .ny-strip a.btn{background:#fff7ea;color:var(--indigo);border-color:#fff7ea}
 .ny-strip a.btn:hover{background:#fff;color:var(--indigo)}
+/* fairy-tale chapters and photo strips */
+.chapter-mark{display:flex;align-items:center;gap:14px;margin:0 0 14px}
+.chapter-mark .no{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--kaki-dark);white-space:nowrap}
+.chapter-mark .rule{flex:1;border-top:1px solid var(--line)}
+.chapter-mark img{width:54px;height:auto;mix-blend-mode:multiply;opacity:.92}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,72%);gap:14px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.strip figure{margin:0;scroll-snap-align:start}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
+.strip figcaption{font-family:var(--serif);font-style:italic;font-size:16.5px;color:var(--muted)}
+.story-line{font-family:var(--serif);font-style:italic;font-size:clamp(20px,4.6vw,26px);line-height:1.35;color:var(--indigo);max-width:34em;margin:34px auto 0;text-align:center}
+.meeting-photos{display:grid;gap:14px}
+.meeting-photos figure{margin:0}
+.final-fan{width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto 16px;box-shadow:0 0 0 3px rgba(255,247,234,.55)}
 /* sections */
 section{padding:42px 0 4px}
 .sec-head{max-width:44em;margin-bottom:22px}
@@ -203,22 +218,29 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 /* sticky mobile bar */
 .sticky-bar{display:none}
 @media (max-width:760px){
+  html{scroll-padding-top:118px}
   body{padding-bottom:0}
-  nav.main{display:none}
-  .brand-sub{display:none}
-  .brand-name{font-size:21px}
-  header .btn{display:none}
+  .head-in{flex-wrap:wrap;gap:6px 8px;padding:7px 0 0;min-height:0}
+  .fan-logo{width:36px;height:36px;flex-basis:36px}
+  .brand{gap:8px;margin-right:0}
+  .lang{margin-left:auto}
+  .brand-sub{font-size:8.5px;letter-spacing:.08em;white-space:nowrap}
+  .brand-name{font-size:16.5px;white-space:nowrap}
+  header .btn{min-height:38px;padding:6px 9px;font-size:12.5px;white-space:nowrap}
+  .lang{gap:2px;font-size:13px}.lang a,.lang span{padding:5px 7px}
+  nav.main{order:5;flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;padding:1px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
   .hero{padding-top:22px}
   .hero-grid{display:flex;flex-direction:column;gap:13px}
   .hero-copy{display:contents}
   .hero-copy .eyebrow{order:1;margin:0}
-  .hero-copy h1{order:2;margin:0;font-size:37px}
+  .hero-copy h1{order:2;margin:0;font-size:35px}
   .hero-copy .lead{order:3;margin:0}
-  .hero-photo{order:4}
-  .hero-photo figcaption{display:none}
-  .hero-copy .cta-row{order:5;margin:0}
-  .hero-copy .price-line{order:6;margin:0}
-  .hero-copy .quiet{order:7;margin:0}
+  .hero-copy .cta-row{order:4;margin:0}
+  .hero-copy .price-line{order:5;margin:0}
+  .hero-copy .quiet{order:6;margin:0}
+  .hero-photo{order:7}
   .hero-copy .chips{order:8;margin:0}
   .cta-row .btn{flex:1 1 42%;padding:12px 10px;font-size:15.5px}
   .gifts{grid-template-columns:1fr 1fr;gap:12px}
@@ -243,12 +265,17 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .doors{grid-template-columns:1fr 1fr;gap:12px}
   .door{flex-direction:column;align-items:stretch;gap:10px}
   .door img,.door .ill{width:100%;height:96px;flex-basis:96px}
-  .door .arrow{display:none}
+  .door .arrow{font-size:18px;padding:0}
   .door h3{font-size:21px}
-  .starts{gap:12px}
+  .starts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,74%);overflow-x:auto;gap:12px;padding-bottom:12px;scroll-snap-type:x mandatory}
+  .start{scroll-snap-align:start}
   .review{margin-top:20px}
   .review blockquote{font-size:23px}
-  .tariff{padding:12px 2px}
+  .tariff{padding:10px 2px}
+  .terms ul{gap:7px}
+  .step{padding:16px}
+  .final{margin-top:40px}
+  .meeting{margin-top:34px}
   .steps{gap:12px}
   .step{padding:18px}
   .step .n{margin-bottom:8px}
@@ -256,7 +283,14 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   footer{font-size:14px}
   .legal{font-size:12.5px}
   .ny-strip .btn{width:100%}
-  section{padding-top:44px}
+  section{padding-top:32px}
+  .strip img{aspect-ratio:16/10}
+  .story-line{margin-top:20px}
+  .meeting-photos{grid-template-columns:1fr 1fr}
+  .meeting-photos figure:first-child{grid-column:1/-1}
+  .meeting-photos figure:nth-child(n+2) img{aspect-ratio:1/1!important}
+  .gift img{aspect-ratio:16/10}
+  .sec-head{margin-bottom:16px}
   .sticky-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);transform:translateY(115%);transition:transform .25s ease}
   .sticky-bar.show{transform:none}
   .sticky-bar .btn{flex:1;min-height:54px;font-size:17px}
@@ -268,6 +302,9 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .row .pr{margin-left:auto}
 }
 @media (min-width:761px){
+  .strip{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible}
+  .meeting-photos{grid-template-columns:1fr 1fr}
+  .meeting-photos figure:first-child{grid-column:1/-1}
   .hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:44px}
   .gifts{grid-template-columns:1fr 1fr}
   .starts{grid-template-columns:repeat(3,1fr)}
@@ -288,10 +325,10 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 <header>
   <div class="wrap head-in">
     <a class="brand" href="#top" aria-label="Yujin &amp; Yumeko">
-      <span class="hanko" aria-hidden="true">Y&amp;Y</span>
+      <img class="fan-logo" src="../assets/logo-fan-uchiwa.svg" alt="" width="46" height="46">
       <span><span class="brand-name">Yujin &amp; Yumeko</span><span class="brand-sub">Minsk · a family workshop</span></span>
     </a>
-    <nav class="main" aria-label="Main"><a href="#season">Gifts</a><a href="#rations">Meal plans</a><a href="#catalog">Catalogue</a><a href="#order">How to order</a></nav>
+    <nav class="main" aria-label="Main"><a href="#season">Gifts</a><a href="#doors">Doors</a><a href="#rations">Meal plans</a><a href="#catalog">Catalogue</a><a href="#order">How to order</a><a href="#contacts">Contacts</a></nav>
     <div class="lang"><span aria-current="true">EN</span><a href="../" hreflang="ru">RU</a></div>
     <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91">Order</a>
   </div>
@@ -300,9 +337,9 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   <div class="wrap hero" id="top">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Minsk, near Komarovka · a family workshop</p>
-        <h1>Japanese food from a home that welcomes you <em>with tea</em></h1>
-        <p class="lead">Mochi and wagashi, home meal plans, cakes, buckwheat bread and kimono sewing. No added white sugar, no wheat flour. We cook at home, in small batches, to your order.</p>
+        <p class="eyebrow">A cooking fairy tale from Minsk · near Komarovka</p>
+        <h1>Once there was a workshop where mochi were made and <em>kimono were sewn</em></h1>
+        <p class="lead">We are Yujin and Yumeko. At home in Minsk we make Japanese sweets, cakes, bread and food for the week, and we sew kimono. No added white sugar, no wheat flour, no pork. Small batches, to your order, and a welcome with tea.</p>
         <ul class="chips"><li>No added white sugar</li><li>No wheat flour</li><li>No lactose in signature items</li><li>No pork, ever</li><li>Official receipt</li></ul>
         <div class="cta-row">
           <a class="btn" data-goal="cover_telegram" href="https://t.me/BlackBox91">Order on Telegram</a>
@@ -313,7 +350,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       </div>
       <figure class="hero-photo">
         <img src="../assets/real-hero-wagashi.svg" alt="Large mochi and wagashi in gift boxes on a marble table" width="1400" height="933" fetchpriority="high">
-        <figcaption>Our XXL mochi and wagashi. A real photo, not staged for a shop window.</figcaption>
+        <figcaption>The workshop table before guests arrive: XXL mochi, wagashi and tea. A real photo of our work.</figcaption>
       </figure>
     </div>
     <div class="ny-strip">
@@ -324,8 +361,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="season"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">December · gifts</p>
-      <h2>A gift that does not sit on a shelf</h2>
+      <p class="eyebrow">Chapter one · December and gifts</p>
+      <h2>A box opened at the table</h2>
       <p>Japanese sweet sets for the New Year in calm packaging, with a hanko-stamped card and a dried flower. Sweet, but without white sugar - good to give and good to eat yourself. Any set can be wrapped in furoshiki, a cloth instead of gift paper, for +7 BYN.</p>
     </div>
     <div class="gifts">
@@ -374,10 +411,36 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <p><strong>Osechi - from 350 BYN.</strong> The Japanese New Year food box, the way the year is welcomed in Japan. Pre-order by 26 December, contents built around you. Custom sets with cookies, candles and furoshiki start at 69 BYN.</p>
       <a class="btn small ghost" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20discuss%20osechi%20for%20the%20New%20Year.">Discuss osechi</a>
     </div>
+    <div class="strip"><figure><img src="../assets/real-wa0136.webp" alt="Taiyaki, fish-shaped waffles with filling" width="800" height="600" loading="lazy"><figcaption>Taiyaki browning in the fish mould.</figcaption></figure><figure><img src="../assets/real-wa0040.webp" alt="A cake with fresh strawberries" width="800" height="600" loading="lazy"><figcaption>A strawberry cake waiting for its celebration.</figcaption></figure><figure><img src="../assets/real-cookies.webp" alt="Homemade sesame cookies" width="800" height="600" loading="lazy"><figcaption>Cookies for tea, still warm.</figcaption></figure><figure><img src="../assets/real-wa0135.webp" alt="A gift box with a heart-shaped cake" width="800" height="600" loading="lazy"><figcaption>A box on its way to a birthday.</figcaption></figure></div>
+    <p class="story-line">Outside it is December and getting dark early. Inside it smells of baking, and the kettle is back on the stove.</p>
   </div></section>
 
-  <section id="start" style="padding-top:26px"><div class="wrap">
-    <div class="review" style="margin-top:0">
+  <section id="start"><div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Chapter two · your first order</p>
+      <h2>The first page is written over tea</h2>
+    </div>
+    <div class="starts">
+        <article class="start">
+          <span class="num">01</span>
+          <h3>Trial mini mochi set</h3>
+          <p>Soft XXL rice cakes, 85‑90 g, one is enough for two with tea. A set of 2, for pickup.</p>
+          <div class="price">24 BYN</div>
+        </article>
+        <article class="start">
+          <span class="num">02</span>
+          <h3>Trial meal plan, 3 days</h3>
+          <p>Soup, a hot dish and a salad daily, plus 3 sweets. A menu around you, fully meatless if you like.</p>
+          <div class="price">110 BYN</div>
+        </article>
+        <article class="start">
+          <span class="num">03</span>
+          <h3>A gift set</h3>
+          <p>We build a set around the occasion, the budget and the person, with a workshop card.</p>
+          <div class="price">from 45 BYN</div>
+        </article>
+    </div>
+    <div class="review">
       <div class="stars" aria-hidden="true">★★★★★</div>
       <blockquote>“We ordered strawberry mochi two days ahead, as asked. A bit pricey, but the size is large, one was enough for the evening”</blockquote>
       <p>Maria, an XXL mochi order, a 5 out of 5 review on Mofmarket, October 2026</p>
@@ -386,8 +449,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="doors"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Everything we make</p>
-      <h2>Seven doors into one workshop</h2>
+      <p class="eyebrow">Chapter three · everything we make</p>
+      <h2>Seven doors, one home</h2>
       <p>Food, sewing and crafts stand side by side as equals. Pick a door - inside the catalogue, in short: what it is, what it is made of, and what it costs.</p>
     </div>
     <div class="doors">
@@ -432,12 +495,13 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
         </a>
     </div>
     <p class="quiet" style="margin-top:18px">Did not find what you need? Write to us. Almost anything can be adapted for you, and we name the price before any prepayment.</p>
+    <div class="strip"><figure><img src="../assets/new-bread.webp" alt="Buckwheat bread, sliced" width="800" height="600" loading="lazy"><figcaption>Buckwheat bread: dense, warm, our own.</figcaption></figure><figure><img src="../assets/real-wa0105.webp" alt="Sliced homemade bread on a board" width="800" height="600" loading="lazy"><figcaption>Bread cut thick, as in childhood.</figcaption></figure><figure><img src="../assets/real-coconut-cake.webp" alt="A coconut cake with berries and mint" width="800" height="600" loading="lazy"><figcaption>A coconut cake with berries and mint.</figcaption></figure><figure><img src="../assets/real-wa0162.webp" alt="A fresh strawberry cake by the window" width="800" height="600" loading="lazy"><figcaption>Strawberries, cream and December light.</figcaption></figure></div>
   </div></section>
 
   <section id="rations"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Meal plans</p>
-      <h2>Home cooking for the week, without cooking</h2>
+      <p class="eyebrow">Chapter four · meal plans</p>
+      <h2>A week when the kitchen rests</h2>
       <p>Three ready portions a day: soup, a hot dish with a side, and a salad. The menu is personal: chicken, turkey, fish, meat, or fully meatless at the same prices. Handed over all at once, most dishes freeze well.</p>
     </div>
     <div class="ration-grid">
@@ -458,28 +522,40 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
         <p style="margin:20px 0 0"><a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20discuss%20a%20home%20meal%20plan.">Discuss a meal plan on Telegram</a></p>
       </div>
     </div>
+    <div class="strip"><figure><img src="../assets/real-rations-table.webp" alt="A table with a weekly meal plan" width="800" height="600" loading="lazy"><figcaption>A week of food on one table.</figcaption></figure><figure><img src="../assets/real-kitchen-table.webp" alt="Home dishes: soup, a hot dish and salad" width="800" height="600" loading="lazy"><figcaption>Soup, a hot dish and salad, like home.</figcaption></figure><figure><img src="../assets/real-wa0073.webp" alt="Breakfast with porridge, toast and tea" width="800" height="600" loading="lazy"><figcaption>The morning begins with a warm breakfast.</figcaption></figure><figure><img src="../assets/real-wa0176.webp" alt="Homemade buns and bread on a tray" width="800" height="600" loading="lazy"><figcaption>Buns and bread from our oven.</figcaption></figure></div>
+    <p class="story-line">Everything here passes through hands: dough, cloth, paper for the boxes. That is why two orders rarely turn out the same, and we like it that way.</p>
   </div></section>
 
   <div class="wrap"><section class="meeting" id="meeting" style="padding-top:30px">
     <div class="meeting-grid">
       <div>
-        <p class="eyebrow">How we welcome you</p>
-        <h2>Picking up an order feels like visiting</h2>
+        <p class="eyebrow">Chapter five · how we welcome you</p>
+        <h2>Collecting an order feels like visiting</h2>
         <p>Yumeko welcomes you in kimono, as the host of the house. At pickup and at fittings there is tea, a short tea together, and a small sweet gift tucked in with your order. This is not a promotion. It is how we live: food and things leave a home where they were made with care.</p>
         <p>We are Yujin and Yumeko, a family workshop in Minsk. The recipes and the taste came through Yumeko and her lactose intolerance, so our sweetness comes from stevia and our signature items have no lactose. Japanese daily life is not decoration to us, it is a way of living: a futon, tea, kimono every day. Eugene takes and arranges the orders, he is the registered taxpayer and issues the receipt.</p>
         <p class="sig">- Yujin &amp; Yumeko</p>
       </div>
-      <figure style="margin:0">
-        <img src="../assets/real-kimono.svg" alt="A kimono with branches and fruit, sewn in our workshop" width="1000" height="750" loading="lazy">
-        <figcaption style="color:#cfc4ab">A kimono of our making. We do not show the host face, but the kimono, gladly.</figcaption>
-      </figure>
+      <div class="meeting-photos">
+        <figure>
+          <img src="../assets/real-kimono.svg" alt="A kimono with branches and fruit, sewn in our workshop" width="1000" height="750" loading="lazy">
+          <figcaption style="color:#cfc4ab">A kimono of our making. We do not show the host face, but the kimono, gladly.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/yukata-full.webp" alt="A yukata of our making worn by the host, face out of frame" width="600" height="800" loading="lazy" style="aspect-ratio:3/4;object-position:50% 18%">
+          <figcaption style="color:#cfc4ab">A yukata of our making. Fittings happen at our place, over tea.</figcaption>
+        </figure>
+        <figure>
+          <img src="../assets/fan-sensu.svg" alt="" width="480" height="400" loading="lazy" style="aspect-ratio:3/4;object-fit:contain;background:#f3ecdd">
+          <figcaption style="color:#cfc4ab">The sensu fan, the second sign of our tale.</figcaption>
+        </figure>
+      </div>
     </div>
   </section></div>
 
   <section id="order"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Ordering</p>
-      <h2>Ordering is simple</h2>
+      <p class="eyebrow">Chapter six · ordering</p>
+      <h2>Write to us, and we will begin</h2>
     </div>
     <div class="steps">
         <article class="step"><div class="n">1</div><h3>Message Eugene</h3><p>Telegram @BlackBox91, phone +375 44 743-14-13, WhatsApp and Viber on the same number. Write on any day, at a time that suits you.</p></article>
@@ -497,8 +573,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="catalog"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">The full catalogue</p>
-      <h2>The catalogue, chapter by chapter</h2>
+      <p class="eyebrow">Chapter seven · the full catalogue</p>
+      <h2>Everything our hands can do</h2>
       <p>Open the chapter you need. Prices without the word from are exact for the standard version, prices with from are a minimum, the final figure is confirmed before prepayment.</p>
     </div>
     
@@ -677,7 +753,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   </div></section>
 
   <section id="faq"><div class="wrap">
-    <div class="sec-head"><h2>Common questions</h2></div>
+    <div class="sec-head"><p class="eyebrow">Chapter eight · questions</p><h2>Questions before tea</h2></div>
     
       <details class="faq">
         <summary>Are sweets without white sugar suitable with diabetes?<span class="plus" aria-hidden="true">+</span></summary>
@@ -702,16 +778,18 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   </div></section>
 
   <div class="wrap"><div class="final">
-    <h2>Tell us what you would like with your tea</h2>
-    <p>Or what you need for the week, for a celebration, or as a gift. Eugene will reply, we will choose around your taste and date, and name the exact price before prepayment.</p>
+    <img class="final-fan" src="../assets/logo-fan-uchiwa.svg" alt="" width="92" height="92" loading="lazy">
+    <p class="eyebrow" style="color:#f3d9c8">Chapter nine · the last page is yours</p>
+    <h2>Your page begins with a message</h2>
+    <p>Tell us what you would like with your tea, for the week or for a celebration. Eugene will reply, we will choose around your taste and date, and name the exact price before prepayment.</p>
     <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91">Order on Telegram @BlackBox91</a>
     <p class="quiet">Phone, WhatsApp and Viber: <a href="tel:+375447431413">+375 44 743-14-13</a> · Pickup near Komarovka, Minsk</p>
   </div></div>
 </main>
-<footer><div class="wrap">
+<footer id="contacts"><div class="wrap">
   <div class="foot-grid">
     <div>
-      <div class="foot-brand"><span class="hanko" aria-hidden="true">Y&amp;Y</span><span class="brand-name">Yujin &amp; Yumeko</span></div>
+      <div class="foot-brand"><img class="fan-logo" src="../assets/logo-fan-uchiwa.svg" alt="" width="54" height="54" loading="lazy"><span class="brand-name">Yujin &amp; Yumeko</span></div>
       <p>A family workshop in Minsk: Japanese sweets, home cooking, bread, cakes, sewing and crafts. The recipes and taste came through Yumeko, Eugene takes the orders.</p>
       <p class="genshi"><img src="../assets/shiba-hanko.svg" alt="" width="44" height="44" loading="lazy"> Genshi-san, keeper of the workshop</p>
     </div>
