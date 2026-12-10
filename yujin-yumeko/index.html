@@ -85,6 +85,8 @@
       a { color: var(--tomato-dark); text-underline-offset: .2em; }
       a:hover { color: var(--tomato); }
       .wrap { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+      main > section { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+      main > section > .wrap { width: 100%; }
       p { margin: 0 0 14px; }
       h1, h2, h3, h4 { text-wrap: balance; }
       .cover { padding: 26px 0 24px; }
@@ -328,6 +330,7 @@
       a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #d69235; outline-offset: 3px; }
       @media (max-width: 900px) {
         .wrap { width: min(100% - 36px, 720px); }
+        main > section { width: min(100% - 36px, 720px); }
         .quick-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
         .review-grid { grid-template-columns: 1fr; }
         .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -336,7 +339,8 @@
         .contact-note { grid-column: 1; }
       }
       @media (max-width: 640px) {
-        .wrap { width: calc(100% - 30px); }
+        .wrap { width: calc(100% - 40px); }
+        main > section { width: calc(100% - 40px); }
         .cover { padding: 10px 0 10px; }
         .cover-sheet { padding: 25px 20px 22px; border-radius: 21px; }
         .ny-sheet { padding: 20px 16px; border-radius: 18px; }
