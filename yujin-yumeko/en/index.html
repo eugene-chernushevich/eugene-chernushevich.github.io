@@ -46,7 +46,7 @@ a{color:var(--kaki-dark);text-underline-offset:.18em}
 .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:10px 16px;z-index:99}
 .skip:focus{left:12px;top:12px}
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(246,240,228,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
 .head-in{display:flex;align-items:center;gap:14px;min-height:64px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);margin-right:auto}
 .hanko{width:40px;height:40px;flex:0 0 40px;background:var(--kaki);color:#fff7ea;display:grid;place-items:center;border-radius:9px;font-family:var(--serif);font-weight:600;font-size:17px;letter-spacing:.02em}
@@ -77,7 +77,7 @@ h1 em{font-style:italic;color:var(--kaki-dark)}
 .price-line{font-weight:700;font-size:16.5px;margin:0 0 6px}
 .quiet{color:var(--muted);font-size:15.5px;margin:0}
 .hero-photo{margin:0}
-.hero-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+.hero-photo img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:22px}
 figcaption{color:var(--muted);font-size:14px;margin-top:10px}
 .ny-strip{margin-top:26px;background:var(--indigo);color:#f3ecdd;border-radius:var(--radius);padding:20px 22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
 .ny-strip p{margin:0;font-size:17px;max-width:38em}
@@ -92,7 +92,7 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,7vw,48px);line-
 /* gift cards */
 .gifts{display:grid;gap:18px}
 .gift{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.gift img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gift img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .gift-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
 .tag{font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--matcha)}
 .gift h3,.start h3{font-family:var(--serif);font-size:29px;font-weight:600;line-height:1.12;margin:0}
@@ -124,6 +124,10 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,7vw,48px);line-
 .door .from{font-weight:700;color:var(--ink);white-space:nowrap}
 .door .arrow{margin-left:auto;font-size:22px;color:var(--kaki-dark);flex:0 0 auto;padding-right:6px}
 .ill-note{font-size:12.5px;color:var(--muted)}
+.door-cta{background:var(--indigo);border-color:var(--indigo);color:#f3ecdd}
+.door-cta p{color:#d9d2c0}
+.door-cta .from{color:#fff}
+.door-cta .arrow{color:#d8b98a}
 /* rations */
 .ration-grid{display:grid;gap:26px;align-items:start}
 .ration-photo{margin:0}
@@ -204,10 +208,20 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .brand-sub{display:none}
   .brand-name{font-size:21px}
   header .btn{display:none}
-  .hero{padding-top:30px}
+  .hero{padding-top:22px}
+  .hero-grid{display:flex;flex-direction:column;gap:13px}
+  .hero-copy{display:contents}
+  .hero-copy .eyebrow{order:1;margin:0}
+  .hero-copy h1{order:2;margin:0;font-size:37px}
+  .hero-copy .lead{order:3;margin:0}
+  .hero-photo{order:4}
+  .hero-photo figcaption{display:none}
+  .hero-copy .cta-row{order:5;margin:0}
+  .hero-copy .price-line{order:6;margin:0}
+  .hero-copy .quiet{order:7;margin:0}
+  .hero-copy .chips{order:8;margin:0}
   .cta-row .btn{flex:1 1 42%;padding:12px 10px;font-size:15.5px}
   .gifts{grid-template-columns:1fr 1fr;gap:12px}
-  .gift img{aspect-ratio:1/1}
   .gift-body{padding:14px 14px 16px;gap:6px}
   .gift h3{font-size:22px}
   .gift p{font-size:14px;line-height:1.45}
@@ -225,7 +239,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   details.faq summary{padding:14px 2px;font-size:16.5px}
   .final{padding:30px 20px}
   h1{font-size:39px}
-  .hero-photo img{aspect-ratio:16/10}
+  .hero-photo img{aspect-ratio:16/9;object-position:50% 62%}
   .doors{grid-template-columns:1fr 1fr;gap:12px}
   .door{flex-direction:column;align-items:stretch;gap:10px}
   .door img,.door .ill{width:100%;height:96px;flex-basis:96px}
@@ -243,7 +257,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .legal{font-size:12.5px}
   .ny-strip .btn{width:100%}
   section{padding-top:44px}
-  .sticky-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(246,240,228,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+  .sticky-bar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);transform:translateY(115%);transition:transform .25s ease}
+  .sticky-bar.show{transform:none}
   .sticky-bar .btn{flex:1;min-height:54px;font-size:17px}
   .sticky-bar .call{flex:0 0 58px;padding:0;font-size:22px}
   footer{padding-bottom:120px}
@@ -284,7 +299,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 <main id="main">
   <div class="wrap hero" id="top">
     <div class="hero-grid">
-      <div>
+      <div class="hero-copy">
         <p class="eyebrow">Minsk, near Komarovka · a family workshop</p>
         <h1>Japanese food from a home that welcomes you <em>with tea</em></h1>
         <p class="lead">Mochi and wagashi, home meal plans, cakes, buckwheat bread and kimono sewing. No added white sugar, no wheat flour. We cook at home, in small batches, to your order.</p>
@@ -297,7 +312,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
         <p class="quiet">Eugene takes the orders. Minimum order 40 BYN, with one exception: a first trial mini mochi set at 24 BYN for pickup.</p>
       </div>
       <figure class="hero-photo">
-        <img src="../assets/real-hero-wagashi.webp" alt="Large mochi and wagashi in gift boxes on a marble table" width="1400" height="933" fetchpriority="high">
+        <img src="../assets/real-hero-wagashi.svg" alt="Large mochi and wagashi in gift boxes on a marble table" width="1400" height="933" fetchpriority="high">
         <figcaption>Our XXL mochi and wagashi. A real photo, not staged for a shop window.</figcaption>
       </figure>
     </div>
@@ -319,13 +334,13 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
           <div class="gift-body">
             <span class="tag">Fresh for the holidays</span>
             <h3>Winter Tea compliment</h3>
-            <p>2 XXL mochi of 85-90 g and 2 truffles in a craft box. A kind gesture for colleagues and teachers.</p>
+            <p>2 XXL mochi of 85‑90 g and 2 truffles in a craft box. A kind gesture for colleagues and teachers.</p>
             <div class="price">45 BYN</div>
             <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20Winter%20Tea%20compliment%20%2845%20BYN%29.">Order this set</a>
           </div>
         </article>
         <article class="gift">
-          <img src="../assets/real-yokan.webp" alt="A bar of yokan on a plate with a golden spoon" width="1200" height="800" loading="lazy">
+          <img src="../assets/real-yokan.svg" alt="A bar of yokan on a plate with a golden spoon" width="1200" height="800" loading="lazy">
           <div class="gift-body">
             <span class="tag">Keeps up to 14 days</span>
             <h3>Winter Kyoto set</h3>
@@ -377,7 +392,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
     </div>
     <div class="doors">
         <a class="door" href="#catalog" data-open="sweets">
-          <img src="../assets/real-mochi-mango.webp" alt="XXL mango mochi" width="400" height="400" loading="lazy">
+          <img src="../assets/real-mochi-mango.svg" alt="XXL mango mochi" width="400" height="400" loading="lazy">
           <span><h3>Sweets and wagashi</h3><p>Wagashi are Japanese sweets for tea: mochi, yokan, castella, stevia truffles. <span class="from">from 5 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
@@ -392,7 +407,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="door" href="#catalog" data-open="bread">
-          <img src="../assets/real-buckwheat-bread.webp" alt="Buckwheat bread, sliced" width="400" height="400" loading="lazy">
+          <img src="../assets/real-buckwheat-bread.svg" alt="Buckwheat bread, sliced" width="400" height="400" loading="lazy">
           <span><h3>Bread and cookies</h3><p>Buckwheat bread, syrniki, cookies 300 and 500 g, Japanese baking. <span class="from">from 6 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
@@ -409,6 +424,10 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
         <a class="door" href="#catalog" data-open="crafts">
           <span class="ill"><img src="../assets/ill-en-candles.svg" alt="Illustration of handmade candles" width="400" height="400" loading="lazy"></span>
           <span><h3>Crafts <span class="ill-note">(illustration)</span></h3><p>Candles, soap, paper and hanko-stamped cards. Quiet things for the home. <span class="from">from 8 BYN</span></p></span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="door door-cta" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20new%20here%20and%20would%20like%20to%20try%20the%20mini%20mochi%20set%20%2824%20BYN%29." data-goal="order_telegram">
+          <span><h3>Not sure where to start?</h3><p>Write to us and we will choose around your taste and date. A first taste is the mini mochi set. <span class="from">24 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
     </div>
@@ -451,7 +470,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
         <p class="sig">- Yujin &amp; Yumeko</p>
       </div>
       <figure style="margin:0">
-        <img src="../assets/real-kimono.webp" alt="A kimono with branches and fruit, sewn in our workshop" width="1000" height="750" loading="lazy">
+        <img src="../assets/real-kimono.svg" alt="A kimono with branches and fruit, sewn in our workshop" width="1000" height="750" loading="lazy">
         <figcaption style="color:#cfc4ab">A kimono of our making. We do not show the host face, but the kimono, gladly.</figcaption>
       </figure>
     </div>
@@ -489,7 +508,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
           <p class="intro">Wagashi are traditional Japanese sweets for tea. We make them fresh, in small batches, on the day of pickup. Stevia gives the sweetness, with no bitter aftertaste.</p>
           <div class="rows">
             <div class="row"><span class="name">Trial mini mochi set, 2 pcs</span><span class="desc">a first taste, any flavours, for pickup</span><span class="dots"></span><span class="pr">24 BYN</span></div>
-            <div class="row"><span class="name">Mochi XXL, authentic flavours</span><span class="desc">a large 85-90 g rice cake: azuki, sweet potato, Vietnamese coffee, a set of 4 is 40 BYN</span><span class="dots"></span><span class="pr">10 BYN/pc</span></div>
+            <div class="row"><span class="name">Mochi XXL, authentic flavours</span><span class="desc">a large 85‑90 g rice cake: azuki, sweet potato, Vietnamese coffee, a set of 4 is 40 BYN</span><span class="dots"></span><span class="pr">10 BYN/pc</span></div>
             <div class="row"><span class="name">Mochi XXL, cream and berries</span><span class="desc">lactose-free cream, fresh berries and fruit, a set of 4 is 44 BYN</span><span class="dots"></span><span class="pr">11 BYN/pc</span></div>
             <div class="row"><span class="name">Mochi XXL Day and Night</span><span class="desc">a chocolate duo, a set of 4 is 48 BYN</span><span class="dots"></span><span class="pr">12 BYN/pc</span></div>
             <div class="row"><span class="name">Mochi set, 4 pcs</span><span class="desc">assorted, priced by the flavours you pick</span><span class="dots"></span><span class="pr">from 40 BYN</span></div>
@@ -723,6 +742,9 @@ document.querySelectorAll('[data-open]').forEach(function(a){
     if(d){d.open=true;setTimeout(function(){d.scrollIntoView({behavior:'smooth',block:'start'})},60);}
   });
 });
+var bar=document.querySelector('.sticky-bar');
+function barToggle(){if(bar)bar.classList.toggle('show',window.scrollY>640);}
+window.addEventListener('scroll',barToggle,{passive:true});barToggle();
 </script>
 </body>
 </html>
