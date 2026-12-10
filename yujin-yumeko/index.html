@@ -24,6 +24,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Реальное фото: японские моти XXL с клубникой, манго, шоколадом и ханами-данго ручной работы Yujin &amp; Yumeko">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/real-hero-wagashi.svg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Golos+Text:wght@400;500;700&amp;display=swap" rel="stylesheet">
@@ -127,6 +128,8 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,7vw,48px);line-
 .review blockquote{font-family:var(--serif);font-size:clamp(24px,5vw,32px);line-height:1.3;margin:0 0 10px;font-weight:500}
 .review p{color:var(--muted);margin:0;font-size:15px}
 .stars{color:var(--gold);letter-spacing:.3em;font-size:15px}
+.trust{display:grid;gap:10px;max-width:46em;margin:18px auto 0}
+.trust p{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;color:var(--muted);font-size:15.5px;text-align:center}
 /* doors */
 .doors{display:grid;gap:14px}
 .door{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;text-decoration:none;color:var(--ink)}
@@ -137,6 +140,12 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,7vw,48px);line-
 .door h3{font-family:var(--serif);font-size:26px;font-weight:600;margin:0 0 3px;line-height:1.12}
 .door p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.45}
 .door .from{font-weight:700;color:var(--ink);white-space:nowrap}
+.door-main{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);flex:1;min-width:0}
+.door{flex-direction:column;align-items:stretch}
+.door-order{align-self:flex-start;font-weight:700;font-size:15px;padding:6px 2px 2px}
+.tariff-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.tariff-order{font-weight:700;font-size:14.5px;white-space:nowrap}
+.start .btn{margin-top:14px}
 .door .arrow{margin-left:auto;font-size:22px;color:var(--kaki-dark);flex:0 0 auto;padding-right:6px}
 .ill-note{position:absolute;top:8px;left:8px;z-index:2;background:rgba(255,247,234,.94);color:var(--muted);font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px;white-space:nowrap}
 .door-cta{background:var(--indigo);border-color:var(--indigo);color:#f3ecdd}
@@ -232,16 +241,17 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   nav.main{order:5;flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;padding:1px 42px 8px 0;-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent)}
   nav.main::-webkit-scrollbar{display:none}
   nav.main a{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
-  .hero{padding-top:22px}
-  .hero-grid{display:flex;flex-direction:column;gap:13px}
+  .hero{padding-top:12px}
+  .hero-grid{display:flex;flex-direction:column;gap:10px}
   .hero-copy{display:contents}
   .hero-copy .eyebrow{order:1;margin:0}
-  .hero-copy h1{order:2;margin:0;font-size:35px}
-  .hero-copy .lead{order:3;margin:0}
-  .hero-copy .cta-row{order:4;margin:0}
-  .hero-copy .price-line{order:5;margin:0}
-  .hero-copy .quiet{order:6;margin:0}
-  .hero-photo{order:7}
+  .hero-copy h1{order:2;margin:0;font-size:33px;line-height:1.05}
+  .hero-copy .lead{order:3;margin:0;font-size:16.5px;line-height:1.42}
+  .hero-photo{order:4}
+  .hero-photo figcaption{margin-top:6px;font-size:13px}
+  .hero-copy .cta-row{order:5;margin:0}
+  .hero-copy .price-line{order:6;margin:0}
+  .hero-copy .quiet{order:7;margin:0}
   .hero-copy .chips{order:8;margin:0}
   .cta-row .btn{flex:1 1 42%;padding:12px 10px;font-size:15.5px}
   .gifts{grid-template-columns:1fr 1fr;gap:12px}
@@ -267,11 +277,15 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .final p{margin-bottom:16px}
   .final .quiet{margin-top:12px}
   h1{font-size:39px}
-  .hero-photo img{aspect-ratio:16/9;object-position:50% 62%}
+  .hero-photo img{aspect-ratio:21/10;object-position:50% 58%}
   .doors{grid-template-columns:1fr 1fr;gap:12px}
-  .door{flex-direction:column;align-items:stretch;gap:10px}
+  .door{flex-direction:column;align-items:stretch;gap:8px}
+  .door-main{flex-direction:column;align-items:stretch;gap:10px}
   .door img,.door .ill{width:100%;height:96px;flex-basis:96px}
-  .door .arrow{font-size:18px;padding:0}
+  .door-order{padding:4px 2px 2px}
+  .door .arrow{display:none}
+  .door-order{white-space:nowrap;font-size:14px}
+  .eyebrow{font-size:11px;letter-spacing:.11em}
   .door h3{font-size:21px}
   .starts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,74%);overflow-x:auto;gap:12px;padding-bottom:12px;scroll-snap-type:x mandatory}
   .start{scroll-snap-align:start}
@@ -334,25 +348,23 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <img class="fan-logo" src="assets/logo-fan-uchiwa.svg" alt="" width="46" height="46">
       <span><span class="brand-name">Yujin &amp; Yumeko</span><span class="brand-sub">Минск · мастерская</span></span>
     </a>
-    <nav class="main" aria-label="Main"><a href="#season">Подарки</a><a href="#doors">Двери</a><a href="#rations">Рационы</a><a href="#catalog">Каталог</a><a href="#order">Как заказать</a><a href="#contacts">Контакты</a></nav>
+    <nav class="main" aria-label="Main"><a href="#season">Подарки</a><a href="#doors">Что мы делаем</a><a href="#rations">Рационы</a><a href="#catalog">Все цены</a><a href="#order">Как заказать</a><a href="#contacts">Контакты</a></nav>
     <div class="lang"><span aria-current="true">RU</span><a href="en/" hreflang="en">EN</a></div>
-    <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91">Заказать</a>
+    <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%20%D0%B2%20Yujin%20%26%20Yumeko.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать</a>
   </div>
 </header>
 <main id="main">
   <div class="wrap hero" id="top">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">Кулинарная сказка из Минска · у Комаровки</p>
         <h1>Жила-была мастерская, где делают моти и <em>шьют кимоно</em></h1>
-        <p class="lead">Мы, Yujin и Yumeko, готовим дома японские сладости, торты, хлеб и еду на неделю, а еще шьем кимоно. Без добавленного белого сахара, пшеничной муки и свинины. Малыми партиями, под ваш заказ, и встречаем с чаем.</p>
-        <ul class="chips"><li>Без добавленного белого сахара</li><li>Без пшеничной муки</li><li>Без лактозы в профильных позициях</li><li>Без свинины</li><li>Чек НПД</li></ul>
+        <p class="lead">Мы, Yujin и Yumeko, готовим дома в Минске, у Комаровки, японские сладости, торты, хлеб и еду на неделю, а еще шьем кимоно. Без добавленного белого сахара, пшеничной муки и свинины. Малыми партиями, под ваш заказ, и встречаем с чаем.</p>
         <div class="cta-row">
-          <a class="btn" data-goal="cover_telegram" href="https://t.me/BlackBox91">Заказать в Telegram</a>
+          <a class="btn" data-goal="cover_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%20%D0%B2%20Yujin%20%26%20Yumeko.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать в Telegram</a>
           <a class="btn ghost" href="#season">Новогодние подарки</a>
         </div>
         <p class="price-line">Рацион 3 дня - 110 BYN · Моти XXL - от 10 BYN · Наборы к Новому году - от 45 BYN</p>
-        <p class="quiet">Заказ принимает Евгений. Минимум заказа 40 BYN, первое знакомство мини-сетом моти за 24 BYN при самовывозе.</p>
+        <p class="quiet">Заказ принимает Евгений, чек НПД. Минимум заказа 40 BYN, первое знакомство мини-сетом моти за 24 BYN при самовывозе.</p>
       </div>
       <figure class="hero-photo">
         <img src="assets/real-hero-wagashi.svg" alt="Большие моти и вагаси в подарочных коробках на мраморном столе" width="1400" height="933" fetchpriority="high">
@@ -367,49 +379,49 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="season"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Глава первая · декабрь и подарки</p>
+      <p class="eyebrow">Глава первая · подарки</p>
       <h2>Коробка, которую открывают за столом</h2>
       <p>Наборы японских сладостей к Новому году в спокойной упаковке, с открыткой с печатью ханко и сухоцветом. Сладко, но без белого сахара - приятно и дарить, и есть самому. Любой набор завернем в фуросики, платок вместо подарочной бумаги, за +7 BYN.</p>
     </div>
     <div class="gifts">
         <article class="gift">
-          <img src="assets/real-dango-gift.webp" alt="Ханами-данго и моти с красной лентой" width="1200" height="800" loading="lazy">
+          <img src="assets/real-dango-gift.webp" alt="Ханами-данго и моти с красной лентой" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">Свежее к праздникам</span>
             <h3>Комплимент «Зимний чай»</h3>
             <p>2 моти XXL по 85‑90 г и 2 трюфеля в крафтовой коробке. Знак внимания коллегам и учителям.</p>
             <div class="price">45 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D1%87%D0%B0%D0%B9%C2%BB%20%2845%20BYN%29.">Заказать этот набор</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D1%87%D0%B0%D0%B9%C2%BB%20%2845%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20">Заказать этот набор</a>
           </div>
         </article>
         <article class="gift">
-          <img src="assets/real-yokan.svg" alt="Брусок ёкана на тарелке с золотой ложкой" width="1200" height="800" loading="lazy">
+          <img src="assets/real-yokan.svg" alt="Брусок ёкана на тарелке с золотой ложкой" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">Хранится до 14 дней</span>
             <h3>Набор «Зимний Киото»</h3>
             <p>Ёкан около 200 г, плитка шоколада на стевии 95 г и 4 трюфеля. Удобно дарить заранее.</p>
             <div class="price">55 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D0%9A%D0%B8%D0%BE%D1%82%D0%BE%C2%BB%20%2855%20BYN%29.">Заказать этот набор</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D0%9A%D0%B8%D0%BE%D1%82%D0%BE%C2%BB%20%2855%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20">Заказать этот набор</a>
           </div>
         </article>
         <article class="gift">
-          <img src="assets/ny-strawberry.webp" alt="Моти XXL с клубникой в коробке" width="1200" height="800" loading="lazy">
+          <img src="assets/ny-strawberry.webp" alt="Моти XXL с клубникой в коробке" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">Хит декабря</span>
             <h3>Бокс «Первое знакомство»</h3>
             <p>2 моти XXL на выбор, 2 дораяки с адзуки и 2 трюфеля в подарочной коробке.</p>
             <div class="price">65 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B1%D0%BE%D0%BA%D1%81%20%C2%AB%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%C2%BB%20%2865%20BYN%29.">Заказать этот набор</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B1%D0%BE%D0%BA%D1%81%20%C2%AB%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%C2%BB%20%2865%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20">Заказать этот набор</a>
           </div>
         </article>
         <article class="gift">
-          <img src="assets/real-truffles.webp" alt="Шоколадные трюфели ручной работы крупным планом" width="1200" height="800" loading="lazy">
+          <img src="assets/real-truffles.webp" alt="Шоколадные трюфели ручной работы крупным планом" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">Большой набор</span>
             <h3>«Теплый вечер 2027»</h3>
             <p>4 моти XXL, ёкан, 4 трюфеля и 250 г печенья. Бокс с 4 тайяки - 125 BYN.</p>
             <div class="price">99 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A2%D0%B5%D0%BF%D0%BB%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%202027%C2%BB%20%2899%20BYN%29.">Заказать этот набор</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A2%D0%B5%D0%BF%D0%BB%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%202027%C2%BB%20%2899%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20">Заказать этот набор</a>
           </div>
         </article>
     </div>
@@ -417,7 +429,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <p><strong>О-сэти - от 350 BYN.</strong> Японский новогодний набор еды в коробке, как принято встречать год в Японии. Предзаказ до 26 декабря, состав соберем под вас. Индивидуальные сборки с печеньем, свечами и фуросики - от 69 BYN.</p>
       <a class="btn small ghost" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%9E-%D1%81%D1%8D%D1%82%D0%B8%20%D0%BA%20%D0%9D%D0%BE%D0%B2%D0%BE%D0%BC%D1%83%20%D0%B3%D0%BE%D0%B4%D1%83.">Обсудить О-сэти</a>
     </div>
-    <div class="strip"><figure><img src="assets/real-wa0136.webp" alt="Тайяки, вафли-рыбки с начинкой" width="800" height="600" loading="lazy"><figcaption>Тайяки румянятся в форме-рыбке.</figcaption></figure><figure><img src="assets/quick-mochi.webp" alt="Ассорти моти крупным планом" width="800" height="600" loading="lazy"><figcaption>Моти в ряд, как гости за столом.</figcaption></figure><figure><img src="assets/real-wa0039.webp" alt="Домашнее печенье с кунжутом" width="800" height="600" loading="lazy"><figcaption>Печенье к чаю, еще теплое.</figcaption></figure><figure><img src="assets/real-wa0135.webp" alt="Подарочная коробка с тортом-сердцем" width="800" height="600" loading="lazy"><figcaption>Коробка перед дорогой к имениннику.</figcaption></figure></div>
+    <div class="strip"><figure><img src="assets/real-wa0136.webp" alt="Тайяки, вафли-рыбки с начинкой" width="800" height="600" loading="lazy" decoding="async"><figcaption>Тайяки румянятся в форме-рыбке.</figcaption></figure><figure><img src="assets/quick-mochi.webp" alt="Ассорти моти крупным планом" width="800" height="600" loading="lazy" decoding="async"><figcaption>Моти в ряд, как гости за столом.</figcaption></figure><figure><img src="assets/real-wa0039.webp" alt="Домашнее печенье с кунжутом" width="800" height="600" loading="lazy" decoding="async"><figcaption>Печенье к чаю, еще теплое.</figcaption></figure><figure><img src="assets/real-wa0135.webp" alt="Подарочная коробка с тортом-сердцем" width="800" height="600" loading="lazy" decoding="async"><figcaption>Коробка перед дорогой к имениннику.</figcaption></figure></div>
     <p class="story-line">За окном декабрь и рано темнеет. Внутри пахнет выпечкой, а чайник снова поставили на плиту.</p>
   </div></section>
 
@@ -432,18 +444,21 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
           <h3>Пробный мини-сет моти</h3>
           <p>Мягкие рисовые пирожные XXL по 85‑90 г, одного хватает на двоих к чаю. Сет из 2 штук, при самовывозе.</p>
           <div class="price">24 BYN</div>
+          <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%B8%D0%BD%D0%B8-%D1%81%D0%B5%D1%82%20%D0%BC%D0%BE%D1%82%D0%B8%20%2824%20BYN%2C%20%D1%81%D0%B0%D0%BC%D0%BE%D0%B2%D1%8B%D0%B2%D0%BE%D0%B7%29.%20%D0%94%D0%B0%D1%82%D0%B0%3A%20">Заказать</a>
         </article>
         <article class="start">
           <span class="num">02</span>
           <h3>Пробный рацион, 3 дня</h3>
           <p>Суп, горячее и салат ежедневно, плюс 3 сладости. Меню под вас, можно полностью без мяса.</p>
           <div class="price">110 BYN</div>
+          <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%D0%BD%D0%B0%203%20%D0%B4%D0%BD%D1%8F%20%28110%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%3A%20">Заказать</a>
         </article>
         <article class="start">
           <span class="num">03</span>
           <h3>Подарочный набор</h3>
           <p>Соберем набор под повод, бюджет и человека, с открыткой от мастерской.</p>
           <div class="price">от 45 BYN</div>
+          <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%28%D0%BE%D1%82%2045%20BYN%29.%20%D0%9F%D0%BE%D0%B2%D0%BE%D0%B4%2C%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82%20%D0%B8%20%D0%B4%D0%B0%D1%82%D0%B0%3A%20">Заказать</a>
         </article>
     </div>
     <div class="review">
@@ -451,57 +466,79 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <blockquote>«Моти с клубникой заказали за два дня, как просили. Дороговато, но размер большой, одного хватило на вечер»</blockquote>
       <p>Мария, заказ моти XXL, отзыв 5 из 5 на Mofmarket, октябрь 2026</p>
     </div>
+    <div class="trust"><p>Кастеллу хвалят за мягкость и ненавязчивую сладость, а гречневый хлеб - за то, как он идет в гренки с чесноком.</p><p>К нам возвращаются: есть постоянный недельный рацион и повторные заказы. Меню подстраиваем под вкус семьи, например больше мяса и меньше сладкого.</p></div>
   </div></section>
 
   <section id="doors"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Глава третья · все направления</p>
-      <h2>Семь дверей, один дом</h2>
-      <p>Еда, пошив и ремесла стоят рядом и равноправно. Выберите дверь - внутри каталога коротко: что это, из чего и сколько стоит.</p>
+      <p class="eyebrow">Глава третья · направления</p>
+      <h2>Что мы делаем</h2>
+      <p>Все, что мы делаем, в одном месте: еда, пошив и ремесла рядом и равноправно. Нажмите на карточку - в разделе «Все цены» коротко: что это, из чего и сколько стоит.</p>
     </div>
     <div class="doors">
-        <a class="door" href="#catalog" data-open="sweets">
-          <img src="assets/real-mochi-mango.svg" alt="Моти XXL с манго" width="400" height="400" loading="lazy">
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="sweets">
+          <img src="assets/real-mochi-mango.svg" alt="Моти XXL с манго" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Сладости и вагаси</h3><p>Вагаси - японские сладости к чаю: моти, ёкан, кастелла, трюфели на стевии. <span class="from">от 5 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#rations" data-open="rations">
-          <img src="assets/real-miso-bowls.webp" alt="Миски мисо-супа и домашней еды" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%20%C2%AB%D0%A1%D0%BB%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%B8%20%D0%B8%20%D0%B2%D0%B0%D0%B3%D0%B0%D1%81%D0%B8%C2%BB%20%28%D0%BE%D1%82%205%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать · от 5 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#rations" data-open="rations">
+          <img src="assets/real-miso-bowls.webp" alt="Миски мисо-супа и домашней еды" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Домашние рационы</h3><p>Готовая домашняя еда на 3 и 7 дней, меню под ваш вкус и ограничения. <span class="from">от 110 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="cakes">
-          <img src="assets/real-jelly-cake.webp" alt="Желейный торт с ягодами" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%20%C2%AB%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D1%8B%C2%BB%20%28%D0%BE%D1%82%20110%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать · от 110 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="cakes">
+          <img src="assets/real-jelly-cake.webp" alt="Желейный торт с ягодами" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Торты и шоколад</h3><p>Миди-бенто на 4-6 человек, торты от 1 кг, плитка шоколада и трюфели. <span class="from">от 5 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="bread">
-          <img src="assets/real-buckwheat-bread.svg" alt="Гречневый хлеб в разрезе" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%20%C2%AB%D0%A2%D0%BE%D1%80%D1%82%D1%8B%20%D0%B8%20%D1%88%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4%C2%BB%20%28%D0%BE%D1%82%205%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать · от 5 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="bread">
+          <img src="assets/real-buckwheat-bread.svg" alt="Гречневый хлеб в разрезе" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Хлеб и печенье</h3><p>Гречневый хлеб, сырники, печенье 300 и 500 г, японская выпечка. <span class="from">от 6 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="kitchen">
-          <img src="assets/real-ramen.webp" alt="Миска рамена с лапшой и яйцом" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%20%C2%AB%D0%A5%D0%BB%D0%B5%D0%B1%20%D0%B8%20%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D1%8C%D0%B5%C2%BB%20%28%D0%BE%D1%82%206%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать · от 6 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="kitchen">
+          <img src="assets/real-ramen.webp" alt="Миска рамена с лапшой и яйцом" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Кухня</h3><p>Кацу, рамен, гёдза, онигири и заготовки: тофу, кимчи, комбуча. <span class="from">от 4 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="sewing">
-          <span class="ill"><span class="ill-note">иллюстрация</span><img src="assets/ill-kimono-yukata.svg" alt="Иллюстрация кимоно и юката" width="400" height="400" loading="lazy"></span>
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%20%C2%AB%D0%9A%D1%83%D1%85%D0%BD%D1%8F%C2%BB%20%28%D0%BE%D1%82%204%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать · от 4 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="sewing">
+          <span class="ill"><span class="ill-note">иллюстрация</span><img src="assets/ill-kimono-yukata.svg" alt="Иллюстрация кимоно и юката" width="400" height="400" loading="lazy" decoding="async"></span>
           <span><h3>Пошив кимоно и юката</h3><p>Юката - легкое хлопковое кимоно. Шьем по меркам, примерка с чаем. <span class="from">от 20 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="crafts">
-          <span class="ill"><span class="ill-note">иллюстрация</span><img src="assets/ill-candles.svg" alt="Иллюстрация свечей ручной работы" width="400" height="400" loading="lazy"></span>
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%20%C2%AB%D0%9F%D0%BE%D1%88%D0%B8%D0%B2%20%D0%BA%D0%B8%D0%BC%D0%BE%D0%BD%D0%BE%20%D0%B8%20%D1%8E%D0%BA%D0%B0%D1%82%D0%B0%C2%BB%20%28%D0%BE%D1%82%2020%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать · от 20 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="crafts">
+          <span class="ill"><span class="ill-note">иллюстрация</span><img src="assets/ill-candles.svg" alt="Иллюстрация свечей ручной работы" width="400" height="400" loading="lazy" decoding="async"></span>
           <span><h3>Ремесла</h3><p>Свечи, мыло, бумага и открытки с печатью ханко. Тихие вещи для дома. <span class="from">от 8 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D0%B4%D0%B5%D0%BB%20%C2%AB%D0%A0%D0%B5%D0%BC%D0%B5%D1%81%D0%BB%D0%B0%C2%BB%20%28%D0%BE%D1%82%208%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать · от 8 BYN</a>
+        </article>
         <a class="door door-cta" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%AF%20%D1%83%20%D0%B2%D0%B0%D1%81%20%D0%B2%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B8%D0%BD%D0%B8-%D1%81%D0%B5%D1%82%20%D0%BC%D0%BE%D1%82%D0%B8%20%2824%20BYN%29." data-goal="order_telegram">
           <span><h3>Не знаете, с чего начать?</h3><p>Напишите, подберем под вкус и дату. Первое знакомство - мини-сет моти. <span class="from">24 BYN</span></p><p class="cta-note">Минимум заказа - 40 BYN, а мини-сет при самовывозе - единственное исключение.</p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
     </div>
     <p class="quiet" style="margin-top:18px">Не нашли нужное - напишите. Почти любую позицию можно адаптировать под вас, цену назовем до предоплаты.</p>
-    <div class="strip"><figure><img src="assets/real-wa0142.svg" alt="Сердечко-маффин в руке, позади выпечка" width="800" height="600" loading="lazy"><figcaption>Маффин-сердечко из теплых рук.</figcaption></figure><figure><img src="assets/real-wa0105.webp" alt="Нарезанный домашний хлеб на доске" width="800" height="600" loading="lazy"><figcaption>Хлеб режут толсто, как в детстве.</figcaption></figure><figure><img src="assets/real-coconut-cake.webp" alt="Кокосовый торт с ягодами и мятой" width="800" height="600" loading="lazy"><figcaption>Кокосовый торт с ягодами и мятой.</figcaption></figure><figure><img src="assets/real-wa0162.webp" alt="Торт со свежей клубникой у окна" width="800" height="600" loading="lazy"><figcaption>Клубника, крем и декабрьский свет.</figcaption></figure></div>
+    <div class="strip"><figure><img src="assets/real-wa0142.svg" alt="Сердечко-маффин в руке, позади выпечка" width="800" height="600" loading="lazy" decoding="async"><figcaption>Маффин-сердечко из теплых рук.</figcaption></figure><figure><img src="assets/real-wa0105.webp" alt="Нарезанный домашний хлеб на доске" width="800" height="600" loading="lazy" decoding="async"><figcaption>Хлеб режут толсто, как в детстве.</figcaption></figure><figure><img src="assets/real-coconut-cake.webp" alt="Кокосовый торт с ягодами и мятой" width="800" height="600" loading="lazy" decoding="async"><figcaption>Кокосовый торт с ягодами и мятой.</figcaption></figure><figure><img src="assets/real-wa0162.webp" alt="Торт со свежей клубникой у окна" width="800" height="600" loading="lazy" decoding="async"><figcaption>Клубника, крем и декабрьский свет.</figcaption></figure></div>
   </div></section>
 
   <section id="rations"><div class="wrap">
@@ -512,30 +549,30 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
     </div>
     <div class="ration-grid">
       <figure class="ration-photo">
-        <img src="assets/new-rations.webp" alt="Стол с домашними блюдами рациона: суп, курица с гречкой, салаты" width="1200" height="800" loading="lazy">
+        <img src="assets/new-rations.webp" alt="Стол с домашними блюдами рациона: суп, курица с гречкой, салаты" width="1200" height="800" loading="lazy" decoding="async">
         <figcaption>Так выглядит недельный рацион дома у клиента. Живое фото.</figcaption>
       </figure>
       <div>
         <div class="tariffs">
-          <div class="tariff"><div><h3>Пробный, 3 дня</h3><p>9 основных порций и 3 небольшие сладости, больше 2 кг готовой еды</p></div><div class="price">110 BYN</div></div>
-          <div class="tariff"><div><h3>Пробный для двоих, 3 дня</h3><p>18 основных порций и 6 сладостей, у каждого свое меню</p></div><div class="price">210 BYN</div></div>
-          <div class="tariff"><div><h3>Недельный, 7 дней</h3><p>21 порция, около 5-6 кг готовой еды суммарно</p></div><div class="price">250 BYN</div></div>
-          <div class="tariff"><div><h3>Индивидуальное меню, 7 дней</h3><p>тот же объем с акцентом на говядину, рыбу или расширенный подбор</p></div><div class="price">280-320 BYN</div></div>
-          <div class="tariff"><div><h3>Подписка, 4 недели</h3><p>четыре недельных рациона, меню можно менять каждую неделю</p></div><div class="price">900 BYN</div></div>
-          <div class="tariff"><div><h3>Для двоих, 7 дней</h3><p>42 основные порции, в том числе с разными ограничениями</p></div><div class="price">от 460 BYN</div></div>
+          <div class="tariff"><div><h3>Пробный, 3 дня</h3><p>9 основных порций и 3 небольшие сладости, больше 2 кг готовой еды</p></div><div class="tariff-side"><div class="price">110 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%C2%AB%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%2C%203%20%D0%B4%D0%BD%D1%8F%C2%BB%20%28110%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%3A%20">Заказать</a></div></div>
+          <div class="tariff"><div><h3>Пробный для двоих, 3 дня</h3><p>18 основных порций и 6 сладостей, у каждого свое меню</p></div><div class="tariff-side"><div class="price">210 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%C2%AB%D0%9F%D1%80%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%B2%D0%BE%D0%B8%D1%85%2C%203%20%D0%B4%D0%BD%D1%8F%C2%BB%20%28210%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%3A%20">Заказать</a></div></div>
+          <div class="tariff"><div><h3>Недельный, 7 дней</h3><p>21 порция, около 5-6 кг готовой еды суммарно</p></div><div class="tariff-side"><div class="price">250 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%C2%AB%D0%9D%D0%B5%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%2C%207%20%D0%B4%D0%BD%D0%B5%D0%B9%C2%BB%20%28250%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%3A%20">Заказать</a></div></div>
+          <div class="tariff"><div><h3>Индивидуальное меню, 7 дней</h3><p>тот же объем с акцентом на говядину, рыбу или расширенный подбор</p></div><div class="tariff-side"><div class="price">280-320 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%C2%AB%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5%20%D0%BC%D0%B5%D0%BD%D1%8E%2C%207%20%D0%B4%D0%BD%D0%B5%D0%B9%C2%BB%20%28280-320%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%3A%20">Заказать</a></div></div>
+          <div class="tariff"><div><h3>Подписка, 4 недели</h3><p>четыре недельных рациона, меню можно менять каждую неделю</p></div><div class="tariff-side"><div class="price">900 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%C2%AB%D0%9F%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%2C%204%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D0%B8%C2%BB%20%28900%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%3A%20">Заказать</a></div></div>
+          <div class="tariff"><div><h3>Для двоих, 7 дней</h3><p>42 основные порции, в том числе с разными ограничениями</p></div><div class="tariff-side"><div class="price">от 460 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%20%C2%AB%D0%94%D0%BB%D1%8F%20%D0%B4%D0%B2%D0%BE%D0%B8%D1%85%2C%207%20%D0%B4%D0%BD%D0%B5%D0%B9%C2%BB%20%28%D0%BE%D1%82%20460%20BYN%29.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%B3%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%3A%20">Заказать</a></div></div>
         </div>
         <div class="sweet"><p><strong>«Сладкая неделя» - 50 BYN в неделю или 200 BYN за 4 недели.</strong> Печенье 500 г, ёкан около 200 г и 2 моти XXL. В пробных рационах сладости уже внутри, к недельному и подписке добавляются этой строкой.</p></div>
         <p style="margin:20px 0 0"><a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B0%D1%86%D0%B8%D0%BE%D0%BD.">Обсудить рацион в Telegram</a></p>
       </div>
     </div>
-    <div class="strip"><figure><img src="assets/tile-choco.webp" alt="Шоколадный моти-купол на тарелке" width="800" height="600" loading="lazy"><figcaption>Шоколадный купол, целый и румяный.</figcaption></figure><figure><img src="assets/real-wa0046.svg" alt="Булочки с корицей под белой глазурью" width="800" height="600" loading="lazy"><figcaption>Булочки с корицей под белой глазурью.</figcaption></figure><figure><img src="assets/real-wa0112.svg" alt="Торт с банановыми кружками и мятой" width="800" height="600" loading="lazy"><figcaption>Банановый торт с мятой из сада.</figcaption></figure><figure><img src="assets/real-wa0075.svg" alt="Торт с хурмой и листьями" width="800" height="600" loading="lazy"><figcaption>Торт с хурмой - декабрь на тарелке.</figcaption></figure></div>
+    <div class="strip"><figure><img src="assets/real-ration-week.svg" alt="Недельный рацион целиком: подписанные порции на весь стол" width="800" height="600" loading="lazy" decoding="async"><figcaption>Неделя целиком перед выдачей: каждая порция подписана.</figcaption></figure><figure><img src="assets/real-ration-plate.svg" alt="Тарелка рациона в руках: пюре, стручковая фасоль и морковь" width="800" height="600" loading="lazy" decoding="async"><figcaption>Одна порция крупно, как дома на тарелке.</figcaption></figure><figure><img src="assets/real-cookie-gift.svg" alt="Пакетик домашнего печенья в руке" width="800" height="600" loading="lazy" decoding="async"><figcaption>Маленький сладкий подарок к заказу.</figcaption></figure><figure><img src="assets/real-wa0075.svg" alt="Торт с хурмой и листьями" width="800" height="600" loading="lazy" decoding="async"><figcaption>Торт с хурмой - декабрь на тарелке.</figcaption></figure></div>
     <p class="story-line">Все здесь проходит через руки: тесто, ткань, бумага для коробок. Поэтому два заказа редко выходят одинаковыми, и нам это нравится.</p>
   </div></section>
 
   <div class="wrap"><section class="meeting" id="meeting" style="padding-top:30px">
     <div class="meeting-grid">
       <div>
-        <p class="eyebrow">Глава пятая · как мы встречаем</p>
+        <p class="eyebrow">Глава пятая · встреча</p>
         <h2>За заказом - как в гости</h2>
         <p>Yumeko встречает в кимоно, как хозяйка дома. При выдаче и примерках - чай и короткое чаепитие, а к заказу мы кладем маленький сладкий подарок. Это не акция, а наш уклад: еда и вещи уходят из дома, где их сделали с вниманием.</p>
         <p>Мы - Yujin и Yumeko, семейная мастерская в Минске. Рецепты и вкус пришли через Yumeko и ее непереносимость лактозы, поэтому сладость у нас дает стевия, а в профильных позициях нет лактозы. Японский уклад для нас не декор, а способ жить: футон, чай, кимоно каждый день. Заказы принимает и оформляет Евгений, он плательщик НПД и выдает чек.</p>
@@ -543,15 +580,15 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       </div>
       <div class="meeting-photos">
         <figure>
-          <img src="assets/real-kimono.svg" alt="Кимоно с рисунком ветвей и плодов, сшитое в мастерской" width="1000" height="750" loading="lazy">
+          <img src="assets/real-kimono.svg" alt="Кимоно с рисунком ветвей и плодов, сшитое в мастерской" width="1000" height="750" loading="lazy" decoding="async">
           <figcaption style="color:#cfc4ab">Кимоно нашей работы. Лицо хозяйки мы не показываем, а кимоно - с удовольствием.</figcaption>
         </figure>
         <figure>
-          <img src="assets/yukata-full.webp" alt="Юката нашей работы на хозяйке, лицо вне кадра" width="600" height="800" loading="lazy" style="aspect-ratio:3/4;object-position:50% 18%">
+          <img src="assets/yukata-full.webp" alt="Юката нашей работы на хозяйке, лицо вне кадра" width="600" height="800" loading="lazy" decoding="async" style="aspect-ratio:3/4;object-position:50% 18%">
           <figcaption style="color:#cfc4ab">Юката нашей работы. Примерка проходит у нас, с чаем.</figcaption>
         </figure>
         <figure>
-          <img src="assets/fan-sensu.svg" alt="" width="480" height="400" loading="lazy" style="aspect-ratio:3/4;object-fit:contain;background:#f3ecdd">
+          <img src="assets/fan-sensu.svg" alt="" width="480" height="400" loading="lazy" decoding="async" style="aspect-ratio:3/4;object-fit:contain;background:#f3ecdd">
           <figcaption style="color:#cfc4ab">Веер сенсу - второй знак нашей сказки.</figcaption>
         </figure>
       </div>
@@ -570,7 +607,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
     </div>
     <div class="terms"><ul><li>Минимум заказа - 40 BYN. Единственное исключение: первый пробный мини-сет моти за 24 BYN при самовывозе.</li><li>Сроки: моти в тот же день по возможности кухни, хлеб за день, рацион около 24 часов, торты лучше за 2-3 дня, пошив от нескольких дней. Воскресенье - выходной без готовки и пошива, готовое выдаем по договоренности.</li><li>Оплата: заказ до 50 BYN полностью заранее, больше - обычно 50% и остаток при получении. До закупки предоплата возвращается полностью, после закупки - непотраченная часть. Чек НПД при каждой оплате.</li><li>На каждой упаковке состав, дата, срок и аллергены. Свинины и свиного желатина нет никогда. Кухня домашняя, без стерильной зоны: при тяжелой целиакии и тяжелой аллергии на следы честно скажем, что не возьмемся, это вопрос безопасности.</li><li>Хранение: моти до 48 часов, торты до 72 часов, блюда рационов 48-72 часа в холодильнике и заморозка для дней 4-7, шоколад, ёкан и печенье 7-14 дней.</li></ul></div>
     <div class="cta-row" style="margin-top:22px">
-      <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91">Написать в Telegram</a>
+      <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%20%D0%B2%20Yujin%20%26%20Yumeko.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Написать в Telegram</a>
       <a class="btn ghost" data-goal="call_click" href="tel:+375447431413">Позвонить +375 44 743-14-13</a>
       <a class="btn ghost" href="https://wa.me/375447431413">WhatsApp</a>
       <a class="btn ghost" href="viber://chat?number=%2B375447431413">Viber</a>
@@ -579,8 +616,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="catalog"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Глава седьмая · весь каталог</p>
-      <h2>Все, что умеют наши руки</h2>
+      <p class="eyebrow">Глава седьмая · каталог и цены</p>
+      <h2>Все цены</h2>
       <p>Откройте нужную главу. Цены без слова «от» точные за стандартный вариант, со словом «от» - минимум, финальную цифру подтверждаем до предоплаты.</p>
     </div>
     
@@ -784,27 +821,27 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   </div></section>
 
   <div class="wrap"><div class="final">
-    <img class="final-fan" src="assets/logo-fan-uchiwa.svg" alt="" width="92" height="92" loading="lazy">
-    <p class="eyebrow" style="color:#f3d9c8">Глава девятая · последняя страница - ваша</p>
+    <img class="final-fan" src="assets/logo-fan-uchiwa.svg" alt="" width="92" height="92" loading="lazy" decoding="async">
+    <p class="eyebrow" style="color:#f3d9c8">Глава девятая · ваша страница</p>
     <h2>Ваша страница начинается с сообщения</h2>
     <p>Расскажите, что хочется к чаю, на неделю или к празднику. Евгений ответит, подберем под ваш вкус и дату и назовем точную цену до предоплаты.</p>
-    <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91">Заказать в Telegram @BlackBox91</a>
+    <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%20%D0%B2%20Yujin%20%26%20Yumeko.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать в Telegram @BlackBox91</a>
     <p class="quiet">Телефон, WhatsApp и Viber: <a href="tel:+375447431413">+375 44 743-14-13</a> · Самовывоз у Комаровки, Минск</p>
   </div></div>
 </main>
 <footer id="contacts"><div class="wrap">
   <div class="foot-grid">
     <div>
-      <div class="foot-brand"><img class="fan-logo" src="assets/logo-fan-uchiwa.svg" alt="" width="54" height="54" loading="lazy"><span class="brand-name">Yujin &amp; Yumeko</span></div>
+      <div class="foot-brand"><img class="fan-logo" src="assets/logo-fan-uchiwa.svg" alt="" width="54" height="54" loading="lazy" decoding="async"><span class="brand-name">Yujin &amp; Yumeko</span></div>
       <p>Семейная мастерская в Минске: японские сладости, домашняя еда, хлеб, торты, пошив и ремесла. Рецепты и вкус пришли через Yumeko, заказы принимает Евгений.</p>
-      <p class="genshi"><img src="assets/shiba-hanko.svg" alt="" width="44" height="44" loading="lazy"> Генши-сан, хранитель мастерской</p>
+      <p class="genshi"><img src="assets/shiba-hanko.svg" alt="" width="44" height="44" loading="lazy" decoding="async"> Генши-сан, хранитель мастерской</p>
     </div>
     <div>
       <p>Новости мастерской раз в неделю для тех, кто уже заказывал:</p>
       <div class="foot-links">
         <a href="https://t.me/YUJIN_YUMEKO">Telegram @YUJIN_YUMEKO</a>
         <a href="https://www.instagram.com/yujin.yumeko">Instagram @yujin.yumeko</a>
-        <a data-goal="telegram_click" href="https://t.me/BlackBox91">Telegram @BlackBox91</a>
+        <a data-goal="telegram_click" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%20%D0%B2%20Yujin%20%26%20Yumeko.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Telegram @BlackBox91</a>
         <a data-goal="call_click" href="tel:+375447431413">+375 44 743-14-13</a>
       </div>
     </div>
@@ -812,7 +849,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   <div class="legal"><p>Этот сайт - информационная витрина, а не интернет-магазин: заказ, состав и дата согласуются в личной переписке или по телефону. Работа ведется только по заказам физических лиц для личных нужд.</p><p>Исполнитель: Чернушевич Евгений Юрьевич, физическое лицо - плательщик налога на профессиональный доход (НПД), УНП AE5032106. г. Минск, Советский район, самовывоз у Комаровского рынка. Расчеты в белорусских рублях (BYN) с выдачей чека НПД.</p><p>Доставка не включена в цену: Яндекс Доставку или такси заказывает и оплачивает покупатель. Свежие моти хранятся при +2…+6 °C до 48 часов, торты до 72 часов, шоколад, ёкан и печенье 7-14 дней.</p></div>
 </div></footer>
 <div class="sticky-bar">
-  <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91">Заказать в Telegram</a>
+  <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%20%D0%B2%20Yujin%20%26%20Yumeko.%20%D0%94%D0%B0%D1%82%D0%B0%20%D0%B8%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D0%B8%3A%20">Заказать в Telegram</a>
   <a class="btn ghost call" data-goal="call_click" href="tel:+375447431413" aria-label="Позвонить +375 44 743-14-13">☎</a>
 </div>
 <script>

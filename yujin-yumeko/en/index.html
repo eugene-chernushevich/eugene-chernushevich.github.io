@@ -24,6 +24,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Real photo: handmade XXL strawberry, mango and chocolate mochi and hanami dango by Yujin &amp; Yumeko">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="../assets/real-hero-wagashi.svg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Golos+Text:wght@400;500;700&amp;display=swap" rel="stylesheet">
@@ -127,6 +128,8 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,7vw,48px);line-
 .review blockquote{font-family:var(--serif);font-size:clamp(24px,5vw,32px);line-height:1.3;margin:0 0 10px;font-weight:500}
 .review p{color:var(--muted);margin:0;font-size:15px}
 .stars{color:var(--gold);letter-spacing:.3em;font-size:15px}
+.trust{display:grid;gap:10px;max-width:46em;margin:18px auto 0}
+.trust p{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;color:var(--muted);font-size:15.5px;text-align:center}
 /* doors */
 .doors{display:grid;gap:14px}
 .door{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;text-decoration:none;color:var(--ink)}
@@ -137,6 +140,12 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,7vw,48px);line-
 .door h3{font-family:var(--serif);font-size:26px;font-weight:600;margin:0 0 3px;line-height:1.12}
 .door p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.45}
 .door .from{font-weight:700;color:var(--ink);white-space:nowrap}
+.door-main{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--ink);flex:1;min-width:0}
+.door{flex-direction:column;align-items:stretch}
+.door-order{align-self:flex-start;font-weight:700;font-size:15px;padding:6px 2px 2px}
+.tariff-side{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.tariff-order{font-weight:700;font-size:14.5px;white-space:nowrap}
+.start .btn{margin-top:14px}
 .door .arrow{margin-left:auto;font-size:22px;color:var(--kaki-dark);flex:0 0 auto;padding-right:6px}
 .ill-note{position:absolute;top:8px;left:8px;z-index:2;background:rgba(255,247,234,.94);color:var(--muted);font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px;white-space:nowrap}
 .door-cta{background:var(--indigo);border-color:var(--indigo);color:#f3ecdd}
@@ -232,16 +241,17 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   nav.main{order:5;flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;padding:1px 42px 8px 0;-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent)}
   nav.main::-webkit-scrollbar{display:none}
   nav.main a{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
-  .hero{padding-top:22px}
-  .hero-grid{display:flex;flex-direction:column;gap:13px}
+  .hero{padding-top:12px}
+  .hero-grid{display:flex;flex-direction:column;gap:10px}
   .hero-copy{display:contents}
   .hero-copy .eyebrow{order:1;margin:0}
-  .hero-copy h1{order:2;margin:0;font-size:35px}
-  .hero-copy .lead{order:3;margin:0}
-  .hero-copy .cta-row{order:4;margin:0}
-  .hero-copy .price-line{order:5;margin:0}
-  .hero-copy .quiet{order:6;margin:0}
-  .hero-photo{order:7}
+  .hero-copy h1{order:2;margin:0;font-size:33px;line-height:1.05}
+  .hero-copy .lead{order:3;margin:0;font-size:16.5px;line-height:1.42}
+  .hero-photo{order:4}
+  .hero-photo figcaption{margin-top:6px;font-size:13px}
+  .hero-copy .cta-row{order:5;margin:0}
+  .hero-copy .price-line{order:6;margin:0}
+  .hero-copy .quiet{order:7;margin:0}
   .hero-copy .chips{order:8;margin:0}
   .cta-row .btn{flex:1 1 42%;padding:12px 10px;font-size:15.5px}
   .gifts{grid-template-columns:1fr 1fr;gap:12px}
@@ -267,11 +277,15 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .final p{margin-bottom:16px}
   .final .quiet{margin-top:12px}
   h1{font-size:39px}
-  .hero-photo img{aspect-ratio:16/9;object-position:50% 62%}
+  .hero-photo img{aspect-ratio:21/10;object-position:50% 58%}
   .doors{grid-template-columns:1fr 1fr;gap:12px}
-  .door{flex-direction:column;align-items:stretch;gap:10px}
+  .door{flex-direction:column;align-items:stretch;gap:8px}
+  .door-main{flex-direction:column;align-items:stretch;gap:10px}
   .door img,.door .ill{width:100%;height:96px;flex-basis:96px}
-  .door .arrow{font-size:18px;padding:0}
+  .door-order{padding:4px 2px 2px}
+  .door .arrow{display:none}
+  .door-order{white-space:nowrap;font-size:14px}
+  .eyebrow{font-size:11px;letter-spacing:.11em}
   .door h3{font-size:21px}
   .starts{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,74%);overflow-x:auto;gap:12px;padding-bottom:12px;scroll-snap-type:x mandatory}
   .start{scroll-snap-align:start}
@@ -334,25 +348,23 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <img class="fan-logo" src="../assets/logo-fan-uchiwa.svg" alt="" width="46" height="46">
       <span><span class="brand-name">Yujin &amp; Yumeko</span><span class="brand-sub">Minsk · family workshop</span></span>
     </a>
-    <nav class="main" aria-label="Main"><a href="#season">Gifts</a><a href="#doors">Doors</a><a href="#rations">Meal plans</a><a href="#catalog">Catalogue</a><a href="#order">How to order</a><a href="#contacts">Contacts</a></nav>
+    <nav class="main" aria-label="Main"><a href="#season">Gifts</a><a href="#doors">What we make</a><a href="#rations">Meal plans</a><a href="#catalog">All prices</a><a href="#order">How to order</a><a href="#contacts">Contacts</a></nav>
     <div class="lang"><span aria-current="true">EN</span><a href="../" hreflang="ru">RU</a></div>
-    <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91">Order</a>
+    <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20place%20an%20order%20with%20Yujin%20%26%20Yumeko.%20Date%20and%20details%3A%20">Order</a>
   </div>
 </header>
 <main id="main">
   <div class="wrap hero" id="top">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="eyebrow">A cooking fairy tale from Minsk · near Komarovka</p>
         <h1>Once there was a workshop where mochi were made and <em>kimono were sewn</em></h1>
-        <p class="lead">We are Yujin and Yumeko. At home in Minsk we make Japanese sweets, cakes, bread and food for the week, and we sew kimono. No added white sugar, no wheat flour, no pork. Small batches, to your order, and a welcome with tea.</p>
-        <ul class="chips"><li>No added white sugar</li><li>No wheat flour</li><li>No lactose in signature items</li><li>No pork, ever</li><li>Official receipt</li></ul>
+        <p class="lead">We are Yujin and Yumeko. At home in Minsk, near Komarovka, we make Japanese sweets, cakes, bread and food for the week, and we sew kimono. No added white sugar, no wheat flour, no pork. Small batches, to your order, and a welcome with tea.</p>
         <div class="cta-row">
-          <a class="btn" data-goal="cover_telegram" href="https://t.me/BlackBox91">Order on Telegram</a>
+          <a class="btn" data-goal="cover_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20place%20an%20order%20with%20Yujin%20%26%20Yumeko.%20Date%20and%20details%3A%20">Order on Telegram</a>
           <a class="btn ghost" href="#season">New Year gifts</a>
         </div>
         <p class="price-line">3-day meal plan - 110 BYN · Mochi XXL - from 10 BYN · New Year sets - from 45 BYN</p>
-        <p class="quiet">Eugene takes the orders. Minimum order 40 BYN, with one exception: a first trial mini mochi set at 24 BYN for pickup.</p>
+        <p class="quiet">Eugene takes the orders, with an official receipt. Minimum order 40 BYN, with one exception: a first trial mini mochi set at 24 BYN for pickup.</p>
       </div>
       <figure class="hero-photo">
         <img src="../assets/real-hero-wagashi.svg" alt="Large mochi and wagashi in gift boxes on a marble table" width="1400" height="933" fetchpriority="high">
@@ -367,49 +379,49 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="season"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Chapter one · December and gifts</p>
+      <p class="eyebrow">Chapter one · gifts</p>
       <h2>A box opened at the table</h2>
       <p>Japanese sweet sets for the New Year in calm packaging, with a hanko-stamped card and a dried flower. Sweet, but without white sugar - good to give and good to eat yourself. Any set can be wrapped in furoshiki, a cloth instead of gift paper, for +7 BYN.</p>
     </div>
     <div class="gifts">
         <article class="gift">
-          <img src="../assets/real-dango-gift.webp" alt="Hanami dango and mochi with a red ribbon" width="1200" height="800" loading="lazy">
+          <img src="../assets/real-dango-gift.webp" alt="Hanami dango and mochi with a red ribbon" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">Fresh for the holidays</span>
             <h3>Winter Tea compliment</h3>
             <p>2 XXL mochi of 85‑90 g and 2 truffles in a craft box. A kind gesture for colleagues and teachers.</p>
             <div class="price">45 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20Winter%20Tea%20compliment%20%2845%20BYN%29.">Order this set</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20Winter%20Tea%20compliment%20%2845%20BYN%29.%20Date%3A%20">Order this set</a>
           </div>
         </article>
         <article class="gift">
-          <img src="../assets/real-yokan.svg" alt="A bar of yokan on a plate with a golden spoon" width="1200" height="800" loading="lazy">
+          <img src="../assets/real-yokan.svg" alt="A bar of yokan on a plate with a golden spoon" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">Keeps up to 14 days</span>
             <h3>Winter Kyoto set</h3>
             <p>Yokan about 200 g, a 95 g stevia chocolate bar and 4 truffles. Easy to give early.</p>
             <div class="price">55 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20Winter%20Kyoto%20set%20%2855%20BYN%29.">Order this set</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20Winter%20Kyoto%20set%20%2855%20BYN%29.%20Date%3A%20">Order this set</a>
           </div>
         </article>
         <article class="gift">
-          <img src="../assets/ny-strawberry.webp" alt="XXL strawberry mochi in a box" width="1200" height="800" loading="lazy">
+          <img src="../assets/ny-strawberry.webp" alt="XXL strawberry mochi in a box" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">December favourite</span>
             <h3>First Meeting box</h3>
             <p>2 XXL mochi you pick, 2 azuki dorayaki and 2 truffles in a gift box.</p>
             <div class="price">65 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20First%20Meeting%20box%20%2865%20BYN%29.">Order this set</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20First%20Meeting%20box%20%2865%20BYN%29.%20Date%3A%20">Order this set</a>
           </div>
         </article>
         <article class="gift">
-          <img src="../assets/real-truffles.webp" alt="Handmade chocolate truffles close up" width="1200" height="800" loading="lazy">
+          <img src="../assets/real-truffles.webp" alt="Handmade chocolate truffles close up" width="1200" height="800" loading="lazy" decoding="async">
           <div class="gift-body">
             <span class="tag">The large set</span>
             <h3>Warm Evening 2027</h3>
             <p>4 XXL mochi, yokan, 4 truffles and 250 g of cookies. A box with 4 taiyaki is 125 BYN.</p>
             <div class="price">99 BYN</div>
-            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20Warm%20Evening%202027%20%2899%20BYN%29.">Order this set</a>
+            <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20Warm%20Evening%202027%20%2899%20BYN%29.%20Date%3A%20">Order this set</a>
           </div>
         </article>
     </div>
@@ -417,7 +429,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <p><strong>Osechi - from 350 BYN.</strong> The Japanese New Year food box, the way the year is welcomed in Japan. Pre-order by 26 December, contents built around you. Custom sets with cookies, candles and furoshiki start at 69 BYN.</p>
       <a class="btn small ghost" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20discuss%20osechi%20for%20the%20New%20Year.">Discuss osechi</a>
     </div>
-    <div class="strip"><figure><img src="../assets/real-wa0136.webp" alt="Taiyaki, fish-shaped waffles with filling" width="800" height="600" loading="lazy"><figcaption>Taiyaki browning in the fish mould.</figcaption></figure><figure><img src="../assets/quick-mochi.webp" alt="Assorted mochi close up" width="800" height="600" loading="lazy"><figcaption>Mochi in a row, like guests at a table.</figcaption></figure><figure><img src="../assets/real-wa0039.webp" alt="Homemade sesame cookies" width="800" height="600" loading="lazy"><figcaption>Cookies for tea, still warm.</figcaption></figure><figure><img src="../assets/real-wa0135.webp" alt="A gift box with a heart-shaped cake" width="800" height="600" loading="lazy"><figcaption>A box on its way to a birthday.</figcaption></figure></div>
+    <div class="strip"><figure><img src="../assets/real-wa0136.webp" alt="Taiyaki, fish-shaped waffles with filling" width="800" height="600" loading="lazy" decoding="async"><figcaption>Taiyaki browning in the fish mould.</figcaption></figure><figure><img src="../assets/quick-mochi.webp" alt="Assorted mochi close up" width="800" height="600" loading="lazy" decoding="async"><figcaption>Mochi in a row, like guests at a table.</figcaption></figure><figure><img src="../assets/real-wa0039.webp" alt="Homemade sesame cookies" width="800" height="600" loading="lazy" decoding="async"><figcaption>Cookies for tea, still warm.</figcaption></figure><figure><img src="../assets/real-wa0135.webp" alt="A gift box with a heart-shaped cake" width="800" height="600" loading="lazy" decoding="async"><figcaption>A box on its way to a birthday.</figcaption></figure></div>
     <p class="story-line">Outside it is December and getting dark early. Inside it smells of baking, and the kettle is back on the stove.</p>
   </div></section>
 
@@ -432,18 +444,21 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
           <h3>Trial mini mochi set</h3>
           <p>Soft XXL rice cakes, 85‑90 g, one is enough for two with tea. A set of 2, for pickup.</p>
           <div class="price">24 BYN</div>
+          <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20trial%20mini%20mochi%20set%20%2824%20BYN%2C%20pickup%29.%20Date%3A%20">Order</a>
         </article>
         <article class="start">
           <span class="num">02</span>
           <h3>Trial meal plan, 3 days</h3>
           <p>Soup, a hot dish and a salad daily, plus 3 sweets. A menu around you, fully meatless if you like.</p>
           <div class="price">110 BYN</div>
+          <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%203-day%20trial%20meal%20plan%20%28110%20BYN%29.%20Start%20date%20and%20limits%3A%20">Order</a>
         </article>
         <article class="start">
           <span class="num">03</span>
           <h3>A gift set</h3>
           <p>We build a set around the occasion, the budget and the person, with a workshop card.</p>
           <div class="price">from 45 BYN</div>
+          <a class="btn small" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20a%20gift%20set%20%28from%2045%20BYN%29.%20Occasion%2C%20budget%20and%20date%3A%20">Order</a>
         </article>
     </div>
     <div class="review">
@@ -451,57 +466,79 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       <blockquote>“We ordered strawberry mochi two days ahead, as asked. A bit pricey, but the size is large, one was enough for the evening”</blockquote>
       <p>Maria, an XXL mochi order, a 5 out of 5 review on Mofmarket, October 2026</p>
     </div>
+    <div class="trust"><p>Our castella is praised for being soft and gently sweet, and the buckwheat bread for how well it toasts into garlic croutons.</p><p>Customers come back to us: we have a regular weekly meal plan and repeat orders. We adjust the menu to the family taste, for example more meat and less sweet food.</p></div>
   </div></section>
 
   <section id="doors"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Chapter three · everything we make</p>
-      <h2>Seven doors, one home</h2>
-      <p>Food, sewing and crafts stand side by side as equals. Pick a door - inside the catalogue, in short: what it is, what it is made of, and what it costs.</p>
+      <p class="eyebrow">Chapter three · directions</p>
+      <h2>What we make</h2>
+      <p>Everything we make, in one place: food, sewing and crafts side by side as equals. Tap a card - in All prices, in short: what it is, what it is made of, and what it costs.</p>
     </div>
     <div class="doors">
-        <a class="door" href="#catalog" data-open="sweets">
-          <img src="../assets/real-mochi-mango.svg" alt="XXL mango mochi" width="400" height="400" loading="lazy">
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="sweets">
+          <img src="../assets/real-mochi-mango.svg" alt="XXL mango mochi" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Sweets and wagashi</h3><p>Wagashi are Japanese sweets for tea: mochi, yokan, castella, stevia truffles. <span class="from">from 5 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#rations" data-open="rations">
-          <img src="../assets/real-miso-bowls.webp" alt="Bowls of miso soup and home food" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20interested%20in%20Sweets%20and%20wagashi%20%28from%205%20BYN%29.%20Date%20and%20details%3A%20">Order · from 5 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#rations" data-open="rations">
+          <img src="../assets/real-miso-bowls.webp" alt="Bowls of miso soup and home food" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Home meal plans</h3><p>Ready home cooking for 3 and 7 days, a menu for your taste and limits. <span class="from">from 110 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="cakes">
-          <img src="../assets/real-jelly-cake.webp" alt="A jelly cake with berries" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20interested%20in%20Home%20meal%20plans%20%28from%20110%20BYN%29.%20Date%20and%20details%3A%20">Order · from 110 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="cakes">
+          <img src="../assets/real-jelly-cake.webp" alt="A jelly cake with berries" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Cakes and chocolate</h3><p>Midi bento for 4-6 people, cakes from 1 kg, chocolate bars and truffles. <span class="from">from 5 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="bread">
-          <img src="../assets/real-buckwheat-bread.svg" alt="Buckwheat bread, sliced" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20interested%20in%20Cakes%20and%20chocolate%20%28from%205%20BYN%29.%20Date%20and%20details%3A%20">Order · from 5 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="bread">
+          <img src="../assets/real-buckwheat-bread.svg" alt="Buckwheat bread, sliced" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Bread and cookies</h3><p>Buckwheat bread, syrniki, cookies 300 and 500 g, Japanese baking. <span class="from">from 6 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="kitchen">
-          <img src="../assets/real-ramen.webp" alt="A bowl of ramen with noodles and egg" width="400" height="400" loading="lazy">
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20interested%20in%20Bread%20and%20cookies%20%28from%206%20BYN%29.%20Date%20and%20details%3A%20">Order · from 6 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="kitchen">
+          <img src="../assets/real-ramen.webp" alt="A bowl of ramen with noodles and egg" width="400" height="400" loading="lazy" decoding="async">
           <span><h3>Kitchen</h3><p>Katsu, ramen, gyoza, onigiri and staples: tofu, kimchi, kombucha. <span class="from">from 4 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="sewing">
-          <span class="ill"><span class="ill-note">illustration</span><img src="../assets/ill-en-kimono-yukata.svg" alt="Illustration of kimono and yukata" width="400" height="400" loading="lazy"></span>
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20interested%20in%20Kitchen%20%28from%204%20BYN%29.%20Date%20and%20details%3A%20">Order · from 4 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="sewing">
+          <span class="ill"><span class="ill-note">illustration</span><img src="../assets/ill-en-kimono-yukata.svg" alt="Illustration of kimono and yukata" width="400" height="400" loading="lazy" decoding="async"></span>
           <span><h3>Kimono and yukata sewing</h3><p>A yukata is a light cotton kimono. Sewn to your measurements, fitting over tea. <span class="from">from 20 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="door" href="#catalog" data-open="crafts">
-          <span class="ill"><span class="ill-note">illustration</span><img src="../assets/ill-en-candles.svg" alt="Illustration of handmade candles" width="400" height="400" loading="lazy"></span>
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20interested%20in%20Kimono%20and%20yukata%20sewing%20%28from%2020%20BYN%29.%20Date%20and%20details%3A%20">Order · from 20 BYN</a>
+        </article>
+        <article class="door">
+          <a class="door-main" href="#catalog" data-open="crafts">
+          <span class="ill"><span class="ill-note">illustration</span><img src="../assets/ill-en-candles.svg" alt="Illustration of handmade candles" width="400" height="400" loading="lazy" decoding="async"></span>
           <span><h3>Crafts</h3><p>Candles, soap, paper and hanko-stamped cards. Quiet things for the home. <span class="from">from 8 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
-        </a>
+          </a>
+          <a class="door-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20interested%20in%20Crafts%20%28from%208%20BYN%29.%20Date%20and%20details%3A%20">Order · from 8 BYN</a>
+        </article>
         <a class="door door-cta" href="https://t.me/BlackBox91?text=Hello%21%20I%20am%20new%20here%20and%20would%20like%20to%20try%20the%20mini%20mochi%20set%20%2824%20BYN%29." data-goal="order_telegram">
           <span><h3>Not sure where to start?</h3><p>Write to us and we will choose around your taste and date. A first taste is the mini mochi set. <span class="from">24 BYN</span></p><p class="cta-note">The minimum order is 40 BYN, and the mini set for pickup is the one exception.</p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
     </div>
     <p class="quiet" style="margin-top:18px">Did not find what you need? Write to us. Almost anything can be adapted for you, and we name the price before any prepayment.</p>
-    <div class="strip"><figure><img src="../assets/real-wa0142.svg" alt="A heart-shaped muffin in a hand, baking behind" width="800" height="600" loading="lazy"><figcaption>A heart muffin from warm hands.</figcaption></figure><figure><img src="../assets/real-wa0105.webp" alt="Sliced homemade bread on a board" width="800" height="600" loading="lazy"><figcaption>Bread cut thick, as in childhood.</figcaption></figure><figure><img src="../assets/real-coconut-cake.webp" alt="A coconut cake with berries and mint" width="800" height="600" loading="lazy"><figcaption>A coconut cake with berries and mint.</figcaption></figure><figure><img src="../assets/real-wa0162.webp" alt="A fresh strawberry cake by the window" width="800" height="600" loading="lazy"><figcaption>Strawberries, cream and December light.</figcaption></figure></div>
+    <div class="strip"><figure><img src="../assets/real-wa0142.svg" alt="A heart-shaped muffin in a hand, baking behind" width="800" height="600" loading="lazy" decoding="async"><figcaption>A heart muffin from warm hands.</figcaption></figure><figure><img src="../assets/real-wa0105.webp" alt="Sliced homemade bread on a board" width="800" height="600" loading="lazy" decoding="async"><figcaption>Bread cut thick, as in childhood.</figcaption></figure><figure><img src="../assets/real-coconut-cake.webp" alt="A coconut cake with berries and mint" width="800" height="600" loading="lazy" decoding="async"><figcaption>A coconut cake with berries and mint.</figcaption></figure><figure><img src="../assets/real-wa0162.webp" alt="A fresh strawberry cake by the window" width="800" height="600" loading="lazy" decoding="async"><figcaption>Strawberries, cream and December light.</figcaption></figure></div>
   </div></section>
 
   <section id="rations"><div class="wrap">
@@ -512,30 +549,30 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
     </div>
     <div class="ration-grid">
       <figure class="ration-photo">
-        <img src="../assets/new-rations.webp" alt="A table of home meal plan dishes: soup, chicken with buckwheat, salads" width="1200" height="800" loading="lazy">
+        <img src="../assets/new-rations.webp" alt="A table of home meal plan dishes: soup, chicken with buckwheat, salads" width="1200" height="800" loading="lazy" decoding="async">
         <figcaption>What a weekly meal plan looks like at a client home. A real photo.</figcaption>
       </figure>
       <div>
         <div class="tariffs">
-          <div class="tariff"><div><h3>Trial, 3 days</h3><p>9 main portions and 3 small sweets, over 2 kg of ready food</p></div><div class="price">110 BYN</div></div>
-          <div class="tariff"><div><h3>Trial for two, 3 days</h3><p>18 main portions and 6 sweets, a menu for each of you</p></div><div class="price">210 BYN</div></div>
-          <div class="tariff"><div><h3>Weekly, 7 days</h3><p>21 portions, about 5-6 kg of ready food in total</p></div><div class="price">250 BYN</div></div>
-          <div class="tariff"><div><h3>Personal menu, 7 days</h3><p>the same volume with a focus on beef, fish or a wider selection</p></div><div class="price">280-320 BYN</div></div>
-          <div class="tariff"><div><h3>Subscription, 4 weeks</h3><p>four weekly plans, the menu can change every week</p></div><div class="price">900 BYN</div></div>
-          <div class="tariff"><div><h3>For two, 7 days</h3><p>42 main portions, including different limits for each person</p></div><div class="price">from 460 BYN</div></div>
+          <div class="tariff"><div><h3>Trial, 3 days</h3><p>9 main portions and 3 small sweets, over 2 kg of ready food</p></div><div class="tariff-side"><div class="price">110 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20meal%20plan%20Trial%2C%203%20days%20%28110%20BYN%29.%20Start%20date%20and%20limits%3A%20">Order</a></div></div>
+          <div class="tariff"><div><h3>Trial for two, 3 days</h3><p>18 main portions and 6 sweets, a menu for each of you</p></div><div class="tariff-side"><div class="price">210 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20meal%20plan%20Trial%20for%20two%2C%203%20days%20%28210%20BYN%29.%20Start%20date%20and%20limits%3A%20">Order</a></div></div>
+          <div class="tariff"><div><h3>Weekly, 7 days</h3><p>21 portions, about 5-6 kg of ready food in total</p></div><div class="tariff-side"><div class="price">250 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20meal%20plan%20Weekly%2C%207%20days%20%28250%20BYN%29.%20Start%20date%20and%20limits%3A%20">Order</a></div></div>
+          <div class="tariff"><div><h3>Personal menu, 7 days</h3><p>the same volume with a focus on beef, fish or a wider selection</p></div><div class="tariff-side"><div class="price">280-320 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20meal%20plan%20Personal%20menu%2C%207%20days%20%28280-320%20BYN%29.%20Start%20date%20and%20limits%3A%20">Order</a></div></div>
+          <div class="tariff"><div><h3>Subscription, 4 weeks</h3><p>four weekly plans, the menu can change every week</p></div><div class="tariff-side"><div class="price">900 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20meal%20plan%20Subscription%2C%204%20weeks%20%28900%20BYN%29.%20Start%20date%20and%20limits%3A%20">Order</a></div></div>
+          <div class="tariff"><div><h3>For two, 7 days</h3><p>42 main portions, including different limits for each person</p></div><div class="tariff-side"><div class="price">from 460 BYN</div><a class="tariff-order" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20the%20meal%20plan%20For%20two%2C%207%20days%20%28from%20460%20BYN%29.%20Start%20date%20and%20limits%3A%20">Order</a></div></div>
         </div>
         <div class="sweet"><p><strong>Sweet Week - 50 BYN a week or 200 BYN for 4 weeks.</strong> 500 g of cookies, about 200 g of yokan and 2 XXL mochi. Sweets are already inside the trial plans, with the weekly plan and subscription they come as this line.</p></div>
         <p style="margin:20px 0 0"><a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20discuss%20a%20home%20meal%20plan.">Discuss a meal plan on Telegram</a></p>
       </div>
     </div>
-    <div class="strip"><figure><img src="../assets/tile-choco.webp" alt="A chocolate mochi dome on a plate" width="800" height="600" loading="lazy"><figcaption>A chocolate dome, whole and golden.</figcaption></figure><figure><img src="../assets/real-wa0046.svg" alt="Cinnamon buns under white icing" width="800" height="600" loading="lazy"><figcaption>Cinnamon buns under white icing.</figcaption></figure><figure><img src="../assets/real-wa0112.svg" alt="A cake with banana slices and mint" width="800" height="600" loading="lazy"><figcaption>A banana cake with garden mint.</figcaption></figure><figure><img src="../assets/real-wa0075.svg" alt="A cake with persimmon and leaves" width="800" height="600" loading="lazy"><figcaption>A persimmon cake, December on a plate.</figcaption></figure></div>
+    <div class="strip"><figure><img src="../assets/real-ration-week.svg" alt="A whole weekly meal plan: labelled portions across the table" width="800" height="600" loading="lazy" decoding="async"><figcaption>The whole week before handover, every portion labelled.</figcaption></figure><figure><img src="../assets/real-ration-plate.svg" alt="A meal plan plate in hands: mash, green beans and carrots" width="800" height="600" loading="lazy" decoding="async"><figcaption>One portion close up, as it lands on your plate.</figcaption></figure><figure><img src="../assets/real-cookie-gift.svg" alt="A small bag of homemade cookies in a hand" width="800" height="600" loading="lazy" decoding="async"><figcaption>A small sweet gift tucked in with the order.</figcaption></figure><figure><img src="../assets/real-wa0075.svg" alt="A cake with persimmon and leaves" width="800" height="600" loading="lazy" decoding="async"><figcaption>A persimmon cake, December on a plate.</figcaption></figure></div>
     <p class="story-line">Everything here passes through hands: dough, cloth, paper for the boxes. That is why two orders rarely turn out the same, and we like it that way.</p>
   </div></section>
 
   <div class="wrap"><section class="meeting" id="meeting" style="padding-top:30px">
     <div class="meeting-grid">
       <div>
-        <p class="eyebrow">Chapter five · how we welcome you</p>
+        <p class="eyebrow">Chapter five · welcome</p>
         <h2>Collecting an order feels like visiting</h2>
         <p>Yumeko welcomes you in kimono, as the host of the house. At pickup and at fittings there is tea, a short tea together, and a small sweet gift tucked in with your order. This is not a promotion. It is how we live: food and things leave a home where they were made with care.</p>
         <p>We are Yujin and Yumeko, a family workshop in Minsk. The recipes and the taste came through Yumeko and her lactose intolerance, so our sweetness comes from stevia and our signature items have no lactose. Japanese daily life is not decoration to us, it is a way of living: a futon, tea, kimono every day. Eugene takes and arranges the orders, he is the registered taxpayer and issues the receipt.</p>
@@ -543,15 +580,15 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
       </div>
       <div class="meeting-photos">
         <figure>
-          <img src="../assets/real-kimono.svg" alt="A kimono with branches and fruit, sewn in our workshop" width="1000" height="750" loading="lazy">
+          <img src="../assets/real-kimono.svg" alt="A kimono with branches and fruit, sewn in our workshop" width="1000" height="750" loading="lazy" decoding="async">
           <figcaption style="color:#cfc4ab">A kimono of our making. We do not show the host face, but the kimono, gladly.</figcaption>
         </figure>
         <figure>
-          <img src="../assets/yukata-full.webp" alt="A yukata of our making worn by the host, face out of frame" width="600" height="800" loading="lazy" style="aspect-ratio:3/4;object-position:50% 18%">
+          <img src="../assets/yukata-full.webp" alt="A yukata of our making worn by the host, face out of frame" width="600" height="800" loading="lazy" decoding="async" style="aspect-ratio:3/4;object-position:50% 18%">
           <figcaption style="color:#cfc4ab">A yukata of our making. Fittings happen at our place, over tea.</figcaption>
         </figure>
         <figure>
-          <img src="../assets/fan-sensu.svg" alt="" width="480" height="400" loading="lazy" style="aspect-ratio:3/4;object-fit:contain;background:#f3ecdd">
+          <img src="../assets/fan-sensu.svg" alt="" width="480" height="400" loading="lazy" decoding="async" style="aspect-ratio:3/4;object-fit:contain;background:#f3ecdd">
           <figcaption style="color:#cfc4ab">The sensu fan, the second sign of our tale.</figcaption>
         </figure>
       </div>
@@ -570,7 +607,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
     </div>
     <div class="terms"><ul><li>Minimum order is 40 BYN. One exception: your first trial mini mochi set at 24 BYN, for pickup.</li><li>Timing: mochi the same day if the kitchen allows, bread a day ahead, a meal plan in about 24 hours, cakes best 2-3 days ahead, sewing from a few days. Sunday is our day off with no cooking or sewing, ready orders are handed over by agreement.</li><li>Payment: orders up to 50 BYN in full in advance, larger ones usually 50% and the rest on pickup. Before we buy ingredients, prepayment is refunded in full, after that the unspent part. An official receipt with every payment.</li><li>Every package carries the ingredients, date, shelf life and allergens. No pork or pork gelatin, ever. Ours is a home kitchen without a sterile zone: with severe coeliac disease or a severe trace allergy we will honestly say we cannot take the order, that is a safety matter.</li><li>Storage: mochi up to 48 hours, cakes up to 72 hours, meal plan dishes 48-72 hours in the fridge and freezing for days 4-7, chocolate, yokan and cookies 7-14 days.</li></ul></div>
     <div class="cta-row" style="margin-top:22px">
-      <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91">Message us on Telegram</a>
+      <a class="btn" data-goal="telegram_click" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20place%20an%20order%20with%20Yujin%20%26%20Yumeko.%20Date%20and%20details%3A%20">Message us on Telegram</a>
       <a class="btn ghost" data-goal="call_click" href="tel:+375447431413">Call us +375 44 743-14-13</a>
       <a class="btn ghost" href="https://wa.me/375447431413">WhatsApp</a>
       <a class="btn ghost" href="viber://chat?number=%2B375447431413">Viber</a>
@@ -579,8 +616,8 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
 
   <section id="catalog"><div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Chapter seven · the full catalogue</p>
-      <h2>Everything our hands can do</h2>
+      <p class="eyebrow">Chapter seven · catalogue and prices</p>
+      <h2>All prices</h2>
       <p>Open the chapter you need. Prices without the word from are exact for the standard version, prices with from are a minimum, the final figure is confirmed before prepayment.</p>
     </div>
     
@@ -784,27 +821,27 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   </div></section>
 
   <div class="wrap"><div class="final">
-    <img class="final-fan" src="../assets/logo-fan-uchiwa.svg" alt="" width="92" height="92" loading="lazy">
-    <p class="eyebrow" style="color:#f3d9c8">Chapter nine · the last page is yours</p>
+    <img class="final-fan" src="../assets/logo-fan-uchiwa.svg" alt="" width="92" height="92" loading="lazy" decoding="async">
+    <p class="eyebrow" style="color:#f3d9c8">Chapter nine · your page</p>
     <h2>Your page begins with a message</h2>
     <p>Tell us what you would like with your tea, for the week or for a celebration. Eugene will reply, we will choose around your taste and date, and name the exact price before prepayment.</p>
-    <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91">Order on Telegram @BlackBox91</a>
+    <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20place%20an%20order%20with%20Yujin%20%26%20Yumeko.%20Date%20and%20details%3A%20">Order on Telegram @BlackBox91</a>
     <p class="quiet">Phone, WhatsApp and Viber: <a href="tel:+375447431413">+375 44 743-14-13</a> · Pickup near Komarovka, Minsk</p>
   </div></div>
 </main>
 <footer id="contacts"><div class="wrap">
   <div class="foot-grid">
     <div>
-      <div class="foot-brand"><img class="fan-logo" src="../assets/logo-fan-uchiwa.svg" alt="" width="54" height="54" loading="lazy"><span class="brand-name">Yujin &amp; Yumeko</span></div>
+      <div class="foot-brand"><img class="fan-logo" src="../assets/logo-fan-uchiwa.svg" alt="" width="54" height="54" loading="lazy" decoding="async"><span class="brand-name">Yujin &amp; Yumeko</span></div>
       <p>A family workshop in Minsk: Japanese sweets, home cooking, bread, cakes, sewing and crafts. The recipes and taste came through Yumeko, Eugene takes the orders.</p>
-      <p class="genshi"><img src="../assets/shiba-hanko.svg" alt="" width="44" height="44" loading="lazy"> Genshi-san, keeper of the workshop</p>
+      <p class="genshi"><img src="../assets/shiba-hanko.svg" alt="" width="44" height="44" loading="lazy" decoding="async"> Genshi-san, keeper of the workshop</p>
     </div>
     <div>
       <p>Workshop news once a week, for those who have already ordered:</p>
       <div class="foot-links">
         <a href="https://t.me/YUJIN_YUMEKO">Telegram @YUJIN_YUMEKO</a>
         <a href="https://www.instagram.com/yujin.yumeko">Instagram @yujin.yumeko</a>
-        <a data-goal="telegram_click" href="https://t.me/BlackBox91">Telegram @BlackBox91</a>
+        <a data-goal="telegram_click" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20place%20an%20order%20with%20Yujin%20%26%20Yumeko.%20Date%20and%20details%3A%20">Telegram @BlackBox91</a>
         <a data-goal="call_click" href="tel:+375447431413">+375 44 743-14-13</a>
       </div>
     </div>
@@ -812,7 +849,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   <div class="legal"><p>This site is an information showcase, not an online shop: the order, contents and date are agreed in a personal chat or by phone. We work only on orders from private individuals for personal needs.</p><p>Provider: Evgeny Chernushevich, a private individual registered for the professional income tax (NPD), UNP AE5032106. Minsk, Sovetsky district, pickup near Komarovka market. Payment in Belarusian rubles (BYN) with an official receipt.</p><p>Delivery is not included in the price: Yandex Delivery or a taxi is arranged and paid by the buyer. Fresh mochi keep at +2 to +6 °C for up to 48 hours, cakes up to 72 hours, chocolate, yokan and cookies 7-14 days.</p></div>
 </div></footer>
 <div class="sticky-bar">
-  <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91">Order on Telegram</a>
+  <a class="btn" data-goal="order_telegram" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20place%20an%20order%20with%20Yujin%20%26%20Yumeko.%20Date%20and%20details%3A%20">Order on Telegram</a>
   <a class="btn ghost call" data-goal="call_click" href="tel:+375447431413" aria-label="Call us +375 44 743-14-13">☎</a>
 </div>
 <script>
