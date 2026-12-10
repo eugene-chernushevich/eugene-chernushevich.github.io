@@ -1,1 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400"><rect width="600" height="400" fill="#f7ecd4"/><circle cx="470" cy="80" r="46" fill="#c8553d" opacity=".55"/><path d="M40 330 Q300 290 560 330 L560 400 L40 400 Z" fill="#e3d3ae"/><rect x="175" y="190" width="250" height="140" rx="12" fill="#a96a2c"/><rect x="160" y="160" width="280" height="42" rx="10" fill="#c9853f"/><rect x="285" y="160" width="30" height="170" fill="#c8553d"/><circle cx="240" cy="130" r="34" fill="#fffdf6" stroke="#d8c9a3" stroke-width="4"/><rect x="330" y="105" width="72" height="52" rx="8" fill="#5c4033"/><rect x="18" y="18" width="150" height="38" rx="19" fill="#39462f"/><text x="93" y="43" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#fff8ec">Illustration</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Illustration">
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf3df"/><stop offset=".55" stop-color="#f4e6c8"/><stop offset="1" stop-color="#ecd9b4"/></linearGradient>
+<radialGradient id="wash" cx=".72" cy=".2" r=".75"><stop offset="0" stop-color="#d98a6a" stop-opacity=".5"/><stop offset=".55" stop-color="#d98a6a" stop-opacity=".16"/><stop offset="1" stop-color="#d98a6a" stop-opacity="0"/></radialGradient>
+<radialGradient id="wash2" cx=".15" cy=".9" r=".8"><stop offset="0" stop-color="#7d8f63" stop-opacity=".38"/><stop offset="1" stop-color="#7d8f63" stop-opacity="0"/></radialGradient>
+<filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="soft2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.6"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="6"/><feColorMatrix type="matrix" values="0 0 0 0 .45 0 0 0 0 .34 0 0 0 0 .18 0 0 0 .07 0"/></filter>
+<filter id="wob"><feTurbulence type="fractalNoise" baseFrequency=".012 .03" numOctaves="2" seed="13" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7"/></filter>
+</defs>
+<rect width="600" height="400" fill="url(#paper)"/>
+<rect width="600" height="400" fill="url(#wash)"/><rect width="600" height="400" fill="url(#wash2)"/>
+<circle cx="478" cy="74" r="42" fill="#c8553d" opacity=".5" filter="url(#soft2)"/>
+<circle cx="478" cy="74" r="42" fill="none" stroke="#b5462f" stroke-width="2" opacity=".35" filter="url(#wob)"/>
+<path d="M-10 118 Q150 84 300 104 T610 92" fill="none" stroke="#8a9a72" stroke-width="10" opacity=".28" filter="url(#soft)"/>
+<path d="M30 338 Q300 300 570 338 L570 400 L30 400 Z" fill="#dcc79c" opacity=".75" filter="url(#wob)"/>
+<path d="M30 338 Q300 300 570 338" fill="none" stroke="#b99b5f" stroke-width="2.5" opacity=".6"/>
+<g filter="url(#wob)"><ellipse cx="300" cy="334" rx="176" ry="20" fill="#8a6f45" opacity=".3" filter="url(#soft)"/><rect x="176" y="196" width="248" height="132" rx="12" fill="#7d8f63" stroke="#43563a" stroke-width="3"/><rect x="164" y="168" width="272" height="42" rx="10" fill="#5c7350" stroke="#43563a" stroke-width="3"/><path d="M300 168 V328" stroke="#c9a24b" stroke-width="14"/><path d="M300 168 Q244 104 202 132 Q232 176 300 168 Q368 104 398 132 Q368 176 300 168" fill="none" stroke="#c9a24b" stroke-width="10"/><g fill="#f4e6c8" opacity=".85"><circle cx="226" cy="262" r="8"/><circle cx="374" cy="262" r="8"/><circle cx="262" cy="300" r="6"/><circle cx="338" cy="300" r="6"/></g></g>
+<g fill="#c9a24b" opacity=".8"><circle cx="96" cy="70" r="2.4"/><circle cx="140" cy="112" r="1.8"/><circle cx="516" cy="150" r="2.2"/><circle cx="70" cy="180" r="1.7"/><circle cx="540" cy="250" r="1.8"/></g>
+<path d="M18 14 H582 V386 H18 Z" fill="none" stroke="#b99b5f" stroke-width="1.6" opacity=".55"/>
+<path d="M26 22 H574 V378 H26 Z" fill="none" stroke="#b99b5f" stroke-width=".8" opacity=".35"/>
+<rect width="600" height="400" filter="url(#grain)"/>
+<rect x="18" y="18" width="152" height="38" rx="19" fill="#39462f"/>
+<text x="94" y="43" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="19" letter-spacing=".04em" fill="#fff8ec">Illustration</text>
+</svg>
