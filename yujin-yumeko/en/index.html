@@ -70,6 +70,26 @@ footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--soft);f
 a:focus-visible,summary:focus-visible{outline:3px solid var(--matcha);outline-offset:2px}
 footer a{color:var(--accent)}
 .sticky{transform:translateY(120%);transition:transform .25s}.sticky.show{transform:none}
+
+/* compact pass 2026-12-11 */
+html,body{overflow-x:hidden;max-width:100%}
+img{max-width:100%}
+.wrap{padding:0 16px}
+section{padding:26px 0}
+.grid{gap:14px}
+.card .body{padding:14px;gap:6px}
+.row{padding:12px 14px;flex-wrap:wrap}
+.row .p{margin-left:auto}
+h2{margin-bottom:6px}.sub{margin-bottom:16px}
+.hero{gap:16px;padding:8px 0 26px}
+.btn{padding:11px 14px}
+@media(max-width:600px){
+ header{padding:12px 16px;gap:8px}
+ .prices{gap:8px}.prices a,.prices span{padding:7px 11px;font-size:14px}
+ .row{gap:6px}.row .p{font-size:17px}
+ .sticky{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}
+ footer{padding-bottom:96px}
+}
 </style>
 </head>
 <body>
