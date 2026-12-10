@@ -91,7 +91,7 @@ figcaption{color:var(--muted);font-size:14px;margin-top:10px}
 .chapter-mark .no{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--kaki-dark);white-space:nowrap}
 .chapter-mark .rule{flex:1;border-top:1px solid var(--line)}
 .chapter-mark img{width:54px;height:auto;mix-blend-mode:multiply;opacity:.92}
-.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,72%);gap:14px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,72%);gap:14px;overflow-x:auto;padding:4px 22px 14px 2px;scroll-snap-type:x mandatory;scroll-padding-inline-end:22px;-webkit-overflow-scrolling:touch}
 .strip figure{margin:0;scroll-snap-align:start}
 .strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
 .strip figcaption{font-family:var(--serif);font-style:italic;font-size:16.5px;color:var(--muted)}
@@ -132,17 +132,18 @@ h2{font-family:var(--serif);font-weight:600;font-size:clamp(34px,7vw,48px);line-
 .door{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;text-decoration:none;color:var(--ink)}
 .door:hover{border-color:var(--gold)}
 .door img{width:92px;height:92px;flex:0 0 92px;object-fit:cover;border-radius:14px}
-.door .ill{width:92px;height:92px;flex:0 0 92px;border-radius:14px;background:#efe7d3;display:grid;place-items:center;overflow:hidden}
+.door .ill{position:relative;width:92px;height:92px;flex:0 0 92px;border-radius:14px;background:#efe7d3;display:grid;place-items:center;overflow:hidden}
 .door .ill img{width:100%;height:100%;object-fit:cover}
 .door h3{font-family:var(--serif);font-size:26px;font-weight:600;margin:0 0 3px;line-height:1.12}
 .door p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.45}
 .door .from{font-weight:700;color:var(--ink);white-space:nowrap}
 .door .arrow{margin-left:auto;font-size:22px;color:var(--kaki-dark);flex:0 0 auto;padding-right:6px}
-.ill-note{font-size:12.5px;color:var(--muted)}
+.ill-note{position:absolute;top:8px;left:8px;z-index:2;background:rgba(255,247,234,.94);color:var(--muted);font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.04em;padding:3px 9px;border-radius:999px;white-space:nowrap}
 .door-cta{background:var(--indigo);border-color:var(--indigo);color:#f3ecdd}
 .door-cta p{color:#d9d2c0}
 .door-cta .from{color:#fff}
 .door-cta .arrow{color:#d8b98a}
+.door-cta .cta-note{margin-top:10px;font-size:14px;color:#d9d2c0}
 /* rations */
 .ration-grid{display:grid;gap:26px;align-items:start}
 .ration-photo{margin:0}
@@ -228,7 +229,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .brand-name{font-size:16.5px;white-space:nowrap}
   header .btn{min-height:38px;padding:6px 9px;font-size:12.5px;white-space:nowrap}
   .lang{gap:2px;font-size:13px}.lang a,.lang span{padding:5px 7px}
-  nav.main{order:5;flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;padding:1px 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  nav.main{order:5;flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;padding:1px 42px 8px 0;-webkit-overflow-scrolling:touch;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent)}
   nav.main::-webkit-scrollbar{display:none}
   nav.main a{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:14px}
   .hero{padding-top:22px}
@@ -259,7 +260,12 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   details.chapter summary{padding:15px 2px}
   details.chapter summary .t{font-size:24px}
   details.faq summary{padding:14px 2px;font-size:16.5px}
-  .final{padding:30px 20px}
+  .door-cta{justify-content:center}
+  .door-cta .arrow{align-self:flex-end;margin-top:10px}
+  .final{padding:26px 20px 24px}
+  .final-fan{width:72px;height:72px;margin-bottom:12px}
+  .final p{margin-bottom:16px}
+  .final .quiet{margin-top:12px}
   h1{font-size:39px}
   .hero-photo img{aspect-ratio:16/9;object-position:50% 62%}
   .doors{grid-template-columns:1fr 1fr;gap:12px}
@@ -302,7 +308,7 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
   .row .pr{margin-left:auto}
 }
 @media (min-width:761px){
-  .strip{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible}
+  .strip{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);grid-auto-columns:auto;overflow:visible;padding-right:2px}
   .meeting-photos{grid-template-columns:1fr 1fr}
   .meeting-photos figure:first-child{grid-column:1/-1}
   .hero-grid{grid-template-columns:1.02fr .98fr;align-items:center;gap:44px}
@@ -480,17 +486,17 @@ footer{padding:44px 0 110px;color:var(--muted);font-size:15px}
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="door" href="#catalog" data-open="sewing">
-          <span class="ill"><img src="assets/ill-kimono-yukata.svg" alt="Иллюстрация кимоно и юката" width="400" height="400" loading="lazy"></span>
-          <span><h3>Пошив кимоно и юката <span class="ill-note">(иллюстрация)</span></h3><p>Юката - легкое хлопковое кимоно. Шьем по меркам, примерка с чаем. <span class="from">от 20 BYN</span></p></span>
+          <span class="ill"><span class="ill-note">иллюстрация</span><img src="assets/ill-kimono-yukata.svg" alt="Иллюстрация кимоно и юката" width="400" height="400" loading="lazy"></span>
+          <span><h3>Пошив кимоно и юката</h3><p>Юката - легкое хлопковое кимоно. Шьем по меркам, примерка с чаем. <span class="from">от 20 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="door" href="#catalog" data-open="crafts">
-          <span class="ill"><img src="assets/ill-candles.svg" alt="Иллюстрация свечей ручной работы" width="400" height="400" loading="lazy"></span>
-          <span><h3>Ремесла <span class="ill-note">(иллюстрация)</span></h3><p>Свечи, мыло, бумага и открытки с печатью ханко. Тихие вещи для дома. <span class="from">от 8 BYN</span></p></span>
+          <span class="ill"><span class="ill-note">иллюстрация</span><img src="assets/ill-candles.svg" alt="Иллюстрация свечей ручной работы" width="400" height="400" loading="lazy"></span>
+          <span><h3>Ремесла</h3><p>Свечи, мыло, бумага и открытки с печатью ханко. Тихие вещи для дома. <span class="from">от 8 BYN</span></p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
         <a class="door door-cta" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%AF%20%D1%83%20%D0%B2%D0%B0%D1%81%20%D0%B2%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%2C%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BC%D0%B8%D0%BD%D0%B8-%D1%81%D0%B5%D1%82%20%D0%BC%D0%BE%D1%82%D0%B8%20%2824%20BYN%29." data-goal="order_telegram">
-          <span><h3>Не знаете, с чего начать?</h3><p>Напишите, подберем под вкус и дату. Первое знакомство - мини-сет моти. <span class="from">24 BYN</span></p></span>
+          <span><h3>Не знаете, с чего начать?</h3><p>Напишите, подберем под вкус и дату. Первое знакомство - мини-сет моти. <span class="from">24 BYN</span></p><p class="cta-note">Минимум заказа - 40 BYN, а мини-сет при самовывозе - единственное исключение.</p></span>
           <span class="arrow" aria-hidden="true">→</span>
         </a>
     </div>
