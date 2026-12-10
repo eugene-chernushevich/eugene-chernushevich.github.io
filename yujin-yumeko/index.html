@@ -742,6 +742,19 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
 .yy-dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0}
 .yy-dir{border:1px solid rgba(90,70,40,.3);border-radius:14px;padding:1rem}
 .yy-dir h3{margin-top:0}
+</style><style>
+/* Ma: air between sections, words are shortened, space is not */
+main>section{padding-top:clamp(3.5rem,9vw,6.5rem);padding-bottom:clamp(3.5rem,9vw,6.5rem)}
+.sec-head{margin-bottom:2rem}
+.sec-intro{margin-bottom:2rem;line-height:1.65}
+.quick-grid,.yy-dir-grid{gap:1.6rem}
+.yy-nav{gap:.6rem;padding:.7rem .8rem;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+.yy-nav a{white-space:nowrap;padding:.8rem 1.1rem;font-size:1rem}
+details.yy-more{padding:1.4rem 0}
+.yy-picker{gap:1.4rem}
+.yy-order-points{gap:1.1rem;line-height:1.6}
+p{line-height:1.65}
+@media(max-width:640px){main>section{padding-top:3.2rem;padding-bottom:3.2rem}.yy-nav a{padding:.75rem 1rem}}
 </style></head>
   <body id="top">
     <a class="skip-link" href="#main-content">К основному содержанию</a>
@@ -829,7 +842,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               <span class="quick-link">Вкусы и цены →</span>
             </div>
           </a>
-        <a class="quick-card" href="#podarki"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-dango-gift.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Новый год</span><h3>Подарки и наборы</h3><span class="quick-price">от 45 BYN<br>О-сэти от 350 BYN</span><span class="quick-link">Смотреть подарки →</span></div></a><a class="quick-card" href="#esche"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-yukata-oranges.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Пошив</span><h3>Кимоно, юката, фуросики</h3><span class="quick-price">мелкие изделия от 15 BYN<br>вафуку от 90 BYN</span><span class="quick-link">Смотреть пошив →</span></div></a><a class="quick-card" href="#esche"><figure class="quick-visual" aria-hidden="true"><img src="assets/board-crafts.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Ремесла</span><h3>Свечи, мыло, бумага, открытки</h3><span class="quick-price">от 8 BYN</span><span class="quick-link">Смотреть ремесла →</span></div></a></div>
+        <a class="quick-card" href="#podarki"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-truffles.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" srcset="assets/real-truffles-600.webp 600w, assets/real-truffles.webp 1200w"></figure><div class="quick-copy"><span class="tag">Новый год</span><h3>Подарки и наборы</h3><span class="quick-price">от 45 BYN<br>О-сэти от 350 BYN</span><span class="quick-link">Смотреть подарки →</span></div></a><a class="quick-card" href="#esche"><figure class="quick-visual" aria-hidden="true"><img src="assets/yukata-full.webp" alt="" width="1200" height="800" loading="lazy" decoding="async" srcset="assets/yukata-full.webp 1200w"></figure><div class="quick-copy"><span class="tag">Пошив</span><h3>Кимоно, юката, фуросики</h3><span class="quick-price">мелкие изделия от 15 BYN<br>вафуку от 90 BYN</span><span class="quick-link">Смотреть пошив →</span></div></a><a class="quick-card" href="#esche"><figure class="quick-visual" aria-hidden="true"><img src="assets/board-crafts.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Ремесла</span><h3>Свечи, мыло, бумага, открытки</h3><span class="quick-price">от 8 BYN</span><span class="quick-link">Смотреть ремесла →</span></div></a></div>
       </div>
     </section>
 
@@ -879,8 +892,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
             </article>
             <article class="card">
               <div class="ny-card-photo">
-                <img src="assets/ny-cut.webp" srcset="assets/ny-cut-600.webp 600w, assets/ny-cut.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: разрез моти XXL с воздушным безлактозным кремом и ягодной начинкой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Разрез моти XXL: тончайшее рисовое тесто на стевии, нежный безлактозный крем и ягодная начинка">
-              </div>
+                </div>
               <span class="tag wave2">Волна 2 · 24-25, 29-31 дек. · хит</span>
               <h3>Бокс «Первое знакомство»</h3>
               <div class="card-price">65 <small>BYN</small></div>
@@ -990,7 +1002,7 @@ f.addEventListener('change',upd);upd();})();
         <div class="sec-head"><span class="sec-num" aria-hidden="true">01</span><h2>Домашние рационы на 3 и 7 дней</h2></div>
 <p class="price-line">Цены: пробный рацион на 3 дня - 110 BYN, неделя - 250 BYN, неделя на двоих - от 460 BYN.</p>
         <div class="with-img rev">
-          <img class="side-img" src="assets/real-rations-table.webp" alt="Реальное фото: стол недельного рациона сверху - супы, салаты, горячее с гречкой и хлеб" width="1200" height="900" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · неделя еды на одном столе">
+          <img class="side-img" src="assets/real-miso-bowls.webp" alt="Реальное фото: мисо-супы с тофу из недельного рациона" width="1200" height="900" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · неделя еды на одном столе" srcset="assets/real-miso-bowls-600.webp 600w, assets/real-miso-bowls.webp 1200w">
           <div>
             <p class="sec-intro intro-tight">Три готовые основные порции в день на человека: суп, горячее с гарниром и салат.</p>
             <div class="note"><b>Количество рационов не ограничиваем.</b> Готовим под вашу дату; если неделя загружена, договоримся о ближайшей удобной дате - срок подбираем вместе с вами.</div>
@@ -1073,9 +1085,6 @@ f.addEventListener('change',upd);upd();})();
         <div class="photo-gallery cols-4">
           <figure class="photo-tile">
             <div class="photo-tile-img"><img src="assets/tile-strawberry.webp" srcset="assets/tile-strawberry-600.webp 600w, assets/tile-strawberry.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: два крупных моти XXL с клубникой и мятой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Моти XXL (85-90 г) · клубника со свежими ягодами и мятой в подарочной коробке"></div>
-            </figure>
-          <figure class="photo-tile">
-            <div class="photo-tile-img"><img src="assets/real-mochi-hero-cut.webp" srcset="assets/real-mochi-hero-cut-600.webp 600w, assets/real-mochi-hero-cut.webp 1400w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: моти в разрезе на кружевной салфетке, нежный крем внутри" width="1400" height="1052" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · моти в разрезе, крем как облако"></div>
             </figure>
           <figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-mochi-mint.webp" srcset="assets/real-mochi-mint-600.webp 600w, assets/real-mochi-mint.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: моти с листиком мяты на белом блюдце" width="1200" height="900" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · моти с мятой, тихая классика к чаю"></div></figure>
           <figure class="photo-tile">
@@ -1503,9 +1512,6 @@ f.addEventListener('change',upd);upd();})();
         <details class="toc-details secondary-accordion" id="remesla-details">
           <summary>Открыть каталог ремёсел (свечи, мыло, бумага)</summary>
           <div class="secondary-body">
-            <figure class="plate chapter-plate">
-              <img src="assets/board-crafts.webp" srcset="assets/board-crafts-600.webp 600w, assets/board-crafts.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Акварельная иллюстрация: вышивка сасико в пяльцах, два журавлика оригами, свеча в банке и бруски мыла ручной работы с лавандой" width="1400" height="933" loading="lazy">
-            </figure>
             <div class="cols">
               <div>
                 <h3>Ткань и бумага</h3>
@@ -1737,6 +1743,10 @@ f.addEventListener('change',upd);upd();})();
       });
     </script>
 </body>
+
+
+
+
 
 
 
