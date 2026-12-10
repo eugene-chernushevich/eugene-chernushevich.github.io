@@ -731,7 +731,18 @@ p a:not(.btn):not(.card-order-link){padding:2px 0}
 details.yy-more{border-top:1px solid rgba(90,70,40,.3);padding:.8rem 0}
 details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding:.7rem 0;min-height:44px}
 </style>
-</head>
+<style>
+.yy-ny-banner{margin-top:1rem;padding:.9rem 1rem;border:2px solid #b5462f;border-radius:14px;background:#fff3e2;font-weight:600;line-height:1.45}
+.yy-ny-banner a{font-weight:800}
+.yy-picker{display:grid;gap:1rem}
+.yy-picker fieldset{border:1px solid rgba(90,70,40,.35);border-radius:14px;padding:.8rem}
+.yy-picker legend{font-weight:700;padding:0 .4rem}
+.yy-picker label{display:inline-flex;align-items:center;gap:.35rem;margin:.25rem;padding:.6rem .8rem;border:1px solid rgba(90,70,40,.35);border-radius:999px;min-height:44px;cursor:pointer}
+.yy-result{padding:1rem;border-radius:14px;background:#f3ead8;line-height:1.5}
+.yy-dir-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0}
+.yy-dir{border:1px solid rgba(90,70,40,.3);border-radius:14px;padding:1rem}
+.yy-dir h3{margin-top:0}
+</style></head>
   <body id="top">
     <a class="skip-link" href="#main-content">К основному содержанию</a>
     <header class="cover">
@@ -749,11 +760,11 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
                 <a data-goal="cover_telegram" class="btn" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
                 <a data-goal="cover_call" class="btn ghost" href="tel:+375447431413">Позвонить</a>
               </div>
-              <p class="cover-note">Минск, у Комаровки · самовывоз или Яндекс Доставка за счет покупателя · чек НПД</p>
+              <p class="yy-ny-banner">Новый год уже близко. Подарки от 45 BYN: наборы с моти и шоколадом, фуросики, свечи, мыло и бумага ручной работы, О-сэти от 350 BYN. <a href="#podarki">Посмотреть подарки</a></p><p class="cover-note">Минск, у Комаровки · самовывоз или Яндекс Доставка за счет покупателя · чек НПД</p>
             </div>
             <figure class="plate cover-plate">
-              <img src="assets/real-mochi-cut.webp" srcset="assets/real-mochi-cut-600.webp 600w, assets/real-mochi-cut.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: моти XXL в разрезе - тонкое рисовое тесто, воздушный безлактозный крем и ягодный центр" width="1200" height="800" fetchpriority="high" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · разрез моти XXL: тонкое рисовое тесто, воздушный крем и ягодная начинка">
-              <figcaption>Реальное фото · моти XXL в разрезе</figcaption>
+              <img src="assets/real-rations-table.webp" srcset="assets/real-rations-table-600.webp 600w, assets/real-rations-table.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: теплый домашний стол мастерской - суп, салат, курица с гречкой и домашний хлеб" width="1200" height="800" fetchpriority="high" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · домашний стол мастерской: суп, салат, горячее и хлеб" style="object-position:center 68%">
+              <figcaption>Реальное фото · домашний стол мастерской: суп, салат, горячее и хлеб</figcaption>
             </figure>
           </div>
         </div>
@@ -761,13 +772,13 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
     </header>
 
 
-    <nav class="yy-nav" aria-label="Навигация по сайту"><a href="#racion">Рационы</a><a href="#vagasi">Моти</a><a href="#torty">Торты и хлеб</a><a href="#zakaz">Заказ</a><a href="#esche">Еще</a></nav><main id="main-content">
+    <nav class="yy-nav" aria-label="Навигация по сайту"><a href="#podarki">Новый год</a><a href="#racion">Рационы</a><a href="#vagasi">Моти</a><a href="#torty">Торты и хлеб</a><a href="#esche">Пошив и ремесла</a><a href="#zakaz">Заказ</a></nav><main id="main-content">
     <section class="quick-start" id="povsednevnoe" aria-labelledby="povsednevnoe-title">
       <div class="wrap">
         <div class="quick-head">
-          <p class="quick-kicker">На каждый день</p>
-          <h2 id="povsednevnoe-title">Повседневное</h2>
-          <p>Еда и сладости на каждую неделю - без повода и праздника.</p>
+          <p class="quick-kicker">Берем заказы во всех направлениях</p>
+          <h2 id="povsednevnoe-title">Что умеет мастерская</h2>
+          <p>Еда, десерты, подарки, пошив и ремесла - выберите свое, дальше созвонимся и подберем точно под вас.</p>
         </div>
         <div class="quick-grid">
           <a class="quick-card" href="#racion">
@@ -818,11 +829,164 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               <span class="quick-link">Вкусы и цены →</span>
             </div>
           </a>
-        </div>
+        <a class="quick-card" href="#podarki"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-dango-gift.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Новый год</span><h3>Подарки и наборы</h3><span class="quick-price">от 45 BYN<br>О-сэти от 350 BYN</span><span class="quick-link">Смотреть подарки →</span></div></a><a class="quick-card" href="#esche"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-yukata-oranges.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Пошив</span><h3>Кимоно, юката, фуросики</h3><span class="quick-price">мелкие изделия от 15 BYN<br>вафуку от 90 BYN</span><span class="quick-link">Смотреть пошив →</span></div></a><a class="quick-card" href="#esche"><figure class="quick-visual" aria-hidden="true"><img src="assets/board-crafts.webp" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Ремесла</span><h3>Свечи, мыло, бумага, открытки</h3><span class="quick-price">от 8 BYN</span><span class="quick-link">Смотреть ремесла →</span></div></a></div>
       </div>
     </section>
 
-<section id="racion">
+<section id="podarki">
+        <div class="sec-head"><span class="sec-num" aria-hidden="true">06</span><h2>Новогодние и подарочные наборы</h2></div>
+<p class="price-line">Цены: готовые наборы - от 45 BYN, новогодний О-сэти - от 350 BYN.</p>
+        <div class="yy-ny-open" id="ny2027"><div class="ny-head">
+            <p class="quick-kicker">Новый год 2027 · предзаказ до 26 декабря</p>
+            <h2 id="ny-title">Новогодние подарки и Торты на стевии в японской традиции</h2>
+            <p>Без добавленного белого сахара (на мягкой жидкой стевии), пшеничной муки и лактозы · без свинины и свиного желатина. В каждом наборе - открытка с японской печатью ханко и сухоцвет.</p>
+          </div>
+          <div class="ny-grid">
+            <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/ny-yokan.webp" srcset="assets/ny-yokan-600.webp 600w, assets/ny-yokan.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: яблочный ёкан Ringo на агар-агаре с золотой ложкой-сакурой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Яблочный ёкан Ringo на агар-агаре - основа набора «Зимний Киото» (хранится до 14 дней)">
+              </div>
+              <span class="tag">Волна 1 · 10-28 дек. · до 14 дней</span>
+              <h3>«Зимний Киото», долгого хранения</h3>
+              <div class="card-price">55 <small>BYN</small></div>
+              <p class="ny-subprice">В малом платке фуросики ручного пошива - 62 BYN (+7 BYN)</p>
+              <ul>
+                <li>Брусок японского мармелада ёкан на агар-агаре (~200 г, Kuro или Ringo).</li>
+                <li>Плитка горького ремесленного шоколада на стевии (95 г, с орехами или ягодами).</li>
+                <li>4 шоколадных трюфеля ручной работы.</li>
+                <li>Удобно дарить заранее коллегам, учителям, врачам и к Рождеству 25 декабря.</li>
+              </ul>
+              <div class="ny-card-cta">
+                <a data-goal="order_telegram" class="card-order-link" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D0%9A%D0%B8%D0%BE%D1%82%D0%BE%C2%BB%20%2855%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Зимний Киото» →</a>
+              </div>
+            </article>
+            <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/ny-strawberry.webp" srcset="assets/ny-strawberry-600.webp 600w, assets/ny-strawberry.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: два крупных моти XXL с клубникой и мятой в подарочной коробке" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · 2 крупных моти XXL (85-90 г) с клубникой и свежей мятой">
+              </div>
+              <span class="tag wave2">Волна 2 · 24-25, 29-31 дек. · 48 ч</span>
+              <h3>Комплимент «Зимний чай»</h3>
+              <div class="card-price">45 <small>BYN</small></div>
+              <p class="ny-subprice">В малом платке фуросики - 52 BYN (+7 BYN)</p>
+              <ul>
+                <li>2 крупных моти XXL (85-90 г каждое - как 1,5-2 обычных моти!).</li>
+                <li>2 шоколадных трюфеля ручной работы.</li>
+                <li>Крафтовая подарочная коробка, открытка с ханко и сухоцвет.</li>
+              </ul>
+              <div class="ny-card-cta">
+                <a data-goal="order_telegram" class="card-order-link" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D1%87%D0%B0%D0%B9%C2%BB%20%2845%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Зимний чай» →</a>
+              </div>
+            </article>
+            <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/ny-cut.webp" srcset="assets/ny-cut-600.webp 600w, assets/ny-cut.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: разрез моти XXL с воздушным безлактозным кремом и ягодной начинкой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Разрез моти XXL: тончайшее рисовое тесто на стевии, нежный безлактозный крем и ягодная начинка">
+              </div>
+              <span class="tag wave2">Волна 2 · 24-25, 29-31 дек. · хит</span>
+              <h3>Бокс «Первое знакомство»</h3>
+              <div class="card-price">65 <small>BYN</small></div>
+              <p class="ny-subprice">В среднем платке фуросики - 72 BYN (+7 BYN)</p>
+              <ul>
+                <li>2 крупных моти XXL (85-90 г) со вкусами на выбор.</li>
+                <li>2 дораяки с томлёной пастой адзуки.</li>
+                <li>2 шоколадных трюфеля ручной работы в подарочной коробке.</li>
+              </ul>
+              <div class="ny-card-cta">
+                <a data-goal="order_telegram" class="card-order-link primary" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B1%D0%BE%D0%BA%D1%81%20%C2%AB%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%C2%BB%20%2865%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать хит в Telegram →</a>
+              </div>
+            </article>
+            <article class="card">
+              <div class="ny-card-photo">
+                <img src="assets/ny-truffles.webp" srcset="assets/ny-truffles-600.webp 600w, assets/ny-truffles.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: ремесленные шоколадные трюфели в кокосе и какао без белого сахара" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · ремесленные трюфели на стевии в кокосовой стружке и тёмном какао">
+              </div>
+              <span class="tag wave2">Волна 2 · 24-25, 29-31 дек. · большой</span>
+              <h3>«Тёплый вечер 2027»</h3>
+              <div class="card-price">99 <small>BYN</small></div>
+              <p class="ny-subprice">В большом фуросики 70×70 см - 106 BYN (+7 BYN)</p>
+              <ul>
+                <li>4 крупных моти XXL (ассорти вкусов) + брусок ёкана на выбор.</li>
+                <li>4 шоколадных трюфеля + 250 г домашнего печенья без добавленного белого сахара и пшеничной муки.</li>
+                <li>Также доступен «Бокс выходного дня» с 4 тайяки - <strong>125 BYN</strong> (132 BYN в фуросики, +7 BYN).</li>
+              </ul>
+              <div class="ny-card-cta">
+                <a data-goal="order_telegram" class="card-order-link" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A2%D1%91%D0%BF%D0%BB%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%202027%C2%BB%20%2899%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Тёплый вечер» →</a>
+              </div>
+            </article>
+          </div>
+          <div class="note matcha"><b>Новогодние Торты на стевии (на 30-31 декабря - по предзаказу, готовим в день выдачи):</b> Новогодний миди-бенто 850 г (на 4-6 человек) - <strong>75 BYN</strong> · Фруктовый заливной - <strong>95 BYN/кг</strong> · Моти-торт - <strong>120 BYN/кг</strong> · Арт-торт «Остров» (1,2 кг) - <strong>130 BYN</strong>. Новогодний сет <strong>О-сэти</strong> - от <strong>350 BYN</strong> (предзаказ до 26 декабря).</div>
+          <div class="ny-foot">
+            <p><strong>На 30-31 декабря всё готовим строго в день выдачи.</strong> Новогодние заказы лучше бронировать заранее - дату и время выдачи подберём вместе с вами.</p>
+            <a class="btn" href="#zakaz">Забронировать дату</a>
+          </div>
+        </div><p class="sec-intro">Подарок к дню рождения, Новому году, Рождеству или просто к чаю - соберём под ваш повод.</p>
+        <figure class="plate chapter-plate">
+          <img src="assets/real-dango-gift.webp" srcset="assets/real-dango-gift-600.webp 600w, assets/real-dango-gift.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: праздничный бокс ханами-данго с глазурью матча, ягодами и красной лентой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · праздничный бокс ханами-данго с матчей, ягодами и красной лентой">
+          <figcaption>Реальное фото</figcaption>
+        </figure>
+        <div class="cards">
+          <div class="card">
+            <span class="tag">максимум вагаси</span>
+            <h3>Набор «Бокс выходного дня»</h3>
+            <p>Большой набор японских сладостей: моти, тайяки, ёкан и трюфели.</p>
+            <div class="card-price">125 <small>BYN · в фуросики 132 BYN</small></div>
+            <ul>
+              <li>4 крупных моти XXL + 4 рыбки тайяки.</li>
+              <li>Брусок ёкана на выбор + 4 шоколадных трюфеля.</li>
+              </ul>
+          </div>
+          <div class="card">
+            <span class="tag">под ваш повод</span>
+            <h3>Чайный / Текстильный / Большой набор</h3>
+            <p>Индивидуальные сборки с печеньем, свечами, фуросики и изделиями ручной работы.</p>
+            <div class="card-price">от 69 <small>BYN за набор</small></div>
+            <ul>
+              <li>Чайный (вагаси + печенье 300 г + фуросики) - от 69 BYN.</li>
+              <li>Текстильный (фуросики/чехол + соевая свеча) - от 70 BYN.</li>
+              </ul>
+          </div>
+        </div>
+        <div class="note"><b>Новогодние наборы</b> - «Зимний чай», «Зимний Киото», «Первое знакомство» и «Тёплый вечер 2027» - с фото, составами и кнопками заказа собраны в <a href="#ny2027">новогоднем разделе</a>.</div>
+        <div class="note"><b>Два подарка в одном:</b> любой набор можно завернуть в многоразовый японский платок фуросики ручного пошива из натуральной ткани (<strong>+7 BYN</strong> к цене набора). Состав набора можно скорректировать - итоговую цену подтверждаем до предоплаты.</div>
+        <div class="note"><b>О-сэти</b> - японский новогодний сет, от 350 BYN, по предзаказу до 26 декабря. Полное описание - в <a href="#ny2027">новогоднем разделе</a>.</div>
+
+        <div class="note"><b>Чайная традиция - культурный показ:</b> на культурных площадках участвуем с некоммерческим показом японской чайной традиции - церемония, фуросики, разговор о культуре; к показу можно приобрести вагаси и изделия мастерской.</div>
+        
+              <div class="photo-gallery">
+<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-wa0039.webp" srcset="assets/real-wa0039-600.webp 600w, assets/real-wa0039.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: большое блюдо кунжутного печенья" width="1200" height="900" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · кунжутное печенье"></div></figure>
+<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-1796660403818.webp" alt="Реальное фото: булочки с корицей в коробке" width="540" height="1200" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · булочки с корицей в коробке"></div></figure>
+<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-wa0135.webp" alt="Реальное фото: красное пирожное-сердце в коробке" width="675" height="1200" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · пирожное-сердце в коробке"></div></figure>
+<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-wa0109.webp" alt="Реальное фото: рука держит тёмное шоколадное печенье" width="675" height="1200" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · шоколадное печенье"></div></figure>
+</div>
+<div class="order-cta-row"><a data-goal="order_telegram" class="card-order-link primary" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80." target="_blank" rel="noopener noreferrer">Обсудить подарок →</a><a data-goal="call_click" class="card-order-link" href="tel:+375447431413">Позвонить</a></div></section>
+
+      <section id="podbor"><div class="sec-head"><span class="sec-num" aria-hidden="true">02</span><h2>Подобрать подарок за минуту</h2></div>
+<p class="sec-intro">Три коротких вопроса - и покажем, с чего начать. Точный состав соберем в переписке.</p>
+<form class="yy-picker" id="yy-picker">
+<fieldset><legend>1. Кому подарок?</legend>
+<label><input type="radio" name="who" value="family" checked> Близким</label>
+<label><input type="radio" name="who" value="colleague"> Коллегам</label>
+<label><input type="radio" name="who" value="self"> Себе</label></fieldset>
+<fieldset><legend>2. Какой бюджет?</legend>
+<label><input type="radio" name="budget" value="50" checked> До 50 BYN</label>
+<label><input type="radio" name="budget" value="100"> 50-100 BYN</label>
+<label><input type="radio" name="budget" value="300"> Больше 100 BYN</label></fieldset>
+<fieldset><legend>3. Еда или вещь?</legend>
+<label><input type="radio" name="kind" value="food" checked> Еда и сладости</label>
+<label><input type="radio" name="kind" value="thing"> Вещь ручной работы</label>
+<label><input type="radio" name="kind" value="mix"> И то, и другое</label></fieldset>
+<div class="yy-result" id="yy-result" aria-live="polite"></div>
+</form>
+<script>
+(function(){var f=document.getElementById('yy-picker'),r=document.getElementById('yy-result');if(!f||!r)return;
+function val(n){var e=f.querySelector('input[name="'+n+'"]:checked');return e?e.value:''}
+function upd(){var b=val('budget'),k=val('kind'),t,href='#podarki';
+if(k==='thing'&&b==='50')t='Начните со свечей, мыла, бумаги или открыток ручной работы - от 8 BYN, и мелких швейных изделий от 15 BYN. В фуросики будет особенно тепло.';
+else if(k==='thing')t='Посмотрите пошив: фуросики, мелкие изделия от 15 BYN, вафуку от 90 BYN, юката и кимоно по меркам. Срок и ткань согласуем до предоплаты.';
+else if(b==='50')t='Хороший старт: сет моти из 4 штук за 40-48 BYN или подарочный набор от 45 BYN. Минимальный заказ мастерской - 40 BYN.';
+else if(b==='100')t='Посмотрите набор «Зимний Киото» за 55 BYN, в фуросики - 62 BYN, или миди-бенто торт 75 BYN. Красиво и без лишних вопросов.';
+else t='Для большого подарка: торт от 95 BYN за кг, наборы под ваш повод и новогодний О-сэти от 350 BYN. Состав соберем индивидуально.';
+r.innerHTML='<strong>Совет мастерской:</strong> '+t+' <a href="'+href+'">Смотреть раздел</a> или <a href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">написать Евгению в Telegram</a>.'}
+f.addEventListener('change',upd);upd();})();
+</script></section><section id="racion">
         <div class="sec-head"><span class="sec-num" aria-hidden="true">01</span><h2>Домашние рационы на 3 и 7 дней</h2></div>
 <p class="price-line">Цены: пробный рацион на 3 дня - 110 BYN, неделя - 250 BYN, неделя на двоих - от 460 BYN.</p>
         <div class="with-img rev">
@@ -922,7 +1086,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
         <div class="cols">
           <div>
             <h3>Моти XXL (85-90 г)</h3>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 9 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Пробный мини-сет (2 моти XXL), Аутентичные японские и азиатские вкусы...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 9 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Пробный мини-сет (2 моти XXL)<small>2 крупных моти по 85-90 г, любые вкусы, цена фиксированная.</small></span><span class="dots"></span><span class="sum"><em>24 BYN</em></span></div>
               <div class="price-row"><span class="what">Аутентичные японские и азиатские вкусы<small>10 BYN за штуку (85-90 г), сет из 4 штук - 40 BYN; вкусы: адзуки, батат, вьетнамский кофе</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
               <div class="price-row"><span class="what">Сливочно-ягодные<small>11 BYN за штуку (85-90 г), сет из 4 штук - 44 BYN. Безлактозный крем, свежие ягоды и фрукты</small></span><span class="dots"></span><span class="sum"><em>11 BYN</em></span></div>
@@ -935,7 +1099,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
             </div></details>
             <h3>Моти-мороженое</h3>
             <p>Пломбир без лактозы и сорбеты в рисовом тесте. Хранится в морозилке - можно брать впрок.</p>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Моти-мороженое, 1 штука...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
               <div class="price-row"><span class="what">Моти-мороженое, 1 штука</span><span class="dots"></span><span class="sum"><em>8 BYN</em></span></div>
               <div class="price-row"><span class="what">Сет моти-мороженого из 4 штук<small>4 штуки одного вкуса</small></span><span class="dots"></span><span class="sum"><em>32 BYN</em></span></div>
             </div></details>
@@ -958,7 +1122,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               <li><strong>Касутэра (кастелла)</strong> - японский бисквит: мягкий, пористый, не приторный; анмицу - десерт с желе, фруктами и сиропом.</li>
               <li>Сезонные позиции - уточняйте, что доступно сейчас.</li>
             </ul>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 8 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Дораяки и тайяки, 1 штука в сете...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 8 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Дораяки и тайяки, 1 штука в сете<small>сет от 4 штук одного вида.</small></span><span class="dots"></span><span class="sum"><em>5 BYN</em></span></div>
               <div class="price-row"><span class="what">Дайфуку<small>Мягкое рисовое тесто, внутри - сладкая фасоль анко.</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
               <div class="price-row"><span class="what">Кастелла<small>Бисквит из Нагасаки: пористый, золотистый, в меру сладкий - спокойный.</small></span><span class="dots"></span><span class="sum"><em>25 BYN</em></span></div>
@@ -996,7 +1160,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               <li><strong>Моти-торты</strong> - мягкое рисовое тесто вместо тяжёлой мастики.</li>
               <li><strong>Муссовые, бисквитные и торты без выпечки</strong> - в том числе варианты без желтков.</li>
             </ul>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 5 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Миди-бенто (850 г), Базовые бисквитные торты...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 5 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Миди-бенто (850 г)<small>На 4-6 человек: бисквит, безлактозный крем, сезонные ягоды.</small></span><span class="dots"></span><span class="sum"><em>75 BYN</em></span></div>
               <div class="price-row"><span class="what">Базовые бисквитные торты<small>за килограмм; точная цена - по весу, начинке и декору.</small></span><span class="dots"></span><span class="sum">от <em>95 BYN</em></span></div>
               <div class="price-row"><span class="what">Фруктовый заливной торт<small>за килограмм.</small></span><span class="dots"></span><span class="sum"><em>95 BYN</em></span></div>
@@ -1012,7 +1176,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               <li><strong>Трюфели и детские конфеты ручной работы</strong> - отличный вариант с минимумом быстрых углеводов.</li>
               <li><strong>Домашний мармелад на агаре</strong> и крем-карамель.</li>
             </ul>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 8 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Шоколадная плитка, классика (90-100 г)...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 8 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Шоколадная плитка, классика (90-100 г)<small>Ремесленный горький шоколад из тёртого какао и какао-масла на стевии</small></span><span class="dots"></span><span class="sum"><em>17 BYN</em></span></div>
               <div class="price-row"><span class="what">Шоколадная плитка с орехами и ягодами (90-100 г)<small>С фундуком, миндалём, сублимированными ягодами или тыквенной семечкой</small></span><span class="dots"></span><span class="sum"><em>20 BYN</em></span></div>
               <div class="price-row"><span class="what">Шоколадные трюфели ручной работы<small>6 BYN/шт. (набор 10 шт. - 60 BYN). Насыщенный тёмный шоколад, кокосовые или ореховые вкусы</small></span><span class="dots"></span><span class="sum"><em>6 BYN</em></span></div>
@@ -1041,7 +1205,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
           <div>
             <p class="sec-intro intro-tight">Хрустящая корочка, плотный ароматный мякиш и честный состав. Гречневый хлеб готовится из цельной крупы - замачивается на 10-12 часов и перемалывается вручную.</p>
             <h3>Гречневый хлеб (~500 г)</h3>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 3 позиции</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Гречневый хлеб Classic (~500 г), Гречневый хлеб Soft (~500 г)...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 3 позиции</span></summary><div class="prices">
               <div class="price-row"><span class="what">Гречневый хлеб Classic (~500 г)<small>Из цельной замоченной гречки: плотный, ароматный, постный</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
               <div class="price-row"><span class="what">Гречневый хлеб Soft (~500 г)<small>Нежный мякиш, на безлактозном молоке</small></span><span class="dots"></span><span class="sum"><em>17 BYN</em></span></div>
               <div class="price-row"><span class="what">Гречневый хлеб Grain &amp; Fiber (~500 г)<small>Тыквенные семечки и овсяные хлопья, больше клетчатки, постный</small></span><span class="dots"></span><span class="sum"><em>19 BYN</em></span></div>
@@ -1051,7 +1215,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               <li><strong>Чечевичный</strong> - плотный и сытный, с выраженным вкусом чечевицы.</li>
               <li><strong>Рисовый</strong> и <strong>овсяно-гречневый</strong> - на смесях муки, где основа - гречневая.</li>
             </ul>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 5 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Чечевичный хлеб, Рисовый хлеб...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 5 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Чечевичный хлеб<small>Плотный и сытный, с глубоким ореховым вкусом чечевицы</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
               <div class="price-row"><span class="what">Рисовый хлеб<small>Нежный, слегка клейкий, мягкий вкус - хорош к супу и.</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
               <div class="price-row"><span class="what">Овсяно-гречневый хлеб<small>Повседневный: овёс смягчает вкус, гречка даёт аромат и плотность</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
@@ -1060,7 +1224,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
             </div></details>
             <div class="note"><b>Чего здесь нет:</b> нутовый хлеб и хлеб на закваске не пекутся.</div>
             <h3>Блины, оладьи и сырники</h3>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Блины, Блины...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
               <div class="price-row"><span class="what">Блины<small>Тонкие и нежные, без лактозы и пшеничной муки.</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
               <div class="price-row"><span class="what">Блины, оладьи и сырники без пшеничной муки и лактозы<small>Оладьи - пышные и тёплые; сырники - нежные, из безлактозного.</small></span><span class="dots"></span><span class="sum"><em>14 BYN</em></span></div>
             </div></details>
@@ -1073,7 +1237,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
           <figcaption>Реальное фото</figcaption>
         </figure>
         <h3>Печенье - 300 г и 500 г под заказ</h3>
-        <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 8 позиций (300 г / 500 г)</span></summary><div class="prices">
+        <p class="yy-inside">Внутри: Детское кокосовое печенье, Рисовое печенье «Классика»...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 8 позиций (300 г / 500 г)</span></summary><div class="prices">
           <div class="price-row"><span class="what">Детское кокосовое печенье<small>мягкое, нежное, без добавленного белого сахара · 300 г /.</small></span><span class="dots"></span><span class="sum"><em>12 / 18 BYN</em></span></div>
           <div class="price-row"><span class="what">Рисовое печенье «Классика»<small>на безлактозном твороге; нежный творожный вкус · 300 г /.</small></span><span class="dots"></span><span class="sum"><em>13 / 19 BYN</em></span></div>
           <div class="price-row"><span class="what">Овсяные галеты<small>тонкие, хрустящие: овёс и ничего лишнего.</small></span><span class="dots"></span><span class="sum"><em>13 / 19 BYN</em></span></div>
@@ -1088,7 +1252,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
           <li><strong>Пирожки с птицей</strong> - с курицей или индейкой, луком и марокканскими специями.</li>
           <li><strong>Японская выпечка</strong> - по запросу: мелонпан, анпан, японский молочный хлеб.</li>
         </ul>
-        <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
+        <p class="yy-inside">Внутри: Пирожки с птицей, Мелонпан...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
           <div class="price-row"><span class="what">Пирожки с птицей<small>Курица или индейка, много лука, марокканские специи - их заказывают.</small></span><span class="dots"></span><span class="sum"><em>6 BYN</em></span></div>
           <div class="price-row"><span class="what">Мелонпан<small>Булочка с хрустящей корочкой и воздушным мякишем; дыни в составе.</small></span><span class="dots"></span><span class="sum"><em>7 BYN</em></span></div>
           <div class="price-row"><span class="what">Анпан<small>Мягкая булочка со сладкой фасолью анко - японская классика к.</small></span><span class="dots"></span><span class="sum"><em>6 BYN</em></span></div>
@@ -1108,132 +1272,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
       <!-- ================= ТОРТЫ И СЛАДКОЕ ================= -->
       <!-- ================= ПОДАРКИ И УСЛУГИ ================= -->
 
-<section id="podarki">
-        <div class="sec-head"><span class="sec-num" aria-hidden="true">06</span><h2>Подарочные наборы и культурная программа</h2></div>
-<p class="price-line">Цены: готовые наборы - от 45 BYN, новогодний О-сэти - от 350 BYN.</p>
-        <p class="sec-intro">Подарок к дню рождения, Новому году, Рождеству или просто к чаю - соберём под ваш повод.</p>
-        <figure class="plate chapter-plate">
-          <img src="assets/real-dango-gift.webp" srcset="assets/real-dango-gift-600.webp 600w, assets/real-dango-gift.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: праздничный бокс ханами-данго с глазурью матча, ягодами и красной лентой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · праздничный бокс ханами-данго с матчей, ягодами и красной лентой">
-          <figcaption>Реальное фото</figcaption>
-        </figure>
-        <div class="cards">
-          <div class="card">
-            <span class="tag">максимум вагаси</span>
-            <h3>Набор «Бокс выходного дня»</h3>
-            <p>Большой набор японских сладостей: моти, тайяки, ёкан и трюфели.</p>
-            <div class="card-price">125 <small>BYN · в фуросики 132 BYN</small></div>
-            <ul>
-              <li>4 крупных моти XXL + 4 рыбки тайяки.</li>
-              <li>Брусок ёкана на выбор + 4 шоколадных трюфеля.</li>
-              </ul>
-          </div>
-          <div class="card">
-            <span class="tag">под ваш повод</span>
-            <h3>Чайный / Текстильный / Большой набор</h3>
-            <p>Индивидуальные сборки с печеньем, свечами, фуросики и изделиями ручной работы.</p>
-            <div class="card-price">от 69 <small>BYN за набор</small></div>
-            <ul>
-              <li>Чайный (вагаси + печенье 300 г + фуросики) - от 69 BYN.</li>
-              <li>Текстильный (фуросики/чехол + соевая свеча) - от 70 BYN.</li>
-              </ul>
-          </div>
-        </div>
-        <div class="note"><b>Новогодние наборы</b> - «Зимний чай», «Зимний Киото», «Первое знакомство» и «Тёплый вечер 2027» - с фото, составами и кнопками заказа собраны в <a href="#ny2027">новогоднем разделе</a>.</div>
-        <div class="note"><b>Два подарка в одном:</b> любой набор можно завернуть в многоразовый японский платок фуросики ручного пошива из натуральной ткани (<strong>+7 BYN</strong> к цене набора). Состав набора можно скорректировать - итоговую цену подтверждаем до предоплаты.</div>
-        <div class="note"><b>О-сэти</b> - японский новогодний сет, от 350 BYN, по предзаказу до 26 декабря. Полное описание - в <a href="#ny2027">новогоднем разделе</a>.</div>
-
-        <div class="note"><b>Чайная традиция - культурный показ:</b> на культурных площадках участвуем с некоммерческим показом японской чайной традиции - церемония, фуросики, разговор о культуре; к показу можно приобрести вагаси и изделия мастерской.</div>
-        
-              <div class="photo-gallery">
-<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-wa0039.webp" srcset="assets/real-wa0039-600.webp 600w, assets/real-wa0039.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: большое блюдо кунжутного печенья" width="1200" height="900" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · кунжутное печенье"></div></figure>
-<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-1796660403818.webp" alt="Реальное фото: булочки с корицей в коробке" width="540" height="1200" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · булочки с корицей в коробке"></div></figure>
-<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-wa0135.webp" alt="Реальное фото: красное пирожное-сердце в коробке" width="675" height="1200" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · пирожное-сердце в коробке"></div></figure>
-<figure class="photo-tile"><div class="photo-tile-img"><img src="assets/real-wa0109.webp" alt="Реальное фото: рука держит тёмное шоколадное печенье" width="675" height="1200" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · шоколадное печенье"></div></figure>
-</div>
-<div class="order-cta-row"><a data-goal="order_telegram" class="card-order-link primary" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80." target="_blank" rel="noopener noreferrer">Обсудить подарок →</a><a data-goal="call_click" class="card-order-link" href="tel:+375447431413">Позвонить</a></div><details class="yy-more yy-ny" id="ny2027"><summary>Новый год в мастерской</summary><div class="ny-head">
-            <p class="quick-kicker">Новый год 2027 · предзаказ до 26 декабря</p>
-            <h2 id="ny-title">Новогодние подарки и Торты на стевии в японской традиции</h2>
-            <p>Без добавленного белого сахара (на мягкой жидкой стевии), пшеничной муки и лактозы · без свинины и свиного желатина. В каждом наборе - открытка с японской печатью ханко и сухоцвет.</p>
-          </div>
-          <div class="ny-grid">
-            <article class="card">
-              <div class="ny-card-photo">
-                <img src="assets/ny-yokan.webp" srcset="assets/ny-yokan-600.webp 600w, assets/ny-yokan.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: яблочный ёкан Ringo на агар-агаре с золотой ложкой-сакурой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Яблочный ёкан Ringo на агар-агаре - основа набора «Зимний Киото» (хранится до 14 дней)">
-              </div>
-              <span class="tag">Волна 1 · 10-28 дек. · до 14 дней</span>
-              <h3>«Зимний Киото», долгого хранения</h3>
-              <div class="card-price">55 <small>BYN</small></div>
-              <p class="ny-subprice">В малом платке фуросики ручного пошива - 62 BYN (+7 BYN)</p>
-              <ul>
-                <li>Брусок японского мармелада ёкан на агар-агаре (~200 г, Kuro или Ringo).</li>
-                <li>Плитка горького ремесленного шоколада на стевии (95 г, с орехами или ягодами).</li>
-                <li>4 шоколадных трюфеля ручной работы.</li>
-                <li>Удобно дарить заранее коллегам, учителям, врачам и к Рождеству 25 декабря.</li>
-              </ul>
-              <div class="ny-card-cta">
-                <a data-goal="order_telegram" class="card-order-link" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D0%9A%D0%B8%D0%BE%D1%82%D0%BE%C2%BB%20%2855%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Зимний Киото» →</a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="ny-card-photo">
-                <img src="assets/ny-strawberry.webp" srcset="assets/ny-strawberry-600.webp 600w, assets/ny-strawberry.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: два крупных моти XXL с клубникой и мятой в подарочной коробке" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · 2 крупных моти XXL (85-90 г) с клубникой и свежей мятой">
-              </div>
-              <span class="tag wave2">Волна 2 · 24-25, 29-31 дек. · 48 ч</span>
-              <h3>Комплимент «Зимний чай»</h3>
-              <div class="card-price">45 <small>BYN</small></div>
-              <p class="ny-subprice">В малом платке фуросики - 52 BYN (+7 BYN)</p>
-              <ul>
-                <li>2 крупных моти XXL (85-90 г каждое - как 1,5-2 обычных моти!).</li>
-                <li>2 шоколадных трюфеля ручной работы.</li>
-                <li>Крафтовая подарочная коробка, открытка с ханко и сухоцвет.</li>
-              </ul>
-              <div class="ny-card-cta">
-                <a data-goal="order_telegram" class="card-order-link" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B8%D0%BC%D0%B5%D0%BD%D1%82%20%C2%AB%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9%20%D1%87%D0%B0%D0%B9%C2%BB%20%2845%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Зимний чай» →</a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="ny-card-photo">
-                <img src="assets/ny-cut.webp" srcset="assets/ny-cut-600.webp 600w, assets/ny-cut.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: разрез моти XXL с воздушным безлактозным кремом и ягодной начинкой" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Разрез моти XXL: тончайшее рисовое тесто на стевии, нежный безлактозный крем и ягодная начинка">
-              </div>
-              <span class="tag wave2">Волна 2 · 24-25, 29-31 дек. · хит</span>
-              <h3>Бокс «Первое знакомство»</h3>
-              <div class="card-price">65 <small>BYN</small></div>
-              <p class="ny-subprice">В среднем платке фуросики - 72 BYN (+7 BYN)</p>
-              <ul>
-                <li>2 крупных моти XXL (85-90 г) со вкусами на выбор.</li>
-                <li>2 дораяки с томлёной пастой адзуки.</li>
-                <li>2 шоколадных трюфеля ручной работы в подарочной коробке.</li>
-              </ul>
-              <div class="ny-card-cta">
-                <a data-goal="order_telegram" class="card-order-link primary" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B1%D0%BE%D0%BA%D1%81%20%C2%AB%D0%9F%D0%B5%D1%80%D0%B2%D0%BE%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE%C2%BB%20%2865%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать хит в Telegram →</a>
-              </div>
-            </article>
-            <article class="card">
-              <div class="ny-card-photo">
-                <img src="assets/ny-truffles.webp" srcset="assets/ny-truffles-600.webp 600w, assets/ny-truffles.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: ремесленные шоколадные трюфели в кокосе и какао без белого сахара" width="1200" height="800" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · ремесленные трюфели на стевии в кокосовой стружке и тёмном какао">
-              </div>
-              <span class="tag wave2">Волна 2 · 24-25, 29-31 дек. · большой</span>
-              <h3>«Тёплый вечер 2027»</h3>
-              <div class="card-price">99 <small>BYN</small></div>
-              <p class="ny-subprice">В большом фуросики 70×70 см - 106 BYN (+7 BYN)</p>
-              <ul>
-                <li>4 крупных моти XXL (ассорти вкусов) + брусок ёкана на выбор.</li>
-                <li>4 шоколадных трюфеля + 250 г домашнего печенья без добавленного белого сахара и пшеничной муки.</li>
-                <li>Также доступен «Бокс выходного дня» с 4 тайяки - <strong>125 BYN</strong> (132 BYN в фуросики, +7 BYN).</li>
-              </ul>
-              <div class="ny-card-cta">
-                <a data-goal="order_telegram" class="card-order-link" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%C2%AB%D0%A2%D1%91%D0%BF%D0%BB%D1%8B%D0%B9%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%202027%C2%BB%20%2899%20BYN%29." target="_blank" rel="noopener noreferrer">Заказать «Тёплый вечер» →</a>
-              </div>
-            </article>
-          </div>
-          <div class="note matcha"><b>Новогодние Торты на стевии (на 30-31 декабря - по предзаказу, готовим в день выдачи):</b> Новогодний миди-бенто 850 г (на 4-6 человек) - <strong>75 BYN</strong> · Фруктовый заливной - <strong>95 BYN/кг</strong> · Моти-торт - <strong>120 BYN/кг</strong> · Арт-торт «Остров» (1,2 кг) - <strong>130 BYN</strong>. Новогодний сет <strong>О-сэти</strong> - от <strong>350 BYN</strong> (предзаказ до 26 декабря).</div>
-          <div class="ny-foot">
-            <p><strong>На 30-31 декабря всё готовим строго в день выдачи.</strong> Новогодние заказы лучше бронировать заранее - дату и время выдачи подберём вместе с вами.</p>
-            <a class="btn" href="#zakaz">Забронировать дату</a>
-          </div>
-        </details></section>
-
-      <hr class="divider">
+<hr class="divider">
 
       <!-- ================= ПОШИВ ================= -->
 
@@ -1298,7 +1337,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
 
               </div>
   <p>Сроки коротко: хлеб - заказ за день, моти в тот же день по возможности кухни, недельный рацион около 24 часов, торты лучше за 2-3 дня. Напишите в любой день и время, дату подтвердим после проверки календаря кухни.</p>
-  </section><hr class="divider">
+  <p>Если захотите вернуться: после первого заказа пригласим в небольшой Telegram-канал с меню недели и сезонными наборами, раз в неделю и без давления.</p></section><hr class="divider">
 
       <!-- ================= АНКЕТА ================= -->
 
@@ -1316,7 +1355,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
 
       <hr class="divider">
 
-<section id="esche"><div class="sec-head"><span class="sec-num" aria-hidden="true">08</span><h2>Еще в мастерской</h2></div><p class="sec-intro">Кухня, пошив и ремесла - свернуто, чтобы не перегружать. Раскройте нужное.</p><details class="yy-more"><summary>Кухня: горячие блюда и заготовки</summary><p class="price-line">Цены: блюда - от 4 BYN за порцию или штуку, горячие основные в основном 15-22 BYN, заготовки и соусы - от 9 BYN.</p>
+<section id="esche"><div class="sec-head"><span class="sec-num" aria-hidden="true">08</span><h2>Кухня, пошив и ремесла</h2></div><p class="sec-intro">Равноправные направления мастерской, а не хвост каталога. Цены входа видны сразу, детали внутри.</p><div class="yy-dir-grid"><div class="yy-dir"><h3>Кухня</h3><p>Гёдза, рамен, терияки и заготовки</p><p><strong>блюда от 4 BYN, горячие в основном 15-22 BYN</strong></p><p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></p></div><div class="yy-dir"><h3>Пошив</h3><p>Кимоно, юката, хаори, фуросики, вещи для питомцев</p><p><strong>мелкие изделия от 15 BYN, вафуку от 90 BYN</strong></p><p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></p></div><div class="yy-dir"><h3>Ремесла</h3><p>Свечи, мыло, бумага и открытки ручной работы</p><p><strong>от 8 BYN</strong></p><p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></p></div></div><details class="yy-more"><summary>Кухня: горячие блюда и заготовки</summary><p class="price-line">Цены: блюда - от 4 BYN за порцию или штуку, горячие основные в основном 15-22 BYN, заготовки и соусы - от 9 BYN.</p>
         <p class="sec-intro">Гёдза, рамен, терияки - горячее готовим свежим под заказ. Любимое блюдо соберём под ваш вкус и ограничения.</p>
 
         <figure class="plate chapter-plate">
@@ -1332,7 +1371,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
         <h3>Цены: заготовки и основы</h3>
         <div class="cols">
           <div>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Тофу, Растительное молоко...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
               <div class="price-row"><span class="what">Тофу<small>500 г.</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
               <div class="price-row"><span class="what">Растительное молоко<small>за литр. Соевое, овсяное, рисовое, ореховое - мягкий чистый вкус</small></span><span class="dots"></span><span class="sum"><em>9 BYN</em></span></div>
               <div class="price-row"><span class="what">Соусы<small>250 мл.</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
@@ -1340,7 +1379,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
             </div></details>
           </div>
           <div>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 6 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Кимчи, Комбуча...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 6 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Кимчи<small>500 г.</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
               <div class="price-row"><span class="what">Комбуча<small>за литр. Живой чайный напиток: кисло-сладкий, лёгкий, освежающий</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
               <div class="price-row"><span class="what">Темпе<small>Плотный брикет ферментированной сои: ореховый, сытный, хорош жареным.</small></span><span class="dots"></span><span class="sum">от <em>12 BYN</em></span></div>
@@ -1355,7 +1394,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
         <p class="price-clarifier">Цены указаны за стандартную порцию, если рядом не указаны вес, штуки или формат набора.</p>
         <div class="cols">
           <div>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 9 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Гёдза, Пельмени и вареники...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 9 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Гёдза<small>8 штук.</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
               <div class="price-row"><span class="what">Пельмени и вареники<small>порция готового блюда.</small></span><span class="dots"></span><span class="sum"><em>15 BYN</em></span></div>
               <div class="price-row"><span class="what">Манду и бао<small>Цена за стандартную порцию готового блюда.</small></span><span class="dots"></span><span class="sum"><em>16 BYN</em></span></div>
@@ -1368,7 +1407,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
             </div></details>
           </div>
           <div>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 14 позиций</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Фо бо, Окономияки...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 14 позиций</span></summary><div class="prices">
               <div class="price-row"><span class="what">Фо бо<small>Вьетнамский суп: рисовая лапша, говядина, пряный прозрачный бульон, зелень и.</small></span><span class="dots"></span><span class="sum"><em>22 BYN</em></span></div>
 
               <div class="price-row"><span class="what">Окономияки<small>Капустная лепёшка с начинкой, соусом и стружкой тунца - сытно.</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
@@ -1405,7 +1444,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
                 <p>Срок зависит от техники: машинный пошив - самый быстрый, смешанная техника дольше, полностью ручной - дольше всего. Ткани - <strong>только натуральные</strong>: шёлк, лён, хлопок и шерсть, в том числе жаккард, без синтетики.</p>
                 <h3>Цены на пошив вафуку</h3>
                 <p>Цены - за работу, без ткани: ткань и подкладка оплачиваются отдельно.</p>
-                <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 12 позиций</span></summary><div class="prices">
+                <p class="yy-inside">Внутри: Оби, Юката - машинный пошив...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 12 позиций</span></summary><div class="prices">
                   <div class="price-row"><span class="what">Оби<small>пояс, задающий характер всему костюму, - под ваше кимоно</small></span><span class="dots"></span><span class="sum"><em>90 BYN</em></span></div>
                   <div class="price-row"><span class="what">Юката - машинный пошив<small>лёгкое летнее кимоно из хлопка: дышит и выглядит празднично.</small></span><span class="dots"></span><span class="sum"><em>400 BYN</em></span></div>
                   <div class="price-row"><span class="what">Юката - гибридный пошив, с ручными элементами<small>швы машинные, отделка - руками. Срок - 3-4 дня</small></span><span class="dots"></span><span class="sum"><em>500 BYN</em></span></div>
@@ -1431,7 +1470,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
                   <img src="assets/board-futon.webp" srcset="assets/board-futon-600.webp 600w, assets/board-futon.webp 1200w" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Акварельная иллюстрация: футон и стёганое одеяло на татами, рядом сложенное кимоно" width="1400" height="933" loading="lazy">
                   <figcaption>Иллюстрация акварелью - не фотография. Японское постельное на татами</figcaption>
                 </figure>
-                <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
+                <p class="yy-inside">Внутри: Сикибутон, Футон...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
                   <div class="price-row"><span class="what">Сикибутон<small>плотный нижний матрас: спать ровно и твёрдо, как в Японии</small></span><span class="dots"></span><span class="sum">от <em>300 BYN</em></span></div>
                   <div class="price-row"><span class="what">Футон<small>140 × 200 см. Мягкий слой поверх: свежий, проветриваемый</small></span><span class="dots"></span><span class="sum">от <em>450 BYN</em></span></div>
                   <div class="price-row"><span class="what">Какэбутон<small>тёплое стёганое одеяло с отстёгивающейся нашивкой у лица</small></span><span class="dots"></span><span class="sum">от <em>250 BYN</em></span></div>
@@ -1440,7 +1479,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               </div>
               <div>
                 <h3>Мелкие изделия и дом</h3>
-                <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 5 позиций</span></summary><div class="prices">
+                <p class="yy-inside">Внутри: Чехлы, Кошельки...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 5 позиций</span></summary><div class="prices">
                   <div class="price-row"><span class="what">Чехлы<small>для телефона, планшета и очков: натуральные ткани, японские мотивы</small></span><span class="dots"></span><span class="sum">от <em>25 BYN</em></span></div>
                   <div class="price-row"><span class="what">Кошельки<small>лёгкие и аккуратные, с японским характером</small></span><span class="dots"></span><span class="sum">от <em>30 BYN</em></span></div>
                   <div class="price-row"><span class="what">Фуросики (отдельное изделие)<small>платок, который заменяет пакеты и подарочную упаковку</small></span><span class="dots"></span><span class="sum">от <em>20 BYN</em></span></div>
@@ -1448,7 +1487,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
                   <div class="price-row"><span class="what">Фартуки<small>традиционные, с перекрёстными лямками: не давят и не сползают</small></span><span class="dots"></span><span class="sum">от <em>60 BYN</em></span></div>
                 </div></details>
                 <h3>Для питомцев</h3>
-                <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 3 позиции</span></summary><div class="prices">
+                <p class="yy-inside">Внутри: Кимоно для питомцев, Банданы для питомцев...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 3 позиции</span></summary><div class="prices">
                   <div class="price-row"><span class="what">Кимоно для питомцев<small>маленькое и настоящее, по меркам животного</small></span><span class="dots"></span><span class="sum">от <em>45 BYN</em></span></div>
                   <div class="price-row"><span class="what">Банданы для питомцев<small>лёгкий наряд на каждый день и на фото</small></span><span class="dots"></span><span class="sum">от <em>15 BYN</em></span></div>
                   <div class="price-row"><span class="what">Мини-футоны для питомцев<small>лежанка с одеяльцем в миниатюре</small></span><span class="dots"></span><span class="sum">от <em>50 BYN</em></span></div>
@@ -1470,7 +1509,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
             <div class="cols">
               <div>
                 <h3>Ткань и бумага</h3>
-                <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 6 позиций</span></summary><div class="prices">
+                <p class="yy-inside">Внутри: Крашение тканей, Роспись по ткани...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 6 позиций</span></summary><div class="prices">
                   <div class="price-row"><span class="what">Крашение тканей<small>натуральное, японские и корейские техники</small></span><span class="dots"></span><span class="sum">от <em>50 BYN</em></span></div>
                   <div class="price-row"><span class="what">Роспись по ткани<small>для кимоно и оби: традиционные мотивы</small></span><span class="dots"></span><span class="sum">от <em>40 BYN</em></span></div>
                   <div class="price-row"><span class="what">Бумага ручной работы<small>за 5 листов. Из переработанного сырья: фактурная, каждый лист уникален</small></span><span class="dots"></span><span class="sum">от <em>15 BYN</em></span></div>
@@ -1482,7 +1521,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               <div>
                 <h3>Свечи</h3>
                 <p><strong>В банках и столбики</strong> - из натуральных восков с натуральными ароматами на выбор (фигурные свечи не отливаются).</p>
-                <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
+                <p class="yy-inside">Внутри: Свеча соевая, 60 мл...</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 4 позиции</span></summary><div class="prices">
                   <div class="price-row"><span class="what">Свеча соевая, 60 мл<small>компактная свеча в банке</small></span><span class="dots"></span><span class="sum"><em>20 BYN</em></span></div>
                   <div class="price-row"><span class="what">Свеча соевая, 120 мл<small>свеча среднего размера в банке; соевый воск</small></span><span class="dots"></span><span class="sum"><em>25 BYN</em></span></div>
                   <div class="price-row"><span class="what">Свеча соевая, 250 мл<small>большая свеча в банке</small></span><span class="dots"></span><span class="sum"><em>35 BYN</em></span></div>
@@ -1490,7 +1529,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
                 </div></details>
                 <h3>Мыло ручной работы</h3>
                 <p>Мыло из готовой основы; доступные сорта уточняйте при заказе. Мыло «с нуля» на зольной щёлочи появляется редко - примерно раз в год.</p>
-                <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
+                <p class="yy-inside">Внутри: Мыло «с нуля», Мыло из основы......</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
                   <div class="price-row"><span class="what">Мыло «с нуля»<small>на щёлоке из древесной золы; появляется редко, примерно раз в.</small></span><span class="dots"></span><span class="sum"><em>18 BYN</em></span></div>
                   <div class="price-row"><span class="what">Мыло из основы<small>нежное мыло на готовой основе - на каждый день</small></span><span class="dots"></span><span class="sum"><em>10 BYN</em></span></div>
                 </div></details>
@@ -1498,7 +1537,7 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
               </div>
             </div>
             <h3>Дерево и реставрация</h3>
-            <details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
+            <p class="yy-inside">Внутри: Шкатулки и изделия из дерева с росписью, Реставрация и переделка старых вещей......</p><details class="price-details" data-goal="price_open"><summary><span class="price-summary-count">Показать цены · 2 позиции</span></summary><div class="prices">
               <div class="price-row"><span class="what">Шкатулки и изделия из дерева с росписью<small>ручная роспись по дереву</small></span><span class="dots"></span><span class="sum">от <em>45 BYN</em></span></div>
               <div class="price-row"><span class="what">Реставрация и переделка старых вещей<small>оценим вещь и честно скажем, что можно сделать</small></span><span class="dots"></span><span class="sum">от <em>40 BYN</em></span></div>
             </div></details>
@@ -1698,6 +1737,8 @@ details.yy-more>summary{cursor:pointer;font-size:1.25rem;font-weight:700;padding
       });
     </script>
 </body>
+
+
 
 </html>
 
