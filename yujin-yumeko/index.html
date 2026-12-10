@@ -151,7 +151,7 @@
       summary { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 13px 17px; list-style: none; cursor: pointer; font-size: 15px; font-weight: 700; }
       summary::-webkit-details-marker { display: none; }
       summary::after { content: "+"; margin-left: auto; color: var(--tomato); font-size: 22px; font-weight: 400; line-height: 1; }
-      details[open] > summary::after { content: "−"; }
+      details[open] > summary::after { content: "-"; }
       details .body { padding: 0 18px 17px; color: var(--muted); }
       details .body strong { color: var(--ink); }
       .toc { padding-top: 26px; }
@@ -1251,6 +1251,50 @@ img{filter:saturate(.94) contrast(.99) brightness(1.01)}
 .yy-top{background:#46586a!important;border-color:#46586a!important;box-shadow:0 6px 18px rgba(70,88,106,.25)!important}
 footer{border-top:1px solid #ddd0ba}
 </style>
+
+<style id="stage14-whole-product">
+/* Stage 14: whole product in frame. Contain on a warm matte plate, natural
+   proportions, no cropped halves. One final layer over earlier passes. */
+.cover-plate img,.quick-visual img,.quick-card.yy-priority .quick-visual img,
+.ny-card-photo img,.ny-grid article.card .ny-card-photo img,
+.yy-gift img,.yy-ill img,.yy-dir img,.photo-tile img,.photo-tile-img img,
+.chapter-plate img,.plate-compact img,.yy-wide-img,.yy-ny-theme img,
+#vstrecha figure img,#meeting figure img,.side-img{
+  width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;
+  object-fit:contain!important;object-position:center!important;
+  background:linear-gradient(155deg,#fbf3e2,#f3e7cf)!important;
+  padding:6px!important;box-sizing:border-box!important;transform:none!important}
+.cover-plate img{aspect-ratio:4/3!important}
+.quick-visual img,.quick-card.yy-priority .quick-visual img,
+.yy-ill img,.yy-ny-theme img,.chapter-plate img,.plate-compact img,
+.yy-wide-img,#vstrecha figure img,#meeting figure img{aspect-ratio:3/2!important}
+.ny-card-photo img,.ny-grid article.card .ny-card-photo img,.side-img{aspect-ratio:4/3!important}
+.yy-gift img,.photo-tile img,.photo-tile-img img{aspect-ratio:1/1!important}
+.quick-card:hover .quick-visual img,.ny-card-photo:hover img,.photo-tile:hover img{transform:none!important}
+.ny-card-photo::before{display:none!important}
+.quick-visual,.photo-tile,.chapter-plate,.plate-compact,.cover-plate{margin:0}
+.cover-plate figcaption,.chapter-plate figcaption,.plate-compact figcaption,
+.yy-ny-theme figcaption{text-align:center;font-style:italic;color:#6b5a44;padding:8px 10px 2px}
+.yy-ill figcaption{font-size:.92rem;line-height:1.4}
+.yy-ill-label{display:inline-block;margin:0 0 4px;padding:2px 9px;border:1px solid #dfc4b2;
+  border-radius:999px;background:#fffaf0;color:#8a5a46;font-size:.78rem;font-weight:700;letter-spacing:.02em}
+.quick-card,.yy-gift,.yy-ill,.photo-tile{border-radius:16px;overflow:hidden}
+.photo-tile{background:linear-gradient(165deg,#fffdf8,#fbf4e6);border:1px solid #ddd0ba;
+  box-shadow:0 6px 18px rgba(100,84,56,.07)}
+img[data-zoom]{cursor:zoom-in}
+img[data-zoom]:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{
+  outline:3px solid #b49a67;outline-offset:3px}
+@media(max-width:640px){
+  .ny-grid article.card{grid-template-columns:1fr!important}
+  .ny-grid article.card>*:not(.ny-card-photo){margin-left:14px!important;margin-right:14px!important}
+  .ny-card-photo{margin:0!important}
+  .yy-ill-grid{grid-template-columns:1fr 1fr!important;gap:10px!important}
+  .cover-plate img{height:auto!important}
+  .quick-visual img,.quick-card.yy-priority .quick-visual img{height:auto!important}
+}
+@media(min-width:760px){.yy-ill-grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
 </head>
   <body id="top">
     <a class="skip-link" href="#main-content">К основному содержанию</a>
@@ -1273,8 +1317,8 @@ footer{border-top:1px solid #ddd0ba}
               <ul class="yy-diff" aria-label="Отличие мастерской"><li>Без добавленного белого сахара</li><li>Без пшеничной муки и глютена</li><li>Без лактозы в базовом меню</li></ul><p class="yy-ny-strip">Новый год 2027: подарки от 45 BYN, О-сэти от 350 BYN, предзаказ до 26 декабря.<a href="#podarki">Смотреть наборы</a></p><p class="cover-note">Минск, у Комаровки · самовывоз · доставка Яндекс или такси за счет покупателя · чек НПД</p>
             </div>
             <figure class="plate cover-plate">
-              <img src="assets/real-rations-table.webp?v=stage8" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: стол мастерской с домашней едой" width="900" height="750" fetchpriority="high" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · десерты мастерской">
-              <figcaption>Домашняя еда и сладости мастерской</figcaption>
+              <img src="assets/real-rations-table.webp?v=stage8" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="Реальное фото: стол мастерской с домашней едой" width="900" height="750" fetchpriority="high" decoding="async" data-zoom tabindex="0" data-caption="Реальное фото · домашний стол мастерской: суп, хлеб, салат и горячее">
+              <figcaption>Домашний стол мастерской - так выглядит обычная неделя</figcaption>
             </figure>
           </div>
         </div>
@@ -1290,7 +1334,7 @@ footer{border-top:1px solid #ddd0ba}
           <h2 id="povsednevnoe-title">С чего начать</h2>
           <p>Сначала подарочные наборы к Новому году 2027, затем рационы для повторных заказов, моти и шоколад для удовольствия, торты к событию и хлеб на каждый день.</p>
         </div>
-        <div class="quick-grid"><a class="quick-card yy-priority" href="#podarki"><figure class="quick-visual" aria-hidden="true"><img src="assets/ill-gift-set.svg?v=stage8" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Хит декабря · Новый год 2027</span><h3>Подарочные наборы к Новому году 2027</h3><span class="quick-desc">Сначала подарки: моти, шоколад и трюфели, ёкан, печенье и чай в коробке или фуросики. Подарок не только еда: кимоно и юката, фуросики, свечи, мыло, бумага и открытки ручной работы.</span><span class="quick-price">от 45 BYN<br>О-сэти от 350 BYN</span><span class="quick-link">Смотреть подарки →</span></div></a><a class="quick-card" href="#racion">
+        <div class="quick-grid"><a class="quick-card yy-priority" href="#podarki"><figure class="quick-visual" aria-hidden="true"><img src="assets/ill-gift-set.svg?v=stage8" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Хит декабря · Новый год 2027</span><h3>Подарочные наборы к Новому году 2027</h3><span class="quick-desc">Сначала подарки: моти, шоколад и трюфели, ёкан, печенье и чай в коробке или фуросики. Подарок не только еда: кимоно и юката, фуросики, свечи, мыло, бумага и открытки ручной работы. На картинке иллюстрация набора.</span><span class="quick-price">от 45 BYN<br>О-сэти от 350 BYN</span><span class="quick-link">Смотреть подарки →</span></div></a><a class="quick-card" href="#racion">
             <figure class="quick-visual" aria-hidden="true">
               <img src="assets/quick-rations.webp?v=stage8" sizes="(max-width: 640px) calc(100vw - 40px), (max-width: 900px) 50vw, 560px" alt="" width="1200" height="800" loading="lazy" decoding="async">
               
@@ -1309,7 +1353,7 @@ footer{border-top:1px solid #ddd0ba}
             <div class="quick-copy">
               <span class="tag">Моти про запас</span>
               <h3>Сет моти 8 штук</h3><span class="quick-desc">Моти - мягкий десерт из рисового теста с начинкой, большой, 80-90 г. На картинке иллюстрация тарелки моти.</span>
-              <span class="quick-price">от 10 BYN <small>/ шт.</small><br>−10 % <small>/ сет 8 шт.</small><br>−15 % <small>/ сет 12 шт.</small></span>
+              <span class="quick-price">от 10 BYN <small>/ шт.</small><br>-10 % <small>/ сет 8 шт.</small><br>-15 % <small>/ сет 12 шт.</small></span>
               <span class="quick-link">Вкусы и цены →</span>
             </div>
           </a><a class="quick-card" href="#torty"><figure class="quick-visual" aria-hidden="true"><img src="assets/real-coconut-cake.webp?v=stage8" alt="" width="1200" height="800" loading="lazy" decoding="async"></figure><div class="quick-copy"><span class="tag">Хит мастерской</span><h3>Торты на стевии</h3><span class="quick-desc">Торты с муссом и ягодами под ваши ограничения, без пшеничной муки.</span><span class="quick-price">миди-бенто 850 г - 75 BYN<br>торты от 1 кг - от 95 BYN / кг</span><span class="quick-link">Торты и цены →</span></div></a></div><p class="yy-custom"><b>Не нашли нужное?</b> Напишите нам - соберем индивидуально. Обсудим в переписке или на созвоне, что еще умеет мастерская, в рамках закона и наших возможностей: еда под ваши ограничения, пошив и ремесла.</p></div>
@@ -1317,7 +1361,7 @@ footer{border-top:1px solid #ddd0ba}
 
 <section id="podarki">
         <div class="sec-head"><span class="sec-num" aria-hidden="true">01</span><h2>Новый год 2027 и подарочные наборы</h2></div>
-<p class="price-line">готовые наборы - от 45 BYN, О-сэти - от 350 BYN.</p><div class="yy-shide" aria-hidden="true"></div><div class="yy-ny-theme"><figure><img width="720" height="480" src="assets/ill-kadomatsu.svg" alt="Кадомацу - сосна, бамбук и слива к Новому году" loading="lazy" decoding="async"><figcaption><b>Кадомацу</b> - сосна, бамбук и слива у входа: долголетие, стойкость и обновление. Так в Японии встречают Новый год, тихо и с теплом.</figcaption></figure></div><div class="yy-ny-open" id="ny2027"><div class="ny-head">
+<p class="price-line">готовые наборы - от 45 BYN, О-сэти - от 350 BYN.</p><div class="yy-shide" aria-hidden="true"></div><div class="yy-ny-theme"><figure><img width="720" height="480" src="assets/ill-kadomatsu.svg" alt="Кадомацу - сосна, бамбук и слива к Новому году" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br><b>Кадомацу</b> - сосна, бамбук и слива у входа: долголетие, стойкость и обновление. Так в Японии встречают Новый год, тихо и с теплом.</figcaption></figure></div><div class="yy-ny-open" id="ny2027"><div class="ny-head">
             <p class="quick-kicker">Новый год 2027 · предзаказ до 26 декабря</p>
             <h3 id="ny-title">Подарочные наборы и торты на стевии в японской традиции</h3>
             <p>Без добавленного белого сахара (на мягкой жидкой стевии), пшеничной муки и лактозы · без свинины и свиного желатина. В каждом наборе - открытка с японской печатью ханко и сухоцвет.</p>
@@ -1450,7 +1494,7 @@ footer{border-top:1px solid #ddd0ba}
       </div>
     </section>
 
-<h3>Подарки не только еда</h3><p>Кимоно, юката, фуросики, свечи, мыло, бумага и открытки. Где на картинке иллюстрация, на ней так и написано.</p><div class="yy-gift-grid"><article class="yy-gift"><img width="600" height="400" src="assets/real-kimono-photo.svg" alt="Реальное фото: кимоно ручной работы" loading="lazy" decoding="async"><div><h3>Кимоно в подарок</h3><p>Настоящее кимоно по меркам, натуральные ткани. Подарок себе или близкому человеку.</p><p><strong>от 550 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/real-yukata-oranges.webp" alt="Юката" loading="lazy" decoding="async"><div><h3>Юката</h3><p>Легкое летнее кимоно из хлопка: дышит и выглядит празднично.</p><p><strong>400 BYN машинная · 500 BYN гибрид</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-furoshiki.svg" alt="Фуросики" loading="lazy" decoding="async"><div><h3>Фуросики</h3><p>Японский платок для упаковки подарка вместо бумаги. Малый, средний и большой 70×70 см.</p><p><strong>отдельный платок от 20 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-candles.svg" alt="Свечи ручной работы" loading="lazy" decoding="async"><div><h3>Свечи ручной работы</h3><p>Теплый свет для зимнего вечера и подарка без еды.</p><p><strong>от 8 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-soap.svg" alt="Мыло ручной работы" loading="lazy" decoding="async"><div><h3>Мыло ручной работы</h3><p>Маленький знак внимания в набор или отдельно.</p><p><strong>от 8 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-paper.svg" alt="Бумага и открытки" loading="lazy" decoding="async"><div><h3>Бумага и открытки</h3><p>Открытка с японской печатью ханко к подарку или отдельно.</p><p><strong>от 8 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article></div><section id="podbor"><div class="sec-head"><span class="sec-num" aria-hidden="true">02</span><h2>Подобрать подарок за минуту</h2></div>
+<h3>Подарки не только еда</h3><p>Кимоно, юката, фуросики, свечи, мыло, бумага и открытки. Где на картинке иллюстрация, на ней так и написано.</p><div class="yy-gift-grid"><article class="yy-gift"><img width="600" height="400" src="assets/real-kimono-photo.svg" alt="Реальное фото: кимоно ручной работы" loading="lazy" decoding="async"><div><h3>Кимоно в подарок</h3><p>Настоящее кимоно по меркам, натуральные ткани. Подарок себе или близкому человеку.</p><p><strong>от 550 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/real-yukata-oranges.webp" alt="Юката" loading="lazy" decoding="async"><div><h3>Юката</h3><p>Легкое летнее кимоно из хлопка: дышит и выглядит празднично.</p><p><strong>400 BYN машинная · 500 BYN гибрид</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-furoshiki.svg" alt="Фуросики" loading="lazy" decoding="async"><div><span class="yy-ill-label">Иллюстрация</span><h3>Фуросики</h3><p>Японский платок для упаковки подарка вместо бумаги. Малый, средний и большой 70×70 см.</p><p><strong>отдельный платок от 20 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-candles.svg" alt="Свечи ручной работы" loading="lazy" decoding="async"><div><span class="yy-ill-label">Иллюстрация</span><h3>Свечи ручной работы</h3><p>Теплый свет для зимнего вечера и подарка без еды.</p><p><strong>от 8 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-soap.svg" alt="Мыло ручной работы" loading="lazy" decoding="async"><div><span class="yy-ill-label">Иллюстрация</span><h3>Мыло ручной работы</h3><p>Маленький знак внимания в набор или отдельно.</p><p><strong>от 8 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article><article class="yy-gift"><img width="600" height="400" src="assets/ill-paper.svg" alt="Бумага и открытки" loading="lazy" decoding="async"><div><span class="yy-ill-label">Иллюстрация</span><h3>Бумага и открытки</h3><p>Открытка с японской печатью ханко к подарку или отдельно.</p><p><strong>от 8 BYN</strong></p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать в Telegram</a></div></article></div><section id="podbor"><div class="sec-head"><span class="sec-num" aria-hidden="true">02</span><h2>Подобрать подарок за минуту</h2></div>
 <p class="sec-intro">Три коротких вопроса - и покажем, с чего начать. </p>
 <form class="yy-picker" id="yy-picker">
 <fieldset><legend>1. Кому подарок?</legend>
@@ -1544,7 +1588,7 @@ f.addEventListener('change',upd);upd();})();
             </div>
           </div>
           <div class="card">
-            <span class="tag">подписка −10 %</span>
+            <span class="tag">подписка -10 %</span>
             <h3>Подписка - 4 недели · 1 человек</h3>
             <div class="card-price">900 <small>BYN за 4 недели</small></div>
             <ul>
@@ -1564,7 +1608,7 @@ f.addEventListener('change',upd);upd();})();
 <div class="yy-sell-strip" aria-label="Еще вкусного к празднику">
         <article class="yy-sell-card"><h2>Торты на 30-31 декабря</h2><p>Миди-бенто 850 г - 75 BYN. Торты от 1 кг - от 95 BYN/кг. Готовим в день выдачи, предзаказ до 26 декабря.</p><p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать торт в Telegram</a></p></article>
         <article class="yy-sell-card"><h2>Моти XXL</h2><p>Большой мягкий десерт 85-90 г, от 10 BYN за штуку. Первое знакомство мини-сетом уже на первом экране.</p><p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать моти в Telegram</a></p></article>
-        <article class="yy-sell-card"><h2>Гречневый хлеб</h2><p>Буханка около 500 г, от 15 BYN. Заказ за день, срочно в тот же день по договоренности.</p><p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать хлеб в Telegram</a></p></article></div><h3>Японские названия - картинками</h3><p>Люди покупают глазами: каждое название показано. Это иллюстрации, на каждой так и написано, реальное фото продукта - в карточках выше.</p><div class="yy-ill-grid"><figure class="yy-ill"><img width="600" height="400" src="assets/ill-dorayaki.svg" alt="Дораяки - два блинчика с пастой адзуки" loading="lazy" decoding="async"><figcaption>Дораяки - два блинчика с пастой адзуки</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-anmitsu.svg" alt="Анмицу - желе, фрукты и сладкая паста в чашке" loading="lazy" decoding="async"><figcaption>Анмицу - желе, фрукты и сладкая паста в чашке</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-melonpan.svg" alt="Мелонпан - булочка с хрустящей корочкой, дыни внутри нет" loading="lazy" decoding="async"><figcaption>Мелонпан - булочка с хрустящей корочкой, дыни внутри нет</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-anpan.svg" alt="Анпан - булочка с пастой адзуки" loading="lazy" decoding="async"><figcaption>Анпан - булочка с пастой адзуки</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-milk-bread.svg" alt="Молочный хлеб - мягкий японский хлеб" loading="lazy" decoding="async"><figcaption>Молочный хлеб - мягкий японский хлеб</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-kimono-yukata.svg" alt="Кимоно плотнее и с подкладкой, юката легкая летняя" loading="lazy" decoding="async"><figcaption>Кимоно плотнее и с подкладкой, юката легкая летняя</figcaption></figure></div><hr class="divider">
+        <article class="yy-sell-card"><h2>Гречневый хлеб</h2><p>Буханка около 500 г, от 15 BYN. Заказ за день, срочно в тот же день по договоренности.</p><p><a class="btn mini" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Заказать хлеб в Telegram</a></p></article></div><h3>Японские названия - картинками</h3><p>Люди покупают глазами: каждое название показано. Это иллюстрации, на каждой так и написано, реальное фото продукта - в карточках выше.</p><div class="yy-ill-grid"><figure class="yy-ill"><img width="600" height="400" src="assets/ill-dorayaki.svg" alt="Дораяки - два блинчика с пастой адзуки" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br>Дораяки - два блинчика с пастой адзуки</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-anmitsu.svg" alt="Анмицу - желе, фрукты и сладкая паста в чашке" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br>Анмицу - желе, фрукты и сладкая паста в чашке</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-melonpan.svg" alt="Мелонпан - булочка с хрустящей корочкой, дыни внутри нет" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br>Мелонпан - булочка с хрустящей корочкой, дыни внутри нет</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-anpan.svg" alt="Анпан - булочка с пастой адзуки" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br>Анпан - булочка с пастой адзуки</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-milk-bread.svg" alt="Молочный хлеб - мягкий японский хлеб" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br>Молочный хлеб - мягкий японский хлеб</figcaption></figure><figure class="yy-ill"><img width="600" height="400" src="assets/ill-kimono-yukata.svg" alt="Кимоно плотнее и с подкладкой, юката легкая летняя" loading="lazy" decoding="async"><figcaption><span class="yy-ill-label">Иллюстрация</span><br>Кимоно плотнее и с подкладкой, юката легкая летняя</figcaption></figure></div><hr class="divider">
 
       <!-- ================= ТОРТЫ И СЛАДКОЕ ================= -->
       <!-- ================= ПОДАРКИ И УСЛУГИ ================= -->
@@ -1589,7 +1633,7 @@ f.addEventListener('change',upd);upd();})();
   <li><strong>Пара слов о заказе.</strong> Что хочется, на какую дату, есть ли ограничения по продуктам и аллергии. Этого достаточно для начала.</li>
   <li><strong>Согласуем до предоплаты.</strong> Состав, дату, сколько нужно и итоговую цену в BYN. Чек - это бумажное или электронное подтверждение оплаты. Минимальный заказ - 40 BYN, маленькие позиции удобно добавить к основному заказу. Единственное исключение для знакомства: первый заказ одним пробным мини-сетом моти за 24 BYN при самовывозе.</li>
   <li><strong>Предоплата и чек.</strong> Заказ до 50 BYN оплачивается полностью заранее, для большей суммы обычно 50 %, остаток при получении. Евгений - плательщик НПД, чек при каждой оплате. До закупки предоплата возвращается полностью, после закупки - непотраченная часть.</li>
-  <li><strong>Получение.</strong> Самовывоз у Комаровского рынка, точный адрес после согласования заказа. Доставка не включена в цену: Яндекс Доставку или такси заказывает и оплачивает покупатель. Воскресенье - выходной, готовое выдаем по договоренности, воскресную готовку публично не обещаем.<div class="yy-logic"><p><b>Доставка одним правилом:</b> самовывоз у Комаровки основной вариант. Если нужна доставка, покупатель сам заказывает и оплачивает Яндекс Доставку или такси по тарифу сервиса, стоимость в цену еды не включена. Мы передаем заказ курьеру в согласованное время в упаковке, свежую еду нужно встретить и сразу убрать в холодильник, за время и условия перевозки после передачи отвечает курьер и покупатель, выбравший доставку.</p><p><b>Сроки:</b> хлеб за день, моти в тот же день по возможности кухни, рацион около 24 часов, торты лучше за 2-3 дня, пошив по технике от нескольких дней до 7-14 дней ручной работы. Воскресенье выходной без готовки и пошива, готовое выдаем по договоренности, исключение на конкретную дату только заранее и с наценкой x1,5-x2 только на работу.</p><p>Кухня, пошив и ремесла отдельной дверью ниже на этой странице, заказ для всех направлений один: Telegram Евгения.</p></div></li>
+  <li><strong>Получение.</strong> Самовывоз у Комаровского рынка, точный адрес после согласования заказа. Доставка не включена в цену: Яндекс Доставку или такси заказывает и оплачивает покупатель. Воскресенье - выходной, готовое выдаем по договоренности, воскресную готовку публично не обещаем.<div class="yy-logic"><p><b>Доставка одним правилом:</b> самовывоз у Комаровки основной вариант. Если нужна доставка, покупатель сам заказывает и оплачивает Яндекс Доставку или такси по тарифу сервиса, стоимость в цену еды не включена. Мы передаем заказ курьеру в согласованное время в упаковке, свежую еду нужно встретить и сразу убрать в холодильник, за время и условия перевозки после передачи отвечает курьер и покупатель, выбравший доставку.</p><p><b>Сроки:</b> хлеб за день, моти в тот же день по возможности кухни, рацион около 24 часов, торты лучше за 2-3 дня, пошив по технике от нескольких дней до 7-14 дней ручной работы. Воскресенье выходной без готовки и пошива, готовое выдаем по договоренности.</p><p>Кухня, пошив и ремесла отдельной дверью ниже на этой странице, заказ для всех направлений один: Telegram Евгения.</p></div></li>
   </ol>
   <p class="button-row"><a data-goal="order_telegram" class="btn" href="https://t.me/BlackBox91" target="_blank" rel="noopener noreferrer">Написать в Telegram</a> <a data-goal="call_click" class="btn ghost" href="tel:+375447431413">Позвонить</a></p>
   <h3>Частые вопросы</h3><div class="yy-faq"><details>
@@ -1610,7 +1654,7 @@ f.addEventListener('change',upd);upd();})();
         </details>
         <details>
           <summary>Можно ли заказать на воскресенье?</summary>
-          <div class="body">Воскресенье - наш выходной: заказы принимаем и обсуждаем в любой день, но по воскресеньям не готовим. Готовые заказы выдаем по договоренности. Воскресная готовка возможна только как заранее согласованное исключение на конкретную дату, с повышенной ставкой за работу, - возможность, срок и цену подтвердим до предоплаты.</div>
+          <div class="body">Воскресенье - наш выходной: заказы принимаем и обсуждаем в любой день, но по воскресеньям не готовим. Готовые заказы выдаем по договоренности.</div>
         </details>
         <details>
           <summary>Используете ли свинину или свиной желатин?</summary>
@@ -1642,8 +1686,8 @@ f.addEventListener('change',upd);upd();})();
               <div class="price-row"><span class="what">Сливочно-ягодные<small>11 BYN за штуку (85-90 г), сет из 4 штук - 44 BYN. Безлактозный крем, свежие ягоды и фрукты</small></span><span class="dots"></span><span class="sum"><em>11 BYN</em></span></div>
               <div class="price-row"><span class="what">«День и ночь» - шоколадный дуэт<small>12 BYN за штуку (85-90 г), сет из 4 штук - 48 BYN.</small></span><span class="dots"></span><span class="sum"><em>12 BYN</em></span></div>
               <div class="price-row"><span class="what">Ассорти (сет 4 шт.)<small>от 40 BYN за сет из 4 штук (по ценам выбранных вкусов, 10-12 BYN/шт.)</small></span><span class="dots"></span><span class="sum">от <em>40 BYN</em></span></div>
-              <div class="price-row"><span class="what">Сет моти 8 шт.<small>скидка 10 % от суммы поштучно выбранных вкусов</small></span><span class="dots"></span><span class="sum">− <em>10 %</em></span></div>
-              <div class="price-row"><span class="what">Сет моти 12 шт.<small>скидка 15 % от суммы поштучно выбранных вкусов</small></span><span class="dots"></span><span class="sum">− <em>15 %</em></span></div>
+              <div class="price-row"><span class="what">Сет моти 8 шт.<small>скидка 10 % от суммы поштучно выбранных вкусов</small></span><span class="dots"></span><span class="sum">- <em>10 %</em></span></div>
+              <div class="price-row"><span class="what">Сет моти 12 шт.<small>скидка 15 % от суммы поштучно выбранных вкусов</small></span><span class="dots"></span><span class="sum">- <em>15 %</em></span></div>
               <div class="price-row"><span class="what">Моти-торт</span><span class="dots"></span><span class="sum">120 BYN/кг</span></div>
               
             </div></details>
@@ -1658,7 +1702,7 @@ f.addEventListener('change',upd);upd();})();
             <h3>Вагаси - японская классика к чаю</h3>
             <div class="photo-gallery cols-2">
               <figure class="photo-tile">
-                <div class="photo-tile-img"><img src="assets/ill-castella.svg" alt="Иллюстрация: кастелла, мягкий японский бисквит" width="900" height="600" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Кастелла - мягкий японский бисквит к чаю"></div>
+                <div class="photo-tile-img"><img src="assets/ill-castella.svg" alt="Иллюстрация: кастелла, мягкий японский бисквит" width="900" height="600" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Кастелла - мягкий японский бисквит к чаю"></div><figcaption><span class="yy-ill-label">Иллюстрация</span><br>Кастелла - мягкий японский бисквит</figcaption>
                 </figure>
               <figure class="photo-tile">
                 <div class="photo-tile-img"><img src="assets/real-wa0136.webp" alt="Реальное фото: тарелка золотистых тайяки целиком - все рыбки в кадре" width="675" height="1200" loading="lazy" decoding="async" data-zoom tabindex="0" data-caption="Свежеиспечённые японские рыбки тайяки с начинкой - тарелка целиком"></div>
@@ -1953,7 +1997,7 @@ f.addEventListener('change',upd);upd();})();
                 </div></details>
                 <div class="note indigo"><b>Чего не шьётся:</b> европейская одежда. Только вафуку и японские текстильные изделия.</div>
               </div>
-            </div><div class="photo-gallery"></div>
+            </div>
           </div>
         </details>
               <p class="button-row"><a data-goal="telegram_click" class="btn mini" href="https://t.me/BlackBox91?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D0%BE%D1%88%D0%B8%D0%B2%20%D0%B2%20%D1%8F%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D1%82%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%B8." target="_blank" rel="noopener noreferrer">Написать в Telegram</a></p>
@@ -2178,7 +2222,7 @@ f.addEventListener('change',upd);upd();})();
             imgEl.src = src;
             imgEl.alt = target.getAttribute('alt') || cap;
             capEl.textContent = cap;
-            ctaEl.href = 'https://t.me/YUJIN_YUMEKO?text=' + encodeURIComponent('Здравствуйте! Понравилось фото на сайте («' + cap + '»). Хочу обсудить заказ.');
+            ctaEl.href = 'https://t.me/BlackBox91?text=' + encodeURIComponent('Здравствуйте! Понравилось фото на сайте («' + cap + '»). Хочу обсудить заказ.');
             dlg.showModal();
           });
           if (closeBtn) closeBtn.addEventListener('click', function () { dlg.close(); });
