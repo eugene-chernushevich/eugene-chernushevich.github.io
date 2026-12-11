@@ -1,230 +1,90 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="canonical" href="https://eugene-chernushevich.github.io/yujin-yumeko/en/">
-<link rel="alternate" hreflang="ru" href="https://eugene-chernushevich.github.io/yujin-yumeko/">
-<link rel="alternate" hreflang="en" href="https://eugene-chernushevich.github.io/yujin-yumeko/en/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Yujin &amp; Yumeko - a Japanese home that feeds you for a week">
-<meta property="og:description" content="Weekly meal plans from 110 BYN, mochi for tea from 24 BYN. Minsk, near Komarovka.">
-<meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/real-mochi-strawberry.svg?v=qa9">
-<meta property="og:url" content="https://eugene-chernushevich.github.io/yujin-yumeko/en/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Yujin & Yumeko","description":"Family workshop in Minsk: weekly meal plans, mochi and sweets for tea, buckwheat bread.","address":{"@type":"PostalAddress","addressLocality":"Minsk","addressCountry":"BY"},"telephone":"+375447431413","priceRange":"24-900 BYN","url":"https://eugene-chernushevich.github.io/yujin-yumeko/en/"}</script>
-<link rel="icon" href="../assets/logo-fan-uchiwa.svg?v=qa7">
-<title>Yujin &amp; Yumeko - a Japanese home that feeds you for a week, Minsk</title>
-<meta name="description" content="Family workshop in Minsk near Komarovka. Weekly meal plans for your body and taste, mochi and sweets for tea, buckwheat bread. No added white sugar, no wheat flour, no lactose in profile items.">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yujin &amp; Yumeko - a Japanese home in Minsk</title>
+<meta name="description" content="Family workshop in Minsk: food for a week, sweets for tea, cakes, gifts and kimono sewing. No lactose in the items where we promise it, no gluten or wheat flour, no added white sugar.">
+<link rel="icon" href="../assets/favicon.svg"><link rel="canonical" href="https://eugene-chernushevich.github.io/yujin-yumeko/en/">
+<link rel="alternate" hreflang="ru" href="https://eugene-chernushevich.github.io/yujin-yumeko/"><link rel="alternate" hreflang="en" href="https://eugene-chernushevich.github.io/yujin-yumeko/en/">
 <style>
-:root{--paper:#faf5ec;--ink:#2b2118;--soft:#6f5d4c;--accent:#b34a2e;--matcha:#5c6b3c;--card:#fffdf8;--line:#e7dbc8}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--paper);color:var(--ink);line-height:1.55}
-.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
-header{display:flex;align-items:center;gap:12px;padding:16px 20px;max-width:1060px;margin:0 auto}
-header img{width:44px;height:44px}
-header .name{font-size:20px;letter-spacing:.02em}
-header .city{color:var(--soft);font-size:14px}
-header a.order{margin-left:auto;background:var(--accent);color:#fff;text-decoration:none;padding:10px 18px;border-radius:999px;font-size:15px}
-.hero{display:grid;gap:24px;padding:12px 0 36px}
-.hero img{width:100%;height:auto;object-fit:contain;background:#f3e9d7;border-radius:18px}
-h1{font-size:clamp(30px,6vw,52px);line-height:1.12;font-weight:normal}
-h1 em{color:var(--accent);font-style:normal}
-.lead{font-size:18px;color:var(--soft);max-width:640px}
-.prices{display:flex;flex-wrap:wrap;gap:10px}
-.prices span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px}
-.prices b{color:var(--accent)}
-section{padding:34px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(24px,4vw,34px);font-weight:normal;margin-bottom:8px}
-.sub{color:var(--soft);max-width:680px;margin-bottom:22px}
-.grid{display:grid;gap:18px}
-@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}.grid2{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1.05fr .95fr;align-items:center}.hero img{height:auto}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;height:auto;object-fit:contain;background:#f3e9d7}
-.card .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{font-size:21px;font-weight:normal}
-.card p{color:var(--soft);font-size:15px}
-.meta{font-size:14px;color:var(--matcha)}
-.price{font-size:20px;margin-top:auto}
-.price small{color:var(--soft);font-size:14px}
-.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;text-align:center;padding:12px 16px;border-radius:12px;font-size:16px}
-.btn.accent{background:var(--accent)}
-.steps{display:grid;gap:14px}
-@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
-.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
-.step .n{color:var(--accent);font-size:26px}
-.rows{display:grid;gap:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.row{display:flex;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line)}
-.row:last-child{border-bottom:none}
-.row small{display:block;color:var(--soft)}
-.row .p{white-space:nowrap;font-size:18px}
-.meet{display:grid;gap:22px;align-items:center}
-@media(min-width:760px){.meet{grid-template-columns:1fr 1fr}}
-.meet img{width:100%;height:auto;object-fit:contain;background:#f3e9d7;border-radius:16px}
-details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
-summary{cursor:pointer;font-size:17px}
-details p{color:var(--soft);margin-top:8px}
-footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
-.sticky{position:fixed;left:12px;right:12px;bottom:12px;background:var(--accent);color:#fff;text-align:center;text-decoration:none;padding:16px;border-radius:14px;font-size:17px;box-shadow:0 8px 24px rgba(43,33,24,.25)}
-@media(min-width:760px){.sticky{left:auto;right:24px;bottom:24px;padding:14px 26px}}
-@media(max-width:600px){.hero{display:flex;flex-direction:column}.hero img{order:-1;height:auto}h1{font-size:29px}.lead{font-size:16px}.sticky{padding:13px;font-size:16px}header .city{display:none}header .name{font-size:16px;white-space:nowrap}header img{width:36px;height:36px}header a.order{padding:9px 14px}.hero img{height:40vh;min-height:240px}}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--matcha);outline-offset:2px}
-footer a{color:var(--accent)}
-.sticky{transform:translateY(120%);transition:transform .25s}.sticky.show{transform:none}
-
-/* compact pass 2026-12-11 */
-html,body{overflow-x:hidden;max-width:100%}
-img{max-width:100%}
-.wrap{padding:0 16px}
-section{padding:26px 0}
-.grid{gap:14px}
-.card .body{padding:14px;gap:6px}
-.row{padding:12px 14px;flex-wrap:wrap}
-.row .p{margin-left:auto}
-h2{margin-bottom:6px}.sub{margin-bottom:16px}
-.hero{gap:16px;padding:8px 0 26px}
-.btn{padding:11px 14px}
-@media(max-width:600px){
- header{padding:12px 16px;gap:8px}
- .prices{gap:8px}.prices a,.prices span{padding:7px 11px;font-size:14px}
- .row{gap:6px}.row .p{font-size:17px}
- .sticky{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}
- footer{padding-bottom:96px}
-}
-.card .price{color:var(--accent);font-weight:bold;font-size:22px}
-</style>
-</head>
-<body>
-<header>
-<img src="../assets/logo-fan-uchiwa.svg?v=qa7" alt="Uchiwa fan, the workshop sign">
-<div><div class="name">Yujin &amp; Yumeko</div><div class="city">family workshop, Minsk, near Komarovka</div></div>
-<a href="../" style="margin-left:auto;color:var(--soft);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 12px">RU</a>
-<a class="order" style="margin-left:14px" href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20to%20place%20an%20order.">Order</a>
-</header>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6efe2;color:#2c2117;font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+a{color:#9c3d20}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(246,239,226,.96);border-bottom:1px solid #e2d3b8;z-index:5}
+.nav{display:flex;align-items:center;gap:12px;padding:10px 0}.nav img{width:42px;height:42px}.brand{font-weight:bold;letter-spacing:.02em}.nav .sp{flex:1}
+.btn{display:inline-block;background:#a8431f;color:#fff!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold}
+.btn.ghost{background:transparent;color:#9c3d20!important;border:1.5px solid #a8431f}
+.hero{padding:56px 0 40px;text-align:center}.hero .fan{width:92px;height:92px}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#7a5c3a}
+h1{font-size:clamp(34px,7vw,62px);line-height:1.08;margin:14px 0 8px;font-weight:normal}
+.motto{font-size:clamp(20px,4vw,28px);color:#9c3d20;font-style:italic;margin:6px 0 18px}
+.lead{max-width:680px;margin:0 auto 22px;font-size:18px}
+.prices{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0;font-family:Arial,sans-serif}
+.pill{background:#fffaf0;border:1px solid #e2d3b8;border-radius:999px;padding:9px 16px}.pill b{color:#9c3d20}
+.heroimg{width:100%;max-height:520px;object-fit:cover;border-radius:22px;margin-top:26px}
+section{padding:52px 0 8px}h2{font-size:clamp(27px,5vw,40px);font-weight:normal;margin:0 0 8px}
+.sub{color:#6b5138;max-width:720px;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fffaf0;border:1px solid #e7d9bd;border-radius:18px;padding:18px}
+.card img{width:100%;height:190px;object-fit:cover;border-radius:12px}
+.card h3{margin:14px 0 6px;font-size:21px;font-weight:normal}.card p{margin:0 0 10px;color:#54402c}
+.price{font-family:Arial,sans-serif;font-weight:bold;color:#9c3d20;font-size:18px}
+.order{font-family:Arial,sans-serif;font-weight:bold;text-decoration:none}
+.rows{background:#fffaf0;border:1px solid #e7d9bd;border-radius:18px;padding:8px 20px}
+.row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #efe2c8}.row:last-child{border-bottom:0}
+.row .p{font-family:Arial,sans-serif;font-weight:bold;color:#9c3d20;white-space:nowrap}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.split img{width:100%;border-radius:20px;object-fit:cover}
+.note{background:#efe4cb;border-radius:18px;padding:22px}
+.seal{width:74px;height:74px}
+footer{margin-top:60px;background:#2c2117;color:#f0e4cd;padding:44px 0 110px}footer a{color:#f3c48b}
+.sticky{position:fixed;left:14px;right:14px;bottom:14px;text-align:center;z-index:6}
+.sticky a{display:block;background:#a8431f;color:#fff;text-decoration:none;padding:16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold;box-shadow:0 8px 24px rgba(44,33,23,.3)}
+@media(min-width:760px){.sticky{display:none}footer{padding-bottom:44px}}
+@media(max-width:700px){.split{grid-template-columns:1fr}.hero{padding-top:34px}section{padding-top:38px}}
+</style></head><body>
+<header><div class="wrap nav"><img src="../assets/logo-fan-uchiwa.svg" alt=""><span class="brand">Yujin &amp; Yumeko</span><span class="sp"></span><a href="../">RU</a><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20from%20Yujin%20%26%20Yumeko.">Telegram</a></div></header>
 <main class="wrap">
-<div class="hero">
-<div>
-<h1>A Japanese home that <em>feeds you for a week</em> and makes sweets for tea</h1>
-<p style="margin:10px 0 0;color:var(--accent);font-size:17px;letter-spacing:.02em">Made to treasure, warm to give, simple to gift.</p>
-<p class="lead" style="margin:16px 0">We cook for your body and taste: <b>no lactose in the items where we promise it, no gluten or wheat flour, no added white sugar.</b> Classic versions with sugar, wheat flour or regular milk can be discussed when you order.</p>
-<div class="prices">
-<a href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20the%20trial%20meal%20plan%20for%20110%20BYN." style="background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;color:var(--ink);text-decoration:none">try a meal plan <b style="color:var(--accent)">110 BYN</b></a>
-<a href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20the%20weekly%20meal%20plan%20for%20250%20BYN." style="background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;color:var(--ink);text-decoration:none">a week of food <b style="color:var(--accent)">250 BYN</b></a>
-<a href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20the%20mochi%20mini-set%20for%2024%20BYN." style="background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:15px;color:var(--ink);text-decoration:none">mochi for tea from <b style="color:var(--accent)">24 BYN</b></a>
+<div class="hero"><img class="fan" src="../assets/logo-fan-uchiwa.svg" alt="Uchiwa fan, the workshop mark">
+<p class="eyebrow">Family workshop - Minsk, near Komarovka</p>
+<h1>A Japanese home that feeds you for a week</h1>
+<p class="motto">Made to treasure, warm to give, simple to gift.</p>
+<p class="lead">We cook for your body and taste, sew kimono and build gifts. No lactose in the items where we promise it, no gluten or wheat flour, no added white sugar. Classic versions with sugar, wheat flour or regular milk can be discussed when you order.</p>
+<div class="prices"><span class="pill">trial plan <b>110 BYN</b></span><span class="pill">a week <b>250 BYN</b></span><span class="pill">mochi mini-set <b>24 BYN</b></span></div>
+<a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20try%3A%20mochi%20mini-set%2024%20BYN%20or%20trial%20plan%20110%20BYN.">Start small</a>
+<img class="heroimg" src="../assets/real-mochi-strawberry.svg" alt="Large strawberry mochi from the workshop">
 </div>
-<p style="margin-top:16px;color:var(--soft);font-size:15px">First order: mochi mini-set 24 BYN with pickup, or any order from 40 BYN (Belarusian rubles). Pickup near Komarovka, you book and pay the courier.</p>
-</div>
-<img src="../assets/real-mochi-strawberry.svg?v=qa9" alt="Large strawberry mochi with fresh strawberries and mint">
-</div>
-<section>
-<h2>Three ways to start</h2>
-<p class="sub">Not a catalogue of a hundred items, three clear things. The rest we assemble for you and price before prepayment.</p>
-<div class="grid grid3">
-<article class="card"><img src="../assets/new-rations.svg?v=qa7" alt="Weekly meal plan, containers of home food" loading="lazy" decoding="async"><div class="body">
-<h3>Food for a week</h3><p>21 portions of home food, about 5-6 kg, menu built for you: chicken, turkey, fish, meat or fully meatless.</p>
-<p class="meta">trial 3 days with sweets 110 BYN, week 250 BYN. Storage: 48-72 hours refrigerated, freeze for days 4-7</p>
-<p class="price">from 110 BYN</p>
-<a class="btn accent" href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20the%20trial%20meal%20plan%20for%20110%20BYN.">Try it</a>
-</div></article>
-<article class="card"><img src="../assets/real-mochi-mango.svg?v=qa7" alt="Mochi, soft rice cakes with filling" loading="lazy" decoding="async"><div class="body">
-<h3>Mochi for tea</h3><p>Soft rice cakes with filling, large, 85-90 g. Like a dessert, only gentler and without white sugar.</p>
-<p class="meta">first mini-set of 2 for 24 BYN, set of 4 from 44 BYN. Keeps up to 48 hours refrigerated</p>
-<p class="price">from 24 BYN</p>
-<a class="btn accent" href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20the%20mochi%20mini-set%20for%2024%20BYN.">For tea</a>
-</div></article>
-<article class="card"><img src="../assets/real-buckwheat-bread.svg?v=qa7" alt="Homemade buckwheat bread" loading="lazy" decoding="async"><div class="body">
-<h3>Bread and cookies for home</h3><p>Buckwheat bread from our own milled flour and homemade cookies without wheat flour. Everyday, for the week.</p>
-<p class="meta">bread 500 g from 15 BYN, cookies 500 g from 18 BYN. Bread is baked to order for pickup, cookies keep 7-14 days</p>
-<p class="price">from 15 BYN <small>as an add-on</small></p>
-<a class="btn accent" href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20buckwheat%20bread.">Bread please</a>
-</div></article>
-</div>
-</section>
-<section>
-<h2>First order without fear</h2>
-<p class="sub">An unfamiliar name should not scare you. A small first step, then as it goes.</p>
-<div class="steps">
-<div class="step"><div class="n">1</div><p><b>Message us on Telegram.</b> The button fills in what you chose. Add your date and restrictions.</p></div>
-<div class="step"><div class="n">2</div><p><b>We agree composition and day.</b> Every package carries ingredients, date, shelf life and allergens. Prepayment before cooking.</p></div>
-<div class="step"><div class="n">3</div><p><b>Pick up near Komarovka.</b> We meet you with tea and a small sweet gift. Then repeat at your own rhythm.</p></div>
-</div>
-</section>
-<section>
-<h2>Trusted week after week</h2>
-<p class="sub">"Ordered the strawberry mochi two days ahead, as asked. A bit pricey, but they are large, one lasted the evening"<br><b>Maria, 5 out of 5 review on Mofmarket, October 2026.</b> Castella is praised for softness, buckwheat bread for garlic toast, and the weekly plan is ordered again.</p>
-</section>
-<section>
-<h2>Meal plans in detail</h2>
-<p class="sub">Cooked and handed over whole at once. Most dishes freeze well, salads and sweets are for the first days. The menu is built for the person, not a template.</p>
-<div class="rows">
-<div class="row"><div>Trial, 3 days<small>9 main portions and 3 sweets, over 2 kg of food</small></div><div class="p">110 BYN</div></div>
-<div class="row"><div>Trial for two, 3 days<small>18 portions and 6 sweets</small></div><div class="p">210 BYN</div></div>
-<div class="row"><div>Weekly<small>21 portions, about 5-6 kg, sweets as a separate Sweet Week</small></div><div class="p">250 BYN</div></div>
-<div class="row"><div>A month of weekly plans, kitchen reserved<small>4 weekly plans, food included, your pickup day in priority</small></div><div class="p">900 BYN</div></div>
-<div class="row"><div>Sweet Week<small>cookies 500 g, yokan, a firm agar jelly, about 200 g, 2 mochi XXL</small></div><div class="p">50 BYN</div></div>
-</div>
-</section>
-<section>
-<h2>An occasion and a date</h2>
-<p class="sub">Cakes and gifts are honestly festive. Order 2-3 days ahead, we build for your date.</p>
-<div class="grid grid2">
-<article class="card"><img src="../assets/real-jelly-cake.svg?v=qa7" alt="Homemade cake" loading="lazy" decoding="async"><div class="body">
-<h3>Cakes</h3><p>Midi-bento 800-850 g for 85 BYN and cakes from 1 kg from 110 BYN per kg. No lactose, wheat flour or white sugar. Keeps up to 72 hours at +2...+6 °C.</p>
-<p class="price">from 85 BYN</p>
-<a class="btn" href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20a%20cake.">Order a cake</a>
-</div></article>
-<article class="card"><img src="../assets/ny-strawberry.svg?v=qa7" alt="Workshop gift set" loading="lazy" decoding="async"><div class="body">
-<h3>Gifts</h3><p>Sweet sets for tea from 49 BYN, New Year sets 49, 65, 69 and Warm Evening 110 BYN, O-sechi, the Japanese New Year food box, from 350 BYN. New Year pre-order by 26 December. Furoshiki wrapping by agreement: we choose the cloth for your set and confirm the price before prepayment.</p>
-<p class="price">from 49 BYN</p>
-<a class="btn" href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20a%20gift%20set.">Build a gift</a>
-</div></article>
-</div>
-</section>
-<section>
-<div class="meet">
-<img src="../assets/real-kimono.svg?v=qa7" alt="Kimono and tea, the workshop way of life" loading="lazy" decoding="async">
-<div>
+
+<section><h2>Everything the house makes</h2>
+<p class="sub">Not a catalogue of a hundred items, but clear directions. The catalogue holds 127 items and our skills about 300: the rest we assemble for you and price before prepayment.</p>
+<div class="grid"><article class="card"><img src="../assets/new-rations.svg" alt="Food for a week" loading="lazy"><h3>Food for a week</h3><p>21 portions of home food, about 5-6 kg, menu built for you: chicken, turkey, fish, meat or fully meatless. Cooked and handed over whole at once.</p><p class="price">110 / 250 BYN</p><a class="order" href="https://t.me/BlackBox91?text=I%20would%20like%20food%20for%20a%20week">Order on Telegram -&gt;</a></article><article class="card"><img src="../assets/real-mochi-strawberry.svg" alt="Sweets for tea" loading="lazy"><h3>Sweets for tea</h3><p>Large mochi 85-90 g, dorayaki, taiyaki, yokan, castella, chocolate and truffles. No added white sugar, stevia without bitterness.</p><p class="price">mochi 11/12/13 BYN</p><a class="order" href="https://t.me/BlackBox91?text=I%20would%20like%20sweets%20for%20tea">Order on Telegram -&gt;</a></article><article class="card"><img src="../assets/real-jelly-cake.svg" alt="Cakes and gifts" loading="lazy"><h3>Cakes and gifts</h3><p>Midi-bento and cakes for your date, gift sweet sets, O-sechi for New Year. Built for the occasion and budget.</p><p class="price">from 49 BYN</p><a class="order" href="https://t.me/BlackBox91?text=I%20would%20like%20a%20cake%20or%20a%20gift">Order on Telegram -&gt;</a></article><article class="card"><img src="../assets/real-haori-jacquard.svg" alt="Sewing: kimono, yukata, haori" loading="lazy"><h3>Sewing: kimono, yukata, haori</h3><p>Wafuku made to measure from natural fabrics, fitting with tea in Minsk. Work without fabric, fabric is a separate line, we help you choose.</p><p class="price">haori from 380 BYN</p><a class="order" href="https://t.me/BlackBox91?text=Ask%20about%20sewing">Order on Telegram -&gt;</a></article><article class="card"><img src="../assets/ill-en-candles.svg" alt="Quiet things for home" loading="lazy"><h3>Quiet things for home</h3><p>Handmade candles, soap and paper. Small things that make a home warmer. Illustration, composition and price confirmed before prepayment.</p><p class="price">by composition</p><a class="order" href="https://t.me/BlackBox91?text=Ask%20about%20candles%2C%20soap%20and%20paper">Order on Telegram -&gt;</a></article><article class="card"><img src="../assets/real-buckwheat-bread.svg" alt="Bread and cookies" loading="lazy"><h3>Bread and cookies</h3><p>Buckwheat bread from flour we mill ourselves and homemade cookies without wheat flour. Everyday, as an add-on to an order.</p><p class="price">bread from 15 BYN</p><a class="order" href="https://t.me/BlackBox91?text=I%20would%20like%20bread%20and%20cookies">Order on Telegram -&gt;</a></article></div></section>
+
+<section><div class="split"><div><p class="eyebrow">For New Year</p>
+<h2>Simple to gift: anything at all</h2>
+<p>A New Year gift here is not only a box of sweets. A food box for 49, 65, 69, 110 or 130 BYN, a cake for the date, O-sechi, candles and soap, a yukata or an insulated haori. Tell us the occasion and budget, the workshop builds the rest. Furoshiki wrapping by agreement: we choose the cloth for the gift and confirm the price before prepayment.</p>
+<a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20a%20New%20Year%20gift%2C%20occasion%20and%20budget%20below.">Build a gift</a></div>
+<img src="../assets/ny-strawberry.svg" alt="New Year set from the workshop" loading="lazy"></div></section>
+
+<section><h2>Prices, openly</h2>
+<p class="sub">The price is final, everything is included except delivery and sewing fabric. Every order is built individually for the person.</p>
+<div class="rows"><div class="row"><span>Trial plan, 3 days, 9 portions and 3 sweets</span><span class="p">110 BYN</span></div><div class="row"><span>Trial for two, 18 portions and 6 sweets</span><span class="p">210 BYN</span></div><div class="row"><span>Weekly plan, 21 portions, about 5-6 kg</span><span class="p">250 BYN</span></div><div class="row"><span>Subscription: kitchen reserved for a month, 4 weekly plans</span><span class="p">900 BYN</span></div><div class="row"><span>Sweet Week: cookies, yokan and 2 mochi XXL</span><span class="p">50 BYN</span></div><div class="row"><span>Mochi mini-set, 2 pcs, first taste with pickup</span><span class="p">24 BYN</span></div><div class="row"><span>Mochi XXL, 85-90 g</span><span class="p">11/12/13 BYN</span></div><div class="row"><span>New Year and gift sets</span><span class="p">49/65/69/110/130 BYN</span></div><div class="row"><span>Midi-bento cake, 800-850 g</span><span class="p">85 BYN</span></div><div class="row"><span>Cakes from 1 kg</span><span class="p">from 110 BYN/kg</span></div><div class="row"><span>Haori: plain / lined / insulated / premium</span><span class="p">380/650/800/from 1000 BYN</span></div><div class="row"><span>Yukata / kimono / obi, work without fabric</span><span class="p">from 400 / from 600 / 120 BYN</span></div></div></section>
+
+<section><div class="split"><img src="../assets/real-haori-flat.svg" alt="Insulated haori from natural jacquard, whole garment" loading="lazy">
+<div><p class="eyebrow">A workshop case</p>
+<h2>The haori that travelled to Britain</h2>
+<p>An insulated haori from natural jacquard with dragons and pagodas, natural viscose lining, the hostess embroidered mark. Work 1000 BYN, with fabric the client paid about 1700-1800 BYN. We helped choose the fabric, the fitting came with tea. That is how we sew: a thing for years, not for a season.</p>
+<a class="order" href="https://t.me/BlackBox91?text=Hello%21%20Asking%20about%20sewing%20a%20haori%2C%20kimono%20or%20yukata.">Ask about your sewing -&gt;</a></div></div></section>
+
+<section><div class="note"><img class="seal" src="../assets/shiba-hanko.svg" alt="Genshi-san, the shiba inu, guardian of the house">
 <h2>A meeting, not a handover</h2>
-<p class="sub">Yumeko meets you in kimono as the hostess of the house. Tea at fittings and pickup, a small sweet gift, the Japanese way of life as an experience, not only a product. The workshop is named in her honour, and the Japanese concept exists thanks to her.</p>
-<p class="sub">The quiet room of the house: yukata sewing from 400 BYN and kimono from 600 BYN for work without fabric, handmade candles, soap and paper. By agreement, with a fitting in Minsk.</p><p><a class="btn" href="https://t.me/BlackBox91?text=Hello!%20I%20am%20interested%20in%20sewing.">Ask about sewing</a></p>
-</div>
-</div>
-</section>
-<section>
-<h2>Items and prices</h2>
-<p class="sub">What people order most, with real photos. The price stands out, the button fills the item and price into Telegram. The rest of our range we assemble for you and price before prepayment.</p>
-<div class="grid grid3">
-<article class="card"><img src="../assets/real-mochi-strawberry.svg?v=qa7" alt="Mochi mini-set, 2 pcs" loading="lazy" decoding="async"><div class="body"><h3>Mochi mini-set, 2 pcs</h3><p>A first taste: soft rice cakes with filling, any flavours.</p><p class="meta">85-90 g each, keeps up to 48 hours, pickup</p><p class="price">24 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Mochi%20mini-set%2C%202%20pcs%2C%2024%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-mochi-mango.svg?v=qa7" alt="Mochi XXL" loading="lazy" decoding="async"><div class="body"><h3>Mochi XXL</h3><p>Large rice cakes: azuki, sweet potato, coffee, cream and berries, chocolate duo.</p><p class="meta">85-90 g, set of 4 for 44, 48 and 52 BYN, keeps up to 48 hours</p><p class="price">11-13 BYN each</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Mochi%20XXL%2C%2011-13%20BYN/%D1%88%D1%82.">Order</a></div></article>
-<article class="card"><img src="../assets/real-taiyaki.svg?v=qa7" alt="Dorayaki and taiyaki" loading="lazy" decoding="async"><div class="body"><h3>Dorayaki and taiyaki</h3><p>Dorayaki two pancakes with azuki, taiyaki a fish-shaped waffle with filling.</p><p class="meta">Sets of 4+ of one kind</p><p class="price">5 BYN each</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Dorayaki%20and%20taiyaki%2C%205%20BYN/%D1%88%D1%82.">Order</a></div></article>
-<article class="card"><img src="../assets/real-yokan.svg?v=qa7" alt="Yokan, about 200 g" loading="lazy" decoding="async"><div class="body"><h3>Yokan, about 200 g</h3><p>Firm agar jelly: Kuro azuki and Ringo apple, no gelatin.</p><p class="meta">Keeps 10-14 days</p><p class="price">13-15 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Yokan%2C%20about%20200%20g%2C%2013-15%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-truffles.svg?v=qa7" alt="Chocolate and truffles" loading="lazy" decoding="async"><div class="body"><h3>Chocolate and truffles</h3><p>A cacao bar with stevia and rich truffles, coconut or nut.</p><p class="meta">Bar 90-100 g, truffles set of 10 for 60 BYN, keeps 7-14 days</p><p class="price">from 6 BYN each</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Chocolate%20and%20truffles%2C%20%D0%BE%D1%82%206%20BYN/%D1%88%D1%82.">Order</a></div></article>
-<article class="card"><img src="../assets/real-buckwheat-bread.svg?v=qa7" alt="Buckwheat bread, 500 g" loading="lazy" decoding="async"><div class="body"><h3>Buckwheat bread, 500 g</h3><p>Classic from green buckwheat we mill ourselves, tender Soft, Grain and Fiber with seeds.</p><p class="meta">Order 1 day ahead, baked for pickup</p><p class="price">15-19 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Buckwheat%20bread%2C%20500%20g%2C%2015-19%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-cookies.svg?v=qa7" alt="Cookies, 500 g" loading="lazy" decoding="async"><div class="body"><h3>Cookies, 500 g</h3><p>Coconut, rice, oat biscuits, curd and oat, matcha and assorted.</p><p class="meta">No wheat flour, keeps 7-14 days</p><p class="price">18-24 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Cookies%2C%20500%20g%2C%2018-24%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-ramen.svg?v=qa7" alt="Ramen" loading="lazy" decoding="async"><div class="body"><h3>Ramen</h3><p>Rich broth, our own noodles, egg and greens. Lunch in one bowl.</p><p class="meta">Cooked fresh to order</p><p class="price">22 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Ramen%2C%2022%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-miso-bowls.svg?v=qa7" alt="Miso soup" loading="lazy" decoding="async"><div class="body"><h3>Miso soup</h3><p>A light dashi soup with miso, tofu and seaweed.</p><p class="meta">Cooked fresh to order</p><p class="price">8 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Miso%20soup%2C%208%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-jelly-cake.svg?v=qa7" alt="Midi bento cake" loading="lazy" decoding="async"><div class="body"><h3>Midi bento cake</h3><p>A compact cake for 4-6 people: sponge, lactose-free cream, seasonal berries.</p><p class="meta">800-850 g, keeps up to 72 hours, order 2-3 days ahead</p><p class="price">85 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Midi%20bento%20cake%2C%2085%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-dango-gift.svg?v=qa10" alt="Gift sets" loading="lazy" decoding="async"><div class="body"><h3>Gift sets</h3><p>Sweets for tea in calm packaging, New Year sets and O-sechi, the Japanese New Year food box.</p><p class="meta">Sets 49, 65, 69 and Warm Evening 110 BYN, O-sechi from 350 BYN, furoshiki wrapping by agreement</p><p class="price">from 49 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Gift%20sets%2C%20%D0%BE%D1%82%2049%20BYN.">Order</a></div></article>
-<article class="card"><img src="../assets/real-kimono-photo.svg?v=qa7" alt="Wafuku sewing" loading="lazy" decoding="async"><div class="body"><h3>Wafuku sewing</h3><p>Yukata and kimono made to measure, fitting with tea. Work without fabric, fabric is a separate line.</p><p class="meta">Yukata from 400 BYN, kimono from 600 BYN, obi 120 BYN</p><p class="price">from 120 BYN</p><a class="btn" href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%3A%20Wafuku%20sewing%2C%20%D0%BE%D1%82%20120%20BYN.">Order</a></div></article>
-</div>
-<div class="rows" style="margin-top:18px"><div class="row"><div>Katsu with a side<small>a chicken cutlet in panko crumbs</small></div><div class="p">20 BYN</div></div><div class="row"><div>Gyoza, 8 pcs<small>Japanese dumplings, handed over ready to eat</small></div><div class="p">16 BYN</div></div><div class="row"><div>Onigiri<small>rice triangles with filling in nori</small></div><div class="p">7 BYN each</div></div><div class="row"><div>Castella<small>Japanese sponge cake from Nagasaki, soft and gently sweet</small></div><div class="p">25 BYN</div></div><div class="row"><div>Fritters and syrniki<small>from lactose-free curd</small></div><div class="p">14 BYN</div></div><div class="row"><div>Cakes from 1 kg<small>classic from 110 BYN/kg, mochi cake 120 BYN/kg, art cake Island 1.2 kg 130 BYN</small></div><div class="p">from 110 BYN/kg</div></div><div class="row"><div>Kids sweets with stevia<small>a set of 10 for 50 BYN, 20 for 100 BYN</small></div><div class="p">5 BYN each</div></div><div class="row"><div>Candles, soap, paper<small>quiet handmade things for home, priced before prepayment</small></div><div class="p">by contents</div></div></div>
-</section>
-<section>
-<h2>Common questions</h2>
-<details><summary>I have an allergy or restrictions, is this for me?</summary><p>Tell us your restrictions before ordering, we build the composition for you and honestly say what we can and cannot do. By default, no added white sugar, no wheat flour and no lactose in the items where we promise it. If classic versions with sugar, wheat flour or regular milk suit you and you would like them, we can discuss it when you order. With severe coeliac disease or severe trace allergy we will decline for your safety: ours is a home kitchen, not a sterile zone.</p></details>
-<details><summary>Is this medical nutrition?</summary><p>No. It is tasty home food where restrictions are a normal feature of the kitchen. We do not promise treatment or calorie counts.</p></details>
-<details><summary>How fast?</summary><p>Mochi the same day by agreement, bread in 1 day, weekly plan in about 24 hours, cakes better 2-3 days ahead. Sunday is a day off, ready items by agreement.</p></details>
-<details><summary>Delivery?</summary><p>Pickup near Komarovka, exact address after we agree your order. Or you order and pay for Yandex delivery or a taxi yourself, delivery is not included in the price.</p></details>
-<details><summary>Minimum order and delivery cost?</summary><p>Minimum 40 BYN, the only exception is the first mochi mini-set for 24 BYN with pickup. Bread and cookies are add-ons to a main order. You book and pay Yandex delivery or a taxi at the service tariff, delivery is not included in the food price.</p></details>
-<details><summary>Payment?</summary><p>Orders up to 50 BYN in full in advance, larger orders usually 50% and the rest on pickup. Before we buy ingredients prepayment is fully refundable, after that the unspent part. We work officially under the Belarusian NPD self-employment tax, receipt with every payment. Orders are taken by Eugene.</p></details>
-</section>
+<p>Yumeko meets you in kimono as the hostess of the house: tea at fittings and pickup, a small sweet gift, the Japanese way of life as an experience, not only a product. The workshop is named in her honour, the Japanese concept exists thanks to her. And Genshi-san, our shiba inu, is the guardian of the house and its seal.</p>
+<p>Composition, honestly: by default no added white sugar, wheat flour or lactose in the items where we promise it, clean ingredients, every package with ingredients, date, shelf life and allergens. We use no pork and no almond. With severe coeliac disease or severe trace allergy we will decline for your safety: a home kitchen, not a sterile zone.</p></div></section>
+
+<section><h2>How to order</h2><div class="grid">
+<article class="card"><h3>1. Message Eugene</h3><p>Buttons on this page fill the item into Telegram for you. Add your date and restrictions.</p></article>
+<article class="card"><h3>2. We agree composition and day</h3><p>Minimum 40 BYN, the only exception is the first mochi mini-set 24 BYN with pickup. Prepayment before cooking, an NPD receipt with every payment.</p></article>
+<article class="card"><h3>3. Pick up near Komarovka</h3><p>Exact address after we agree your order. Delivery is not included: you book and pay Yandex delivery or a taxi yourself. Sunday is a day off, ready items by agreement.</p></article>
+</div></section>
 </main>
-<footer><div class="wrap">
-<p>Yujin &amp; Yumeko, family workshop, Minsk, near Komarovka.</p>
-<p style="color:var(--accent)">Made to treasure, warm to give, simple to gift.</p>
-<p>Order: <a href="https://t.me/BlackBox91">Telegram @BlackBox91</a>, <a href="tel:+375447431413">phone, WhatsApp and Viber +375 44 743-14-13</a>.</p>
-<p><a href="https://instagram.com/yujin.yumeko">Instagram @yujin.yumeko</a>, channel for regulars after the first order <a href="https://t.me/YUJIN_YUMEKO">@YUJIN_YUMEKO</a>.</p>
+<footer><div class="wrap"><p><b>Yujin &amp; Yumeko</b> - Made to treasure, warm to give, simple to gift.</p>
+<p>Orders are taken by Eugene: <a href="https://t.me/BlackBox91">Telegram @BlackBox91</a>, <a href="tel:+375447431413">+375 44 743-14-13</a> (WhatsApp, Viber).</p>
+<p>After your first order we invite you to the quiet house channel: <a href="https://t.me/YUJIN_YUMEKO">@YUJIN_YUMEKO</a>. Instagram: <a href="https://www.instagram.com/yujin.yumeko/">@yujin.yumeko</a>.</p>
 </div></footer>
-<a class="sticky" href="https://t.me/BlackBox91?text=Hello!%20I%20would%20like%20to%20place%20an%20order.">Order on Telegram</a>
-<script>addEventListener("scroll",function(){document.querySelector(".sticky").classList.toggle("show",scrollY>600)},{passive:true})</script>
-</body>
-</html>
+<div class="sticky"><a href="https://t.me/BlackBox91?text=Hello%21%20I%20would%20like%20to%20order%20from%20Yujin%20%26%20Yumeko.">Order on Telegram</a></div>
+</body></html>
