@@ -13,7 +13,7 @@ header{position:sticky;top:0;background:#f6efe2;border-bottom:1px solid #e2d3b8;
 .nav{display:flex;align-items:center;gap:8px;padding:10px 6px;min-width:0}.nav img{width:34px;height:34px;flex:none;margin:2px 0 2px 2px}.brand{font-weight:bold;letter-spacing:.01em;white-space:nowrap}.lang{display:inline-flex;align-items:center;justify-content:center;min-width:48px;min-height:44px;font-family:Arial,sans-serif;font-weight:bold;text-decoration:none}.nav .btn{padding:10px 14px;flex:none}.nav .sp{flex:1}
 .btn{display:inline-block;background:#a8431f;color:#fff!important;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:bold}
 .btn.ghost{background:transparent;color:#9c3d20!important;border:1.5px solid #a8431f}
-.btn.catalog{display:inline-flex;align-items:center;justify-content:center;min-height:58px;max-width:calc(100vw - 40px);padding:15px 24px;white-space:nowrap;font-size:clamp(14px,4.1vw,17px);background:#2c2117;color:#fffaf0!important;border:2px solid #c9974f;border-radius:999px;letter-spacing:.01em;box-shadow:0 10px 26px rgba(44,33,23,.28)}
+.btn.catalog{display:inline-flex;align-items:center;justify-content:center;min-height:58px;max-width:calc(100vw - 40px);padding:15px 24px;white-space:nowrap;font-size:clamp(11px,3.4vw,17px);background:#2c2117;color:#fffaf0!important;border:2px solid #c9974f;border-radius:999px;letter-spacing:.01em;box-shadow:0 10px 26px rgba(44,33,23,.28)}
 .hero{padding:56px 0 40px;text-align:center}.hero .fan{width:92px;height:92px}
 .eyebrow{font-family:Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:#7a5c3a}
 h1{font-size:clamp(34px,7vw,62px);line-height:1.08;margin:14px 0 8px;font-weight:normal}
@@ -44,6 +44,7 @@ footer{margin-top:44px;background:#2c2117;color:#f0e4cd;padding:36px 0 84px}foot
 @media(min-width:760px){.sticky{display:none}body{padding-bottom:0}footer{padding-bottom:44px}.qrbox{display:block;margin-top:18px}.qrbox img{width:112px;height:112px;background:#fffaf0;padding:8px;border-radius:12px}.qrbox p{margin:6px 0 0;font-size:14px}}
 @media(max-width:700px){.split{grid-template-columns:1fr}.hero{padding:12px 0 4px}.hero .fan{width:54px;height:54px}h1{font-size:31px}.motto{font-size:19px;margin-bottom:10px}.lead{font-size:16px;margin-bottom:14px}.prices{margin:12px 0;gap:7px}a.pill{padding:9px 12px;font-size:14px}.brand{font-size:15px}.nav .btn{padding:9px 12px;font-size:14px}section{padding-top:24px}.rows{padding:4px 16px}.row{flex-direction:column;gap:2px;padding:12px 0}.row .p{white-space:normal}.card img{height:200px}footer .flink{display:flex;align-items:center;justify-content:flex-start;gap:6px;flex-wrap:wrap;min-height:48px}}
 img{max-width:100%;height:auto} .split img{aspect-ratio:4/3;height:auto} .split img.haoriimg{aspect-ratio:1000/1208;height:auto;object-fit:cover;object-position:center} .labelrow{display:flex;align-items:center;gap:14px;clear:both} .labelrow img{flex:none} .card img{aspect-ratio:4/3;height:190px} @media(max-width:700px){.heroimg{aspect-ratio:4/3;max-height:420px;margin-top:18px}.card img{height:200px}footer p:first-child{text-wrap:balance}}
+.card h3.pickup{white-space:nowrap;font-family:Arial,sans-serif;font-weight:bold;font-size:clamp(11.5px,3.25vw,12.6px);color:#9c3d20;margin-top:22px}.steps .card{padding-left:14px;padding-right:14px}@media(max-width:700px){.btn.catalog{padding:15px 16px}.eyebrow{font-size:11px;letter-spacing:.12em}}
 footer .flink{margin:2px 0}footer .flink a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;margin:0 -2px}.labelrow{background:#efe4cb;border-radius:16px;padding:12px}.labelrow span{flex:1}
 </style></head><body>
 <header><div class="wrap nav"><img src="assets/logo-fan-uchiwa.svg" alt=""><span class="brand">Yujin &amp; Yumeko</span><span class="sp"></span><a class="lang" href="en/" aria-label="English version">EN</a><a class="btn" href="https://t.me/WithloveHabiba">Telegram</a></div></header>
@@ -54,7 +55,7 @@ footer .flink{margin:2px 0}footer .flink a{display:inline-flex;align-items:cente
 <p class="motto">Дорого, тепло, подарить просто.</p>
 <p class="lead">Готовим под ваши вкусы и ограничения, шьем кимоно и собираем подарки. Без лактозы в профильных позициях, без глютена и пшеничной муки, без добавленного белого сахара. Классику с сахаром, пшеничной мукой или обычным молоком обсудим при заказе.</p>
 <div class="prices"><a class="pill" href="https://t.me/WithloveHabiba">пробный рацион&nbsp;<b>110 BYN</b></a><a class="pill" href="https://t.me/WithloveHabiba">неделя&nbsp;<b>250 BYN</b></a><a class="pill" href="https://t.me/WithloveHabiba">мини-сет моти&nbsp;<b>24 BYN</b></a></div>
-<p style="font-size:14px;color:#6b5138;margin:0 0 14px">Минимум заказа 40 BYN, исключения: мини-сет за 24 для первого знакомства при самовывозе и хлеб от 2 буханок отдельным заказом.</p>
+<p style="font-size:14px;color:#6b5138;margin:0 0 14px">Минимум заказа 40 BYN, исключения: мини-сет за 24 BYN для первого знакомства при самовывозе и хлеб от 2 буханок отдельным заказом.</p>
 <a class="btn" href="https://t.me/WithloveHabiba">Заказать мини-сет за 24 BYN</a>
 <img class="heroimg" src="assets/hero-v4.svg" width="1200" height="800" alt="Красные клубничные моти мастерской в упаковке, с клубникой и мятой">
 </div>
@@ -88,10 +89,10 @@ footer .flink{margin:2px 0}footer .flink a{display:inline-flex;align-items:cente
 <p>Yumeko встречает в кимоно как хозяйка дома: чай при примерке и выдаче, маленький сладкий подарок, японский уклад как опыт, а не только товар. Название мастерской дано в ее честь, японский концепт существует благодаря ей. А Генши-сан, наша сиба-ину, хранитель дома и его печать.</p>
 <p>Про состав скажем прямо: состав без лишнего, на каждой упаковке состав, дата, срок и аллергены. Свинины, миндаля и ананаса у нас нет. При тяжелой целиакии и тяжелой аллергии на следы откажем ради вашей безопасности: домашняя кухня, не стерильная зона.</p></div></section>
 
-<section><h2>Как заказать</h2><div class="grid">
+<section><h2>Как заказать</h2><div class="grid steps">
 <article class="card"><h3>1. Напишите Yumeko в Telegram</h3><p>Нажмите кнопку и напишите заказ в личных сообщениях Telegram: что хотите, дату и свои ограничения. Yumeko: +375 44 573-25-29, к этому номеру привязаны Telegram, WhatsApp и Viber, Telegram @WithloveHabiba.</p></article>
 <article class="card"><h3>2. Согласуем состав и день</h3><p>Минимум 40 BYN, исключения: первый мини-сет моти 24 BYN при самовывозе и хлеб отдельным заказом от 2 буханок, можно разных видов, печем сразу по две, у нас две формы; одна буханка - к другому заказу. Оплата так: заказы до 50 BYN полностью, от 50 до 150 BYN - 50 процентов при подтверждении, остальное при получении. Крупные заказы, рационы и пошив: бюджет на продукты или материалы полностью плюс 50 процентов за работу. Чек при каждой оплате.</p></article>
-<article class="card"><h3>3. Заберите у Комаровки</h3><p>Точный адрес после согласования заказа. Доставка в цену не включена: Яндекс доставку или такси вы заказываете и оплачиваете сами. Заказы принимаем в любой день, дату выдачи подтверждаем при заказе.</p></article>
+<article class="card"><h3 class="pickup">3. Самовывоз: ул. Веры Хоружей, у Комаровки</h3><p>Точный адрес после согласования заказа. Доставка в цену не включена: Яндекс доставку или такси вы заказываете и оплачиваете сами. Заказы принимаем в любой день, дату выдачи подтверждаем при заказе.</p></article>
 </div></section>
 
 <section><div class="note"><h2>Повторить как в прошлый раз</h2>
