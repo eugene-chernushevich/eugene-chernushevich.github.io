@@ -1,83 +1,227 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Yujin &amp; Yumeko - a Japanese house in Minsk: weekly meals, mochi, cakes, kimono</title>
-<meta name="description" content="A Japanese house in Minsk near Komarovka. Mochi mini set 24 BYN, trial meals 110 BYN, weekly meals 250 BYN, midi-bento 85 BYN, gift sets from 49 BYN, haori from 380 BYN and kimono from 600 BYN. Catalogue of 126 items.">
-<link rel="icon" href="../assets/favicon.svg"><meta property="og:title" content="Yujin &amp; Yumeko"><meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/og-yujin-yumeko.jpg">
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yujin &amp; Yumeko - a Japanese house in Minsk</title>
+<meta name="description" content="A Japanese house in Minsk near Komarovka. Weekly meals, sweets without white sugar, lactose or gluten, haori and kimono sewn to measure.">
+<meta property="og:title" content="Yujin &amp; Yumeko - a Japanese house in Minsk">
+<meta property="og:description" content="A Japanese house in Minsk near Komarovka. Weekly meals, sweets without white sugar, lactose or gluten, haori and kimono sewn to measure.">
+<meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/og-yujin-yumeko.jpg">
+<link rel="icon" href="../assets/logo-fan-uchiwa.svg">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#faf6ef;color:#2e2a24;line-height:1.55}
-a{color:inherit}img{max-width:100%;display:block}
-.top{background:#2e2a24;color:#faf6ef;text-align:center;padding:10px 16px;font-size:15px}
-.top a{color:#e8c98a}
-header{position:sticky;top:0;z-index:20;background:#faf6ef;border-bottom:1px solid #e5dccb;padding:10px 16px;display:flex;align-items:center;gap:12px}
-header img{width:42px;height:42px}header .brand{font-size:20px;font-weight:700;line-height:1.1}header .brand small{display:block;font-size:12px;font-weight:400;color:#7a6f5d}
-header nav{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.btn{display:inline-block;padding:13px 20px;border-radius:999px;background:#2e2a24;color:#faf6ef;text-decoration:none;font-size:16px;border:1px solid #2e2a24;text-align:center}
-.btn.light{background:#fff;color:#2e2a24}.btn.gold{background:#b98a3e;border-color:#b98a3e;color:#fff}
-.hero{max-width:1080px;margin:auto;padding:36px 20px 10px;text-align:center}
-.hero .logo{width:110px;margin:auto}.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:#8a7a5c}
-h1{font-size:clamp(38px,7vw,64px);line-height:1.08;margin:12px 0}h2{font-size:clamp(30px,5vw,44px);margin:0 0 8px}h3{font-size:24px;margin:14px 0 6px}
-.lead{font-size:20px;max-width:760px;margin:14px auto}.facts{font-size:17px;color:#5d5342;max-width:820px;margin:10px auto}
-.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0}.badge{background:#efe6d4;border:1px solid #ddd0b8;padding:8px 14px;border-radius:999px;font-size:15px}
-.hero img.main{width:100%;max-height:560px;object-fit:cover;border-radius:24px;margin:22px 0}
-.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:18px 0}.note{color:#7a6f5d;font-size:15px}
-.anchors{position:sticky;top:63px;z-index:15;background:#faf6ef;border-bottom:1px solid #e5dccb;overflow-x:auto;white-space:nowrap;padding:10px 12px;text-align:center}
-.anchors a{display:inline-block;margin:0 6px;padding:9px 16px;background:#fff;border:1px solid #ddd0b8;border-radius:999px;text-decoration:none}
-section{max-width:1080px;margin:auto;padding:44px 20px 8px}.sub{color:#5d5342;font-size:18px;max-width:820px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:22px}
-.card{background:#fff;border:1px solid #e5dccb;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.card img{width:100%;height:220px;object-fit:cover}.card .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
-.price{font-size:22px;font-weight:700;color:#8a6420}.card p{margin:0;color:#4c4436}.card .btn{margin-top:auto}
-.tag{font-size:13px;color:#8a7a5c;text-transform:uppercase;letter-spacing:.08em}
-.catalog{background:#2e2a24;color:#faf6ef;border-radius:24px;padding:32px 24px;text-align:center;margin-top:28px}
-.catalog p{color:#e8dfcf}
-.quiz{background:#fff;border:1px solid #e5dccb;border-radius:24px;padding:28px 22px;margin-top:22px}
-.qbtn{display:block;width:100%;margin:10px 0;padding:16px;border-radius:14px;border:1px solid #ddd0b8;background:#faf6ef;font-family:inherit;font-size:18px;cursor:pointer;text-align:left}
-.progress{height:8px;background:#efe6d4;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:#b98a3e;width:33%;transition:.3s}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:20px}.step{background:#fff;border:1px solid #e5dccb;border-radius:18px;padding:20px}
-.trust{background:#efe6d4;border-radius:20px;padding:24px;margin-top:24px}
-footer{max-width:1080px;margin:auto;padding:44px 20px 110px;text-align:center}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:#faf6ef;border-top:1px solid #ddd0b8;padding:10px;display:flex;gap:10px;z-index:30}.sticky a{flex:1}
-.heroes{padding-top:28px}.hero-card{border:2px solid #d9c49a}.hero-card img{height:260px}.hero-card .price{font-size:26px}.hero-card.seasonal{background:#fffaf0}@media(min-width:900px){.heroes .grid{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:760px){.sticky{display:none}footer{padding-bottom:44px}}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--indigo:#141f3d;--paper:#f2e7cd;--ink:#2a2118;--gold:#c49a3f;--gold2:#e3c37a;--aka:#a83226;--muted:#6f6046}
+html{scroll-behavior:smooth}
+body{background:#0d152e;color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.55}
+.book{max-width:480px;margin:0 auto;background:var(--paper);box-shadow:0 0 60px rgba(0,0,0,.6);overflow:hidden;padding-bottom:92px}
+.hero{position:relative;color:#f6ecd2}
+.hero img.bg{width:100%;height:720px;object-fit:cover;object-position:center 30%;display:block}
+.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,21,46,.72),rgba(13,21,46,.25) 34%,rgba(13,21,46,0) 55%,rgba(13,21,46,.55))}
+.hero .in{position:absolute;inset:0;padding:22px 24px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2)}
+.brand{display:flex;align-items:center;gap:11px}
+.brand img{width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background-color:rgba(246,236,210,.92);padding:2px}
+.top b{font-size:17px;letter-spacing:.06em;text-transform:none;color:#f6ecd2}
+.top a{color:var(--gold2);text-decoration:none}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:14px 0}
+.kicker{display:flex;align-items:center;gap:12px;white-space:nowrap;letter-spacing:.17em;text-transform:uppercase;font-size:11px;color:var(--gold2);margin-top:64px;text-shadow:0 1px 8px rgba(0,0,0,.85)}
+.kicker:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+h1{font-size:52px;line-height:1.04;font-weight:600;margin:14px 0 16px;text-shadow:0 2px 18px rgba(0,0,0,.55);text-wrap:balance}
+.lead{font-size:19.5px;text-shadow:0 1px 10px rgba(0,0,0,.75)}
+.lead span{display:block}
+.hero .sp{flex:1}
+.btns{display:flex;gap:10px}
+.btn{flex:1;text-align:center;padding:16px 8px;text-decoration:none;font-size:16px;border:1px solid var(--gold)}
+.btn.main{background:var(--aka);border-color:var(--aka);color:#fff}
+.btn.ghost{background:rgba(13,21,46,.55);color:#f6ecd2}
+.hanko{position:absolute;right:22px;top:104px;width:54px;height:54px;background:var(--aka);color:#fff;border-radius:7px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;transform:rotate(4deg);box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.hanko span{font-size:20px;line-height:1}
+.facts-strip{display:flex;flex-direction:column;background:#faf3df;border-bottom:1px solid var(--gold);padding:16px 24px 14px}
+.facts-strip span{font-size:16px;color:var(--indigo);padding:5px 0 5px 28px;position:relative;text-wrap:balance}
+.facts-strip span img{position:absolute;left:0;top:8px;width:17px;height:17px;border-radius:50%}
+.illus-note{font-size:12px;color:var(--muted);font-style:italic;padding:10px 24px 0}
+section{padding:46px 24px 6px;position:relative}
+.num{color:var(--aka);letter-spacing:.3em;font-size:11.5px;text-transform:uppercase;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.num:after{content:"";flex:1;height:1px;background:var(--gold)}
+.num img{width:30px;height:30px;border-radius:50%;flex:0 0 30px}
+h2{font-size:34px;color:var(--indigo);line-height:1.12;margin:10px 0;font-weight:600;text-wrap:balance}
+.sub{color:var(--muted);font-size:15.5px;margin-bottom:24px;text-wrap:pretty}
+.jp{writing-mode:vertical-rl;position:absolute;right:8px;top:110px;color:rgba(20,31,61,.30);letter-spacing:.4em;font-size:15px}
+.card{background:#faf3df;border:1px solid var(--gold);outline:1px solid rgba(196,154,63,.45);outline-offset:5px;margin:0 6px 34px;box-shadow:0 14px 30px rgba(42,33,24,.16)}
+.card img{width:100%;height:252px;object-fit:cover;display:block}
+.card .in{padding:20px 20px 22px}
+.tag{color:var(--aka);letter-spacing:.22em;text-transform:uppercase;font-size:11.5px}
+.card h3{font-size:27px;color:var(--indigo);margin:6px 0 8px;line-height:1.15;text-wrap:balance}
+.card p{font-size:15.5px;color:#40362a;text-wrap:pretty}
+details{margin-top:12px;font-size:14.5px;color:var(--muted);border-top:1px dotted var(--gold);padding-top:10px}
+summary{cursor:pointer;color:var(--indigo)}
+.price-row{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px}
+.seal{width:76px;height:76px;border-radius:50%;border:2px solid var(--aka);color:var(--aka);display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(-5deg);flex:0 0 76px;background:rgba(168,50,38,.05)}
+.seal b{font-size:19px;line-height:1}.seal span{font-size:11px;letter-spacing:.08em}
+.ask{background:var(--indigo);color:#f6ecd2;text-decoration:none;padding:15px 14px;font-size:15.5px;text-align:center;flex:1;border:1px solid var(--gold)}
+.cat{background:#faf3df;border:1px solid var(--gold);margin-bottom:22px;overflow:hidden}
+.cat img{width:100%;height:190px;object-fit:cover;display:block}
+.cat .in{padding:18px 20px 20px}
+.cat h3{font-size:24px;color:var(--indigo);margin-bottom:10px;text-wrap:balance}
+.row{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px dotted var(--gold);font-size:15.5px}
+.row b{color:var(--aka);white-space:nowrap;font-weight:600}
+.cat a.more{display:inline-block;margin-top:14px;color:var(--aka);font-size:15.5px}
+.dark{background:var(--indigo);color:#efe2c2;margin-top:44px;padding:46px 24px 40px}
+.dark h2{color:#f6ecd2}.dark .num{color:var(--gold2)}
+.dark img.room{width:100%;height:340px;object-fit:cover;display:block;border:1px solid var(--gold);outline:1px solid rgba(196,154,63,.5);outline-offset:5px;margin:8px 0 22px}
+.dark p{font-size:16px;margin-bottom:14px;text-wrap:pretty}
+.dark .next{border-top:1px solid rgba(227,195,122,.4);padding-top:16px;font-style:italic;color:var(--gold2)}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.proof div{border:1px solid var(--gold);background:#faf3df;padding:18px 16px}
+.proof b{color:var(--indigo);display:block;font-size:17px;margin-bottom:6px}
+.proof span{font-size:14px;color:var(--muted)}
+.quote{font-size:21px;font-style:italic;color:var(--indigo);text-align:center;padding:28px 10px 6px;line-height:1.45}
+.quote small{display:block;font-size:13px;color:var(--muted);margin-top:10px;font-style:normal;letter-spacing:.12em;text-transform:uppercase}
+.quiz{border:1px dashed var(--aka);background:#faf3df;padding:24px 20px}
+.quiz h3{color:var(--indigo);font-size:23px;margin-bottom:8px;text-wrap:balance}
+.quiz p{font-size:15px;color:var(--muted);margin-bottom:14px}
+.qstep{margin-bottom:18px}
+.qlab{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--aka);margin-bottom:9px}
+.qopts{display:flex;flex-wrap:wrap;gap:9px}
+.qopts button{font-family:inherit;font-size:15px;padding:12px 15px;border-radius:999px;border:1px solid var(--indigo);background:transparent;color:var(--indigo);cursor:pointer}
+.qopts button.on{background:var(--indigo);color:#f6ecd2}
+.qres{margin-top:6px;font-size:16px;display:none}
+.qres a{display:inline-block;margin-top:12px;background:var(--aka);color:#fff;text-decoration:none;padding:13px 20px}
+.steps div{display:flex;gap:16px;margin-bottom:20px}
+.steps i{font-style:normal;border:2px solid var(--aka);color:var(--aka);width:38px;height:38px;border-radius:50%;flex:0 0 38px;display:flex;align-items:center;justify-content:center;font-size:17px}
+.steps p{font-size:15.5px;text-wrap:pretty}.steps b{color:var(--indigo)}
+.calm{font-size:14px;color:var(--muted);border-top:1px solid var(--gold);padding-top:16px;text-wrap:pretty}
+footer{background:var(--indigo);color:#efe2c2;text-align:center;padding:44px 24px 36px;margin-top:44px}
+footer img{width:118px;height:118px;border-radius:50%;border:1px solid var(--gold);outline:1px solid rgba(227,195,122,.55);outline-offset:5px;background-color:rgba(246,236,210,.94);padding:6px;margin-bottom:20px}
+footer .motto{font-size:26px;color:#f6ecd2;margin-bottom:12px}
+footer p{font-size:14.5px}
+footer a{color:var(--gold2)}
+.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(480px,100%);background:rgba(13,21,46,.97);display:flex;z-index:5;border-top:1px solid var(--gold)}
+.sticky a{flex:1;color:#f6ecd2;text-decoration:none;text-align:center;padding:16px 6px;font-size:15px;white-space:nowrap}
+.sticky a.mid{background:var(--aka);color:#fff}
+@media(min-width:900px){.book{max-width:560px}.sticky{width:560px}h1{font-size:60px}.hero img.bg{height:780px}}
 </style></head><body>
-<div class="top">New Year orders are open, the date is confirmed when ordering. Gift sets from 49 BYN - <a href="#start">see</a></div>
-<header><img src="../assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko fan logo"><div class="brand">Yujin &amp; Yumeko<small>a Japanese house in Minsk</small></div>
-<nav><a class="btn light" href="../catalog.pdf">Catalogue, 126 items</a><a class="btn" href="https://t.me/WithloveHabiba">Telegram</a></nav></header>
-<main>
-<div class="hero"><img class="logo" src="../assets/logo-fan-uchiwa.svg" alt="">
-<div class="kicker">A Japanese house in Minsk, near Komarovka</div>
-<h1>Be yourself. At home.</h1>
-<p class="lead">Weekly meals, sweets, sewing to measure</p>
-<p class="facts">Sweets without white sugar, lactose or gluten. Food for your tastes and restrictions. Sewing from natural fabrics.</p>
-<div class="badges"><span class="badge">no white sugar</span><span class="badge">no lactose</span><span class="badge">no gluten</span><span class="badge">no pork</span></div>
-<div class="actions"><a class="btn gold" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20an%20order.">Message Yumeko</a><a class="btn light" href="../catalog.pdf">Full catalogue, 126 items, PDF</a></div>
-<p class="note">Minimum order 40 BYN. Exceptions: first mochi mini set 24 BYN on pickup and bread from two loaves.</p></div>
-<nav class="anchors"><a href="#start">Start here</a><a href="#food">Weekly meals</a><a href="#sweets">Mochi and cakes</a><a href="#gifts">Gifts</a><a href="#sewing">Sewing</a><a href="#quiz">Pick in 30 seconds</a><a href="#order">How to order</a></nav>
-<section id="start" class="heroes"><h2>Start here</h2><p class="sub">Four steady ways into the house, plus seasonal gifts until January. The other categories and the full catalogue are below.</p><div class="grid"><article class="card hero-card"><img src="../assets/mochi-xxl.jpg" alt="Two mochi in a box"><div class="body"><div class="tag">Try first</div><h3>Mochi mini set</h3><p>2 mochi for a first taste. Pickup, without the 40 BYN minimum order.</p><div class="price">24 BYN</div><a class="btn gold" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20the%20mochi%20mini%20set%20for%2024%20BYN.">Ask about mini set</a></div></article><article class="card hero-card"><img src="../assets/curry-rice-ration.jpg" alt="Curry with rice from the meals" loading="lazy"><div class="body"><div class="tag">Meals for a few days</div><h3>Trial meals, 3 days</h3><p>9 portions and 3 sweets for your tastes and restrictions. Weekly meals beside it: 21 portions for 250 BYN.</p><div class="price">110 BYN, weekly 250 BYN</div><a class="btn gold" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20trial%20meals%20for%20110%20BYN.">Ask about meals</a></div></article><article class="card hero-card"><img src="../assets/card-cake-v2.svg" alt="Midi-bento with berries" loading="lazy"><div class="body"><div class="tag">For a date</div><h3>Midi-bento</h3><p>A small cake for a date, 800-850 g. For two or three, flavour and ingredients agreed when ordering.</p><div class="price">85 BYN</div><a class="btn gold" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20midi-bento%20for%2085%20BYN.">Ask about midi-bento</a></div></article><article class="card hero-card"><img src="../assets/kimono-person-apple.jpg" alt="Traditional Japanese clothing worn, face not shown" loading="lazy"><div class="body"><div class="tag">Sewing to measure</div><h3>Traditional Japanese clothing</h3><p>Haori from 380 BYN, kimono from 600 BYN, work without fabric. With typical fabric, haori usually about 680-1180 BYN and kimono about 900-1400 BYN, exact total confirmed before prepayment.</p><div class="price">haori from 380 BYN</div><a class="btn gold" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20sewing%20a%20haori%20or%20kimono.">Ask about sewing</a></div></article><article class="card hero-card seasonal"><img src="../assets/gift-set-illustration.jpg" alt="Gift set illustration" loading="lazy"><div class="body"><div class="tag">Seasonal until January, illustration</div><h3>Gift sets</h3><p>Winter Tea set for 49 BYN: 2 mochi XXL and 2 truffles, a card with hanko. Other sets are 65, 69, 110 and 130 BYN.</p><div class="price">from 49 BYN</div><a class="btn gold" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20a%20gift%20set%20from%2049%20BYN.">Ask about a set</a></div></article></div></section>
-<section id="food"><h2>Weekly meals</h2><p class="sub">Home food built around a person, not a canteen menu. Japanese way of life, recipes for your tastes and restrictions.</p><div class="grid"><article class="card"><img src="../assets/card-bread-v2.svg" alt="Home bread, sliced" loading="lazy"><div class="body"><div class="tag">With meals and tea</div><h3>Home bread</h3><p>Buckwheat, rice, lentil and more, about 500 g. Separate order from two loaves.</p><div class="price">from 15 BYN</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20home%20bread.">Ask about bread</a></div></article><article class="card"><img src="../assets/ill-en-osechi.svg" alt="Osechi illustration" loading="lazy"><div class="body"><div class="tag">Only here</div><h3>Osechi for New Year</h3><p>A Japanese New Year box with wishes for the year. Made to order, contents agreed in advance.</p><div class="price">from 350 BYN</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20osechi%20for%20New%20Year.">Ask about osechi</a></div></article></div></section>
-<section id="sweets"><h2>Mochi and cakes</h2><p class="sub">Only here in this form: mochi XXL, Island art cake, berry jelly cake. Basic recipes without white sugar, lactose or gluten, classics can be discussed.</p><div class="grid"><article class="card"><img src="../assets/mochi-plate-assorted.jpg" alt="Mochi XXL of different flavours on a plate" loading="lazy"><div class="body"><div class="tag">Only here</div><h3>Mochi XXL</h3><p>A large mochi eaten like a dessert, not a candy. Whole berry and gentle cream inside.</p><div class="price">11-13 BYN</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20What%20mochi%20XXL%20flavours%20are%20available%20today%3F">What flavours today?</a></div></article><article class="card"><img src="../assets/island-art-cake.jpg" alt="Island art cake" loading="lazy"><div class="body"><div class="tag">Only here</div><h3>Art cake Island</h3><p>Jelly like the sea with an island on top. A cake people photograph first, then cut.</p><div class="price">1,2 kg - 130 BYN</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20the%20Island%20art%20cake.">Ask about Island</a></div></article><article class="card"><img src="../assets/jelly-berry-cake.jpg" alt="Berry jelly cake" loading="lazy"><div class="body"><div class="tag">Only here</div><h3>Berry jelly cake</h3><p>Berries in clear jelly on a gentle base. Light and fresh after a celebration.</p><div class="price">110 BYN/kg</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20the%20berry%20jelly%20cake.">Ask about jelly cake</a></div></article><article class="card"><img src="../assets/strawberry-cake.jpg" alt="Strawberry cake" loading="lazy"><div class="body"><div class="tag">Cakes</div><h3>Strawberry cake</h3><p>Plenty of strawberries and light cream. Taste matters more than the picture, and the picture is honest too.</p><div class="price">from 110 BYN/kg</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20the%20strawberry%20cake.">Ask about strawberry</a></div></article></div></section>
-<section id="gifts"><h2>Gifts and small things</h2><p class="sub">Sets for holidays and for no reason, with a card and a small sweet gift from the house.</p><div class="grid"><article class="card"><img src="../assets/cookies-bag-hand.jpg" alt="Cookies in a bag" loading="lazy"><div class="body"><div class="tag">Sweets</div><h3>Cookies</h3><p>Home cookies for tea and gift sets. Basic recipes without white sugar, lactose or gluten.</p><div class="price">in catalogue</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20cookies.">Ask about cookies</a></div></article><article class="card"><img src="../assets/candles-illustration.jpg" alt="Candles watercolour illustration" loading="lazy"><div class="body"><div class="tag">Illustration</div><h3>Candles and soap</h3><p>Small things for home and gifts. Candles from 12 BYN, soap from 16 BYN, postcards from 10 BYN.</p><div class="price">from 10 BYN</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20candles%20and%20soap.">Ask about candles</a></div></article></div></section>
-<section id="sewing"><h2>Sewing to measure</h2><p class="sub">Haori, yukata and kimono in traditional cut from natural fabrics. Prices below are for work without fabric, typical fabric adds about 300-800 BYN, exact total confirmed before prepayment.</p><div class="grid"><article class="card"><img src="../assets/haori-case-v4.svg" alt="Haori illustration" loading="lazy"><div class="body"><div class="tag">Illustration</div><h3>Haori</h3><p>A Japanese jacket in traditional cut, natural fabrics, hand finishing. Work from 380 BYN, usually about 680-1180 BYN with typical fabric.</p><div class="price">from 380 BYN</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20a%20haori%20to%20measure.">Ask about haori</a></div></article><article class="card"><img src="../assets/card-yukata-v2.svg" alt="Yukata illustration" loading="lazy"><div class="body"><div class="tag">Illustration</div><h3>Yukata</h3><p>A light summer kimono to your measurements. Work from 400 BYN, usually about 700-1200 BYN with typical fabric.</p><div class="price">from 400 BYN</div><a class="btn light" href="https://t.me/WithloveHabiba?text=Hello%21%20I%20would%20like%20to%20ask%20about%20a%20yukata%20to%20measure.">Ask about yukata</a></div></article></div></section>
-<section><div class="catalog"><h2>Did not find yours?</h2><p>The full catalogue has 126 items with prices: food, sweets, cakes, bread, sets and sewing.</p><a class="btn gold" href="../catalog.pdf">Open catalogue PDF</a></div></section>
-<section id="quiz"><h2>Pick in 30 seconds</h2><p class="sub">Three questions, and Yumeko receives your answer as a ready message.</p>
-<div class="quiz"><div class="progress"><i id="bar"></i></div><h3 id="q"></h3><div id="opts"></div><p><button class="qbtn" id="back" style="display:none"></button></p><div id="result"></div></div></section>
-<section id="order"><h2>How to order</h2><div class="steps">
-<div class="step"><h3>1. Message Yumeko</h3><p>On Telegram, what you want and for which date. Mochi often same day, meals a day ahead, cake 2-3 days. If we cannot make the date, we say so at once.</p></div>
-<div class="step"><h3>2. We confirm, prepayment</h3><p>Up to 50 BYN in full, 50-150 BYN half, larger orders, meals and sewing: ingredients or materials in full plus half the work. Receipt issued. Cancel before shopping or work begins for a full prepayment refund.</p></div>
-<div class="step"><h3>3. Pickup or delivery</h3><p>Pickup near Komarovka, exact address and pickup window when ordering. Delivery is not included: we help arrange a courier and quote an estimate before prepayment. We send a photo of the finished order before handover.</p></div></div>
-<div class="trust"><p>Every package lists ingredients, date, shelf life and allergens. With severe coeliac disease or severe allergy, write in advance and we will honestly say if we can. Client review: Strawberry mochi is a delight, Maria, Mofmarket, 5 stars.</p></div></section>
-</main>
-<footer><img src="../assets/logo-fan-uchiwa.svg" alt="" style="width:64px;margin:auto"><h2>Yujin &amp; Yumeko</h2>
-<p>A Japanese house in Minsk, near Komarovka. Yumeko takes orders.</p>
-<p><a href="https://t.me/WithloveHabiba">Telegram @WithloveHabiba</a> - <a href="tel:+375445732529">+375 44 573-25-29</a></p>
-<p><a href="https://instagram.com/yujin.yumeko">Instagram @yujin.yumeko</a> - <a href="../catalog.pdf">Catalogue PDF</a> - <a href="../">Русский</a></p></footer>
-<div class="sticky"><a class="btn gold" href="https://t.me/WithloveHabiba">Telegram Yumeko</a><a class="btn light" href="../catalog.pdf">Catalogue 126</a></div>
+<div class="book">
+<header class="hero">
+<img class="bg" src="../assets/book-winter-house.svg" alt="">
+<div class="veil"></div>
+<div class="in">
+<div class="top"><div class="brand"><img src="../assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko logo, uchiwa fan"><b>Yujin &amp; Yumeko</b></div><a href="../">RU</a></div>
+<div class="rule"></div>
+<div class="hanko"><span>冬</span>winter</div>
+<div class="kicker">A Japanese house · Minsk, near&nbsp;Komarovka</div>
+<h1>Be yourself.<br>At home</h1>
+<p class="lead"><span>Weekly meals.</span><span>Sweets by hand.</span><span>Sewing to measure.</span></p>
+<div class="sp"></div>
+<div class="btns"><a class="btn main" href="#start">Where to start</a><a class="btn ghost" href="../catalog.pdf">Catalogue, 126 items</a></div>
+</div>
+</header>
+<div class="facts-strip"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Sweets without white sugar, lactose or gluten</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Food for your tastes and restrictions</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Sewing from natural fabrics</span></div>
+<p class="illus-note">The book cover is an illustration of the house. Photographs follow, illustrations are labelled.</p>
+
+<section id="start">
+<div class="jp">はじめに</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter one</div>
+<h2>Where to start</h2><p class="sub">Four permanent doors into the house and seasonal gifts until January. The price is stamped on every card, the explanation sits beside it, the button opens a ready message to Yumeko.</p>
+
+<article class="card"><img src="../assets/mochi-plate-assorted.jpg" alt="Mochi of different flavours on a plate"><div class="in">
+<div class="tag">To taste</div><h3>Mochi mini set</h3><p>Two large mochi for a first meeting, pickup only. The 40 BYN order minimum does not apply to this set.</p>
+<details><summary>What is mochi?</summary>A soft, stretchy rice dessert with cream and a whole berry inside. Eaten as a dessert, not as a sweet.</details>
+<div class="price-row"><div class="seal"><b>24</b><span>BYN</span></div><a class="ask" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20the%20mochi%20mini%20set%20for%2024%20BYN%2C%20pickup.%20Which%20flavours%20today%20and%20when%20can%20I%20collect%3F">Ask about the mini set</a></div>
+</div></article>
+<article class="card"><img src="../assets/curry-rice-ration.jpg" alt="Curry with rice from a home meal plan"><div class="in">
+<div class="tag">Food for several days</div><h3>Trial meals, 3 days</h3><p>9 portions and 3 sweets for your tastes and restrictions. The menu is built around the person, there are no ready templates.</p>
+<details><summary>And for a week?</summary>Weekly meals: 21 portions for 250 BYN, cooked and handed over whole, about 5-6 kg of home food.</details>
+<div class="price-row"><div class="seal"><b>110</b><span>BYN</span></div><a class="ask" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20trial%20meals%20for%203%20days%20at%20110%20BYN.%20How%20do%20we%20build%20my%20menu%3F">Ask about meals</a></div>
+</div></article>
+<article class="card"><img src="../assets/jelly-berry-cake.jpg" alt="Jelly berry cake with wild strawberries"><div class="in">
+<div class="tag">For a date</div><h3>Midi bento cake</h3><p>A small cake for a date, 800-850 g, for two or three people. Flavour and composition discussed at ordering, best 2-3 days ahead.</p>
+<details><summary>What does bento mean?</summary>Bento is a portion in a box. A midi bento is a cake the size of a large box, with nothing left over for a week.</details>
+<div class="price-row"><div class="seal"><b>85</b><span>BYN</span></div><a class="ask" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20midi%20bento%20cake%20for%2085%20BYN%20for%20a%20date.%20Which%20flavour%20do%20you%20recommend%3F">Ask about midi bento</a></div>
+</div></article>
+<article class="card"><img src="../assets/kimono-person-apple.jpg" alt="Traditional Japanese clothing on a person, no face"><div class="in">
+<div class="tag">Sewing to measure</div><h3>Haori and kimono</h3><p>Haori from 380 BYN, kimono from 600 BYN, work without fabric. With typical fabric a haori is usually about 680-1180 BYN, a kimono about 900-1400 BYN, the exact total is confirmed before prepayment.</p>
+<details><summary>Haori or kimono?</summary>A haori is a jacket worn over clothes every day. A kimono is a full garment in the traditional cut. Both are sewn from natural fabrics to your measurements, remote fitting is possible. Tea at the fitting.</details>
+<div class="price-row"><div class="seal"><b>380</b><span>from BYN</span></div><a class="ask" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20a%20haori%20or%20kimono%20sewn%20to%20measure.%20Where%20do%20we%20start%3F">Ask about sewing</a></div>
+</div></article>
+<article class="card"><img src="../assets/gift-sets-mochi.jpg" alt="Gift sets with sweets in boxes"><div class="in">
+<div class="tag">Season until January</div><h3>Gift sets</h3><p>The Winter Tea set for 49 BYN: 2 mochi XXL, 2 truffles, a card with hanko. Other sets are 65, 69, 110 and 130 BYN.</p>
+<details><summary>What is hanko?</summary>The house personal seal. It goes on the card and the packaging, like a signature in an old book.</details>
+<div class="price-row"><div class="seal"><b>49</b><span>from BYN</span></div><a class="ask" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift%20set%20from%2049%20BYN.%20What%20do%20you%20recommend%20for%20my%20date%3F">Ask about a set</a></div>
+</div></article>
+</section>
+
+<section style="padding-top:10px">
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">The whole house</div>
+<h2>What else the house does</h2><p class="sub">The heroes above are the entrance. Below is the whole house by direction, and the full catalogue holds 126 items with prices.</p>
+
+<article class="cat"><img src="../assets/real-bread-cut.webp" alt="Home bread, sliced"><div class="in"><h3>Food and bread</h3>
+<div class="row"><span>Home bread, about 500 g</span><b>from 15 BYN</b></div><div class="row"><span>Sweet week for tea</span><b>50 BYN</b></div><div class="row"><span>Osechi, New Year box</span><b>from 350 BYN</b></div>
+<a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20food%20and%20bread%20from%20the%20catalogue.%20What%20do%20you%20recommend%3F">Ask about food →</a></div></article>
+<article class="cat"><img src="../assets/island-art-cake.jpg" alt="Island art cake"><div class="in"><h3>Mochi, cakes and chocolate</h3>
+<div class="row"><span>Mochi XXL, each</span><b>11-13 BYN</b></div><div class="row"><span>Island art cake, 1.2 kg</span><b>130 BYN</b></div><div class="row"><span>Cakes for a date</span><b>from 110 BYN/kg</b></div>
+<a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20mochi%2C%20a%20cake%20or%20chocolate.%20What%20is%20available%20for%20my%20date%3F">Ask about sweets →</a></div></article>
+<article class="cat"><img src="../assets/cookies-bag-hand.jpg" alt="Cookies in a bag in a hand"><div class="in"><h3>Gifts and small things</h3>
+<div class="row"><span>Cookies for tea, 300 g</span><b>12-16 BYN</b></div><div class="row"><span>Handmade candles and soap</span><b>from 12 BYN</b></div><div class="row"><span>Cards with hanko</span><b>from 10 BYN</b></div>
+<a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift%20or%20small%20things%20from%20the%20catalogue.%20What%20do%20you%20recommend%3F">Ask about gifts →</a></div></article>
+<article class="cat"><img src="../assets/haori-case-v4.svg" alt="Haori illustration"><div class="in"><h3>Sewing to measure</h3>
+<div class="row"><span>Obi and juban, work</span><b>from 120 BYN</b></div><div class="row"><span>Yukata, work without fabric</span><b>from 400 BYN</b></div><div class="row"><span>Kimono, work without fabric</span><b>from 600 BYN</b></div>
+<a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20sewing%20to%20measure.%20Which%20fabrics%20and%20timelines%3F">Ask about sewing →</a></div></article>
+<div class="btns"><a class="btn main" style="background:var(--indigo);border-color:var(--gold)" href="../catalog.pdf">Open the catalogue, 126 items</a></div>
+</section>
+
+<div class="dark">
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter two</div>
+<h2>Winter in the house now</h2>
+<img class="room" src="../assets/book-winter-room.svg" alt="">
+<p>In winter the house cooks heartier, bakes for tea and gathers gifts with a card. Osechi, the Japanese New Year box with wishes for the year, from 350 BYN, composition discussed in advance.</p><p>The illustration above is the mood of the house: tea, a candle, an old cookbook and fabric with a gold pattern. New Year orders are open, the date is confirmed at ordering.</p>
+<p class="next">In spring the chapter changes: lighter sweets, yukata and paler fabrics. Come back, the house lives by seasons.</p>
+</div>
+
+<section>
+<div class="jp">手仕事</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter three</div>
+<h2>Only here</h2><p class="sub">Many people make mochi now, and kimono are sewn too. Our difference is the way: by hand, from old books, and for a particular person.</p>
+<div class="proof"><div><b>Hand work</b><span>No embroidery machine and no conveyor, the garment and the dessert are gathered by hand.</span></div><div><b>No mastic</b><span>Taste and composition matter more than the picture, and the picture stays honest.</span></div><div><b>Old books</b><span>Recipes and techniques from chronicles and cookbooks the hostess of the house reads.</span></div><div><b>Natural fabrics</b><span>Sewing only from natural fabrics, tea at the fitting and at pickup.</span></div></div>
+<p class="quote">“Strawberry mochi is a delight”<small>Maria, Mofmarket, 5 stars</small></p>
+</section>
+
+<section>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter four</div>
+<h2>Choose in 30 seconds</h2>
+<div class="quiz"><h3>Three questions, one ready message</h3>
+<div class="qstep" data-step="0"><div class="qlab">Occasion</div><div class="qopts"><button data-v="To taste myself">To taste myself</button><button data-v="A gift for a date">A gift for a date</button><button data-v="I do not want to cook">I do not want to cook</button><button data-v="A garment for years">A garment for years</button></div></div><div class="qstep" data-step="1"><div class="qlab">Budget</div><div class="qopts"><button data-v="Up to 50 BYN">Up to 50 BYN</button><button data-v="50-150 BYN">50-150 BYN</button><button data-v="Over 150 BYN">Over 150 BYN</button></div></div><div class="qstep" data-step="2"><div class="qlab">Restrictions</div><div class="qopts"><button data-v="No restrictions">No restrictions</button><button data-v="No sugar, lactose or gluten">No sugar, lactose or gluten</button><button data-v="Discuss personally">Discuss personally</button></div></div>
+<div class="qres" id="qres"></div></div>
+</section>
+
+<section id="order">
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter five</div>
+<h2>How to order</h2>
+<div class="steps"><div><i>1</i><p><b>Message Yumeko</b> on Telegram with what you want and for which date. Mochi often the same day, meals a day ahead, a cake 2-3 days ahead. If we cannot meet the date, we say so at once.</p></div><div><i>2</i><p><b>Confirmation and prepayment.</b> Up to 50 BYN in full, 50-150 BYN half, above that ingredients or materials in full plus half the work. A receipt is issued. Cancellation before shopping means a full prepayment refund.</p></div><div><i>3</i><p><b>Pickup near Komarovka</b>, the exact address and pickup window at ordering. Delivery is not included: we help arrange a courier and name the estimate before prepayment. A photo of the finished order is sent before pickup.</p></div></div>
+<p class="calm">Every package carries composition, date, shelf life and allergens. With severe coeliac disease or a severe allergy, write in advance and we will honestly say whether we can cook safely. Order minimum 40 BYN, exceptions are the mochi mini set and bread from two loaves.</p>
+</section>
+
+<footer>
+<img src="../assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko logo, uchiwa fan">
+<p class="motto">Be yourself. At home</p>
+<p>Yumeko, Telegram <a href="https://t.me/WithloveHabiba">@WithloveHabiba</a><br>WhatsApp and Viber +375 44 573-25-29</p>
+</footer>
+</div>
+<nav class="sticky"><a href="../catalog.pdf">Catalogue</a><a class="mid" href="https://t.me/WithloveHabiba">Message Yumeko</a><a href="#order">How to order</a></nav>
 <script>
-const D={"q": [["Who is it for?", ["For myself", "As a gift", "For family"]], ["Any restrictions?", ["No sugar, lactose or gluten", "Allergy, I will explain", "No restrictions"]], ["What fits now?", ["Weekly meals", "Sweets or cake", "Gift or sewing"]]], "done": "Done. Send the result to Yumeko and she will suggest options.", "send": "Send to Yumeko", "back": "Back", "again": "Start again", "hello": "Hello! I took the site quiz: "};let i=0,ans=[];
-const q=document.getElementById('q'),o=document.getElementById('opts'),b=document.getElementById('back'),bar=document.getElementById('bar'),r=document.getElementById('result');
-function draw(){r.innerHTML='';if(i>=D.q.length){q.textContent=D.done;o.innerHTML='';bar.style.width='100%';b.style.display='none';
-const txt=D.hello+ans.join(', ');r.innerHTML='<a class="btn gold" href="https://t.me/WithloveHabiba?text='+encodeURIComponent(txt)+'">'+D.send+'</a> <button class="qbtn" onclick="i=0;ans=[];draw()">'+D.again+'</button>';return}
-q.textContent=(i+1)+' / '+D.q.length+'. '+D.q[i][0];bar.style.width=((i+1)/D.q.length*100)+'%';o.innerHTML='';
-D.q[i][1].forEach(x=>{const btn=document.createElement('button');btn.className='qbtn';btn.textContent=x;btn.onclick=()=>{ans[i]=x;i++;draw()};o.appendChild(btn)});
-b.textContent=D.back;b.style.display=i?'block':'none';b.onclick=()=>{i--;draw()}}
-draw();
-</script></body></html>
+var RES=['The mochi mini set for 24 BYN, pickup. A first meeting with no order minimum.', 'A gift set from 49 BYN with a card and the hanko seal.', 'Trial meals for 3 days at 110 BYN, then a week at 250 BYN.', 'A haori from 380 BYN or a kimono from 600 BYN for the work, fabric discussed to measure.'],YOU='This suits you: ',BTN='Message Yumeko',MSG='Hello Yumeko. I chose on the site: {r} Occasion: {a}. Budget: {b}. Restrictions: {c}.',ans=[null,null,null];
+document.querySelectorAll('.qstep').forEach(function(step){
+  var i=+step.dataset.step;
+  step.querySelectorAll('button').forEach(function(b,bi){
+    b.addEventListener('click',function(){
+      step.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');ans[i]=b.dataset.v;if(i===0)ans.occ=bi;
+      if(ans[0]&&ans[1]&&ans[2]){
+        var r=RES[ans.occ],m=MSG.replace('{r}',r).replace('{a}',ans[0]).replace('{b}',ans[1]).replace('{c}',ans[2]);
+        var el=document.getElementById('qres');el.style.display='block';
+        el.innerHTML=YOU+r+'<br><a href="https://t.me/WithloveHabiba?text='+encodeURIComponent(m)+'">'+BTN+'</a>';
+      }
+    });
+  });
+});
+</script>
+</body></html>
