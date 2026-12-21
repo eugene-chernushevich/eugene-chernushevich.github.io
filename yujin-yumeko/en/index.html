@@ -158,12 +158,68 @@ footer a{color:var(--gold2)}
  .ask{font-size:13.5px}
  .kicker{letter-spacing:.11em;font-size:10.5px}
 }
+
+/* four seasons, questionnaire */
+:root{--aka:#b23a2e;--season:#33508f;--deep:#101c3a}
+body{background:var(--deep);transition:background .5s}
+body[data-season="winter"]{--indigo:#1b2a52;--paper:#ece1c9;--cream:#faf3df;--gold:#b28c4a;--gold2:#e3c37a;--muted:#6f6046;--season:#33508f;--deep:#101c3a}
+body[data-season="spring"]{--indigo:#4a2c44;--paper:#f0ddd2;--cream:#fdf4ec;--gold:#b98a7a;--gold2:#eec9ba;--muted:#7a5c5c;--season:#a8577a;--deep:#2e1a2c}
+body[data-season="summer"]{--indigo:#173d33;--paper:#e6ead0;--cream:#f7f7e8;--gold:#7d9b6a;--gold2:#c9d8a8;--muted:#55634e;--season:#2e6b57;--deep:#0f2a2e}
+body[data-season="autumn"]{--indigo:#4a2a18;--paper:#efdcba;--cream:#faf0dc;--gold:#c07a35;--gold2:#e5b877;--muted:#75563c;--season:#b45f26;--deep:#2c1a10}
+.book{background-color:var(--paper);background-image:radial-gradient(rgba(122,90,50,.07) 1px,transparent 1.4px),radial-gradient(rgba(255,252,240,.5) 1px,transparent 1.6px),linear-gradient(180deg,rgba(255,255,255,.18),rgba(122,90,50,.06));background-size:23px 23px,31px 31px,100% 100%;background-position:0 0,9px 13px,0 0}
+.card,.shelf,.reviews blockquote{background-image:radial-gradient(rgba(122,90,50,.06) 1px,transparent 1.3px);background-size:19px 19px}
+.top b{color:#f0765f}
+footer .brandline{color:#f0765f;font-size:19px;letter-spacing:.04em;margin-bottom:8px}
+.season-name{color:var(--season);font-weight:700}
+.seasons{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px;max-width:640px}
+.seasons button{flex:1 1 0;min-width:0;font-family:inherit;font-size:14.5px;padding:10px 4px;border:1px solid rgba(246,236,210,.75);background:rgba(16,24,48,.42);color:#f6ecd2;cursor:pointer;border-radius:8px;white-space:nowrap}
+.seasons button span{font-size:16px;margin-right:5px}
+.seasons button[aria-pressed="true"]{background:var(--season);border-color:var(--season);color:#fff}
+body[data-season="spring"] .hero img.bg{object-position:center 64%}
+body[data-season="summer"] .hero img.bg{object-position:center 64%}
+body[data-season="autumn"] .hero img.bg{object-position:center 62%}
+@media(min-width:700px){body[data-season="spring"] .hero img.bg,body[data-season="summer"] .hero img.bg,body[data-season="autumn"] .hero img.bg{object-position:center 50%}}
+.seasons-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.concept{border:1px solid var(--gold);background:var(--cream);padding:24px 22px;margin:28px 0 6px}
+.concept b{color:var(--aka);display:block;font-size:21px;margin-bottom:10px}
+.concept p{font-size:16px;color:#40362a;margin-bottom:10px;text-wrap:pretty;max-width:780px}
+.concept p:last-child{margin-bottom:0}
+.quiz{background:var(--cream);border:1px solid var(--gold);padding:26px 20px 24px;background-image:radial-gradient(rgba(122,90,50,.06) 1px,transparent 1.3px);background-size:19px 19px}
+.quiz-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.quiz-brand{color:var(--aka);font-size:19px;font-weight:700}
+.quiz-season{color:var(--season);font-size:24px;font-weight:700;text-align:right}
+.quiz-season span{font-size:30px;display:block;line-height:1.1}
+.q{border-top:1px dotted var(--gold);padding:18px 0 4px}
+.q h3{font-size:18.5px;color:var(--indigo);margin-bottom:12px;font-weight:600;text-wrap:balance}
+.q h3 i{font-style:normal;color:var(--season);margin-right:8px}
+.opts{display:flex;flex-wrap:wrap;gap:9px}
+.opt{font-family:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid var(--gold);border-radius:9px;padding:10px 13px 10px 11px;cursor:pointer;display:flex;align-items:center;gap:9px;text-align:left}
+.opt:before{content:"";width:16px;height:16px;flex:0 0 16px;border:1.6px solid var(--season);border-radius:5px;background:rgba(255,255,255,.55)}
+.opt[aria-pressed="true"]{background:var(--season);border-color:var(--season);color:#fff}
+.opt[aria-pressed="true"]:before{background:#fff;border-color:#fff;box-shadow:inset 0 0 0 3px var(--season)}
+.q input[type="text"]{width:100%;margin-top:12px;font-family:inherit;font-size:15px;padding:11px 12px;border:1px solid var(--gold);background:rgba(255,255,255,.55);color:var(--ink);border-radius:8px}
+.q .free-label{display:block;font-size:13px;color:var(--muted);margin-top:12px}
+.q .free-label input{margin-top:6px}
+.guests{display:grid;grid-template-columns:1fr;gap:12px;margin-top:18px}
+.guest{border:1px solid var(--gold);padding:18px;background:rgba(255,255,255,.4)}
+.guest b{color:var(--indigo);display:block;font-size:18px;margin-bottom:6px}
+.guest span{font-size:14.5px;color:#40362a;text-wrap:pretty}
+.guest.picked{border:2px solid var(--aka);box-shadow:0 10px 24px rgba(42,33,24,.16)}
+.guest .badge{display:none;color:var(--aka);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px}
+.guest.picked .badge{display:block}
+.quiz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.quiz-actions button,.quiz-actions a{flex:1 1 200px;font-family:inherit;font-size:15.5px;padding:15px 12px;text-align:center;cursor:pointer;text-decoration:none;border-radius:8px}
+.quiz-send{background:var(--aka);color:#fff;border:1px solid var(--aka)}
+.quiz-stop{background:transparent;color:var(--indigo);border:1px solid var(--indigo)}
+.quiz-note{font-size:13.5px;color:var(--muted);margin-top:14px;text-wrap:pretty}
+@media(min-width:700px){.quiz{padding:34px 36px 30px}.guests{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:380px){.seasons button{font-size:13px;padding:9px 2px}.seasons button span{margin-right:3px}.quiz{padding:22px 16px 20px}}
 </style></head><body>
 <div class="book">
 <header class="hero">
-<img class="bg" src="../assets/book-winter-house.svg" alt="">
+<img class="bg" id="coverImg" src="../assets/book-winter-house.svg" alt="">
 <div class="veil"></div>
-<div class="hanko"><span>冬</span>winter</div>
+<div class="hanko" title="Place for the real hanko seal"><span id="hankoKanji">冬</span><span id="hankoName" style="font-size:12px">winter</span></div>
 <div class="in">
 <div class="top"><div class="brand"><img src="../assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko logo, uchiwa fan"><b>Yujin &amp; Yumeko</b></div><a href="../">RU</a></div>
 <div class="rule"></div>
@@ -171,11 +227,12 @@ footer a{color:var(--gold2)}
 <h1><span>Be yourself.</span><span>At home</span></h1>
 <p class="lead"><span>We feed you for a week.</span><span>We make sweets.</span><span>We sew to measure.</span></p>
 <div class="sp"></div>
+<div><div class="seasons-label">Season of the house</div><div class="seasons" role="group" aria-label="Season of the house"><button type="button" data-season="winter" aria-pressed="true"><span>冬</span>winter</button><button type="button" data-season="spring" aria-pressed="false"><span>春</span>spring</button><button type="button" data-season="summer" aria-pressed="false"><span>夏</span>summer</button><button type="button" data-season="autumn" aria-pressed="false"><span>秋</span>autumn</button></div></div>
 <div class="btns"><a class="btn main" href="#start">Where to start</a><a class="btn ghost" href="../catalog.pdf">Catalogue · 126 items</a></div>
 </div>
 </header>
 <div class="facts"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Mochi XXL and real chocolate</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Meals to your tastes</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Sewing to your measurements</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Without white sugar, lactose or gluten</span></div>
-<p class="note">The cover and the winter room are drawn. The other photographs are real.</p>
+<p class="note">The covers and rooms are drawn. The red square is the place for the real hanko seal, its photo is still to come. The other photographs are real.</p>
 
 <section id="start">
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter one</div>
@@ -197,6 +254,7 @@ footer a{color:var(--gold2)}
 <h2>How we differ</h2>
 <p class="sub">Many people make mochi now, and kimono are sewn too. Our difference is size, the hand, and care for your tastes.</p>
 <div class="proof"><div><b>Mochi XXL, 85-90 g</b><span>Each one is like one and a half to two shop mochi. Inside: cream and a smooth berry filling. We mix the dough ourselves from special rice flour for mochi and cook on the pickup day. Best in the first 48&nbsp;hours.</span></div><div><b>To your tastes</b><span>Menus and cakes follow your tastes and restrictions. At home we do not eat lactose ourselves, so a lactose-free kitchen is our ordinary day.</span></div><div><b>No mastic, no copies</b><span>We bake the layers ourselves and cook chocolate from grated cacao in small batches. We do not copy someone else’s picture, we offer our own version.</span></div><div><b>Hostess cookbooks</b><span>Home recipes, proven over years. Traditional cut, natural fabrics, tea at the fitting.</span></div></div>
+<div class="concept"><b>Our own way of living</b><p>For the hostess of this house, Japan means roots and a path back to herself, not decoration. She studied the culture through museums, books, old documents and frescoes, and slowly the house began to live by that way: tea, quiet, things made for a person, food to your tastes.</p><p>Every raindrop differs in what it holds. Come and you will see. This site simply shows what the house has, and Yumeko tells the stories herself to those who come. The house does not try to please everyone at once, but a guest is welcome here as they are.</p></div>
 <div class="reviews"><div class="rlab">Customer reviews</div><div class="rgrid"><blockquote>“Ordered the strawberry mochi two days ahead, as asked. A bit pricey, but the size is large, one was enough for the evening”<small>Maria · Mofmarket · 5 stars</small></blockquote><blockquote>“Very tasty cookies, thank you so much!”<small>Olga · Kufar · 5 stars</small></blockquote></div></div>
 </section>
 
@@ -221,23 +279,40 @@ footer a{color:var(--gold2)}
 <div class="taste"><div><b>By default</b><span>We cook without white sugar, without lactose and without gluten. The classic version with sugar and ordinary milk is discussed when you order.</span></div><div><b>What we never have</b><span>No pork and no pork gelatin, ever. We do not work with mastic: taste and composition matter more than the picture.</span></div><div><b>Write in advance</b><span>With severe coeliac disease or a severe allergy, write in advance. We will honestly say whether we can cook safely. Every package carries composition, date, shelf life and allergens.</span></div></div>
 </section>
 
-<div class="dark" id="winter">
+<div class="dark" id="season">
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter five</div>
-<h2>Winter in the house now</h2>
+<h2 id="darkTitle">Winter in the house now</h2>
 <div class="cols">
-<img class="room" src="../assets/book-winter-room.svg" alt="Illustration of a winter room in the house: tea, a candle and an old book" loading="lazy">
+<img class="room" id="roomImg" src="../assets/book-winter-room.svg" alt="Illustration of a winter room in the house: tea, a candle and an old book" loading="lazy">
 <div>
-<p>In winter we cook heartier, bake for tea and gather gifts with a card.</p>
-<p>Osechi is the Japanese New Year box with wishes for the year. We agree the contents in advance, and New Year orders are already open.</p>
+<p id="darkP1">In winter we cook heartier, bake for tea and gather gifts with a card.</p>
+<p id="darkP2">Osechi is the Japanese New Year box with wishes for the year. We agree the contents in advance, and New Year orders are already open.</p>
 <div class="prices"><div class="row"><span>Osechi, New Year box</span><b>from 350 BYN</b></div><div class="row"><span>Gift sets</span><b>49 / 65 / 69 / 110 / 130 BYN</b></div><div class="row"><span>Winter Tea set</span><b>49 BYN</b></div></div>
-<p>In spring this chapter changes: lighter sweets, yukata and paler fabrics. In the house channel we show what is cooking and sewing now.</p>
+<p id="darkP3">In spring this chapter changes: lighter sweets, yukata and paler fabrics. In the house channel we show what is cooking and sewing now.</p>
 <a class="chan" href="https://t.me/YUJIN_YUMEKO">House channel on Telegram</a>
 </div>
 </div>
 </div>
 
-<section id="order">
+<section id="quiz">
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter six</div>
+<h2 id="quizTitle">Your winter taste</h2>
+<p class="sub" id="quizIntro"></p>
+<div class="quiz">
+<div class="quiz-head"><div class="quiz-brand">Yujin &amp; Yumeko</div><div class="quiz-season"><span id="quizSeasonKanji">冬</span><span id="quizSeasonName" style="font-size:19px">winter</span></div></div>
+<div id="quizQuestions"></div>
+<h3 id="guestTitle" style="color:var(--season);font-size:23px;margin-top:26px">Three winter guests</h3>
+<p class="sub" style="margin:8px 0 0">This is a game, not a label. From your marks, hostess Yumeko will understand your taste and choose a sweet or a meal for you.</p>
+<div class="guests" id="quizGuests"></div>
+<p class="quiz-note" id="quizNeed"></p>
+<div class="quiz-actions"><button type="button" class="quiz-stop" id="quizStop">Stop here - that is enough</button><a class="quiz-send" id="quizSend" href="https://t.me/WithloveHabiba">Send my answers to Yumeko</a></div>
+<p class="quiz-note" id="quizSmell"></p>
+<p class="quiz-note">Your answers are not stored anywhere on this site. The button shows a ready message, and you send it to Yumeko on Telegram yourself.</p>
+</div>
+</section>
+
+<section id="order">
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter seven</div>
 <h2>How to order</h2>
 <p class="sub">We are a small house, not a factory. So we always confirm the date when you order and say honestly at once if a deadline does not fit.</p>
 <div class="steps"><div><i>1</i><p><b>Write to Yumeko</b> on Telegram: what you would like and for which date. Mochi often the same day, meals for a few days with a day of notice, a cake 2-3 days ahead.</p></div><div><i>2</i><p><b>We agree the contents and prepayment.</b> Up to 50 BYN in full, 50-150 BYN half, above that groceries or materials in full plus half the work. A receipt is issued. Change your mind before we shop and the prepayment comes back in full.</p></div><div><i>3</i><p><b>Collect near Komarovka.</b> The exact address and time are named when you order. Delivery is not included, but we help arrange a courier and name the estimate in advance. Before pickup we send a photo of the finished order.</p></div></div>
@@ -246,7 +321,7 @@ footer a{color:var(--gold2)}
 
 <footer>
 <img src="../assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko logo, uchiwa fan">
-<p class="motto">Be yourself. At home.</p>
+<p class="brandline">Yujin &amp; Yumeko</p><p class="motto">Be yourself. At home.</p>
 <p>Yumeko takes orders. Telegram <a href="https://t.me/WithloveHabiba">@WithloveHabiba</a><br>WhatsApp and Viber: +375 44 573-25-29<br>House channel <a href="https://t.me/YUJIN_YUMEKO">@YUJIN_YUMEKO</a></p>
 </footer>
 </div>
@@ -279,6 +354,96 @@ footer a{color:var(--gold2)}
       navigator.clipboard.writeText(txt.value).then(go,function(){txt.select();document.execCommand('copy');go();});
     }else{txt.select();document.execCommand('copy');go();}
   });
+})();
+</script>
+
+<script>
+(function(){
+var D={"base": "../assets/", "send": "Send my answers to Yumeko", "stop": "Stop here - that is enough", "picked": "This sounds like you", "need": "Mark at least three answers and we will show your guest. You can stop at the third question.", "msgHead": "Hello Yumeko. My seasonal questionnaire", "msgGuest": "I sound like: ", "questions": [{"t": "What must you avoid?", "o": ["nothing in particular", "gluten", "lactose", "nuts", "sugar", "something else"], "free": "if something else, write it here"}, {"t": "Your childhood taste?", "o": ["draniki", "rice", "soup", "pancakes", "my own taste"], "free": "one line, if you like"}, {"t": "What is Japan for you?"}, {"t": "Unfamiliar tastes: sweet potato, sweet beans, matcha, osmanthus", "o": ["I will gladly try", "carefully", "not yet"]}, {"t": "What does at home feel like?"}, {"t": "Who lives at home with you? optional", "o": ["cat", "dog", "others", "nobody"], "free": "a name, if you would like to share"}], "seasons": {"winter": {"name": "winter", "kanji": "冬", "title": "Your winter taste", "intro": "Six short questions. Mark the little square next to what feels closer. Almost no writing, no right answers.", "q3": ["snow and a house", "tea and quiet", "the sea", "the forest", "city lights", "old things"], "q5": "warm and quiet", "guestTitle": "Three winter guests", "smell": "In winter the house smells of tea, snow and warm baking. Come as you are.", "guests": [["Guest by the window", "Snow, quiet, tea. Likes things warm, soft and not too sweet. Happy when nobody hurries them."], ["Guest from the market", "Curious about a new taste. Sweet potato, sweet beans and osmanthus are a small journey, not an exam."], ["Guest at home", "Childhood taste matters more than fashion. Animals nearby, simple honest food, conversation if wanted."]], "darkTitle": "Winter in the house now", "dark": ["In winter we cook heartier, bake for tea and gather gifts with a card.", "Osechi is the Japanese New Year box with wishes for the year. We agree the contents in advance, and New Year orders are already open.", "In spring this chapter changes: lighter sweets, yukata and paler fabrics. In the house channel we show what is cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a winter room in the house: tea, a candle and an old book"}, "spring": {"name": "spring", "kanji": "春", "title": "Your spring taste", "intro": "Six short questions, gently and without hurry. Mark the little square next to what feels closer. Almost no writing.", "q3": ["plum and sakura", "tea and quiet", "first rain", "a garden", "the sea in the morning", "old things"], "q5": "bright and quiet", "guestTitle": "Three spring guests", "smell": "In spring the house smells of tea, flowers and warm rain. Come as you are.", "guests": [["Guest under the plum", "Likes things tender, fresh and light. Blossom matters more than loud tastes, and quiet is part of the treat."], ["Guest of the first rain", "Curious and careful at once. Tries a new taste in small steps and is glad not to be hurried."], ["Guest at home", "Childhood taste matters more than fashion. Animals nearby, simple honest food, conversation if wanted."]], "darkTitle": "Spring in the house now", "dark": ["In spring the house is brighter: tender sweets for tea, plum outside the window and the first warm rain.", "Light cakes, yukata and paler fabrics. The winter osechi box and gifts stay in the catalogue, prices unchanged.", "In summer this chapter changes: shade, water and cool air. In the house channel we show what is cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a spring room in the house: a window, plum and tea"}, "summer": {"name": "summer", "kanji": "夏", "title": "Your summer taste", "intro": "Six short questions, like a sip of cool water in the shade. Mark the little square next to what feels closer.", "q3": ["shade and water", "tea and quiet", "the sea", "a bamboo forest", "evening lights", "old things"], "q5": "cool and quiet", "guestTitle": "Three summer guests", "smell": "In summer the house smells of tea, green leaves and cool water. Come as you are.", "guests": [["Guest in the shade", "Likes things refreshing, light and not too sweet. Happy where it is cool and nobody hurries them."], ["Guest by the water", "Curious about a new taste. Matcha, sweet potato and osmanthus are a small journey, not an exam."], ["Guest at home", "Childhood taste matters more than fashion. Animals nearby, simple honest food, conversation if wanted."]], "darkTitle": "Summer in the house now", "dark": ["In summer the house keeps shade and cool air: light sweets, tea and water nearby.", "Yukata, pale fabrics and lighter food. The winter osechi box and gifts stay in the catalogue, prices unchanged.", "In autumn this chapter changes: maple, persimmon and warm light. In the house channel we show what is cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a summer room in the house: green leaves outside and tea"}, "autumn": {"name": "autumn", "kanji": "秋", "title": "Your autumn taste", "intro": "Six short questions, warm and with the harvest. Mark the little square next to what feels closer. Almost no writing.", "q3": ["maple and persimmon", "tea and quiet", "mist over water", "a garden after rain", "city lights", "old things"], "q5": "warm and quiet", "guestTitle": "Three autumn guests", "smell": "In autumn the house smells of tea, persimmon and warm light. Come as you are.", "guests": [["Guest by the maple", "Likes things warm, deep and comforting. Happy when there is light in the window and nobody hurries them."], ["Guest with the harvest", "Curious about a new taste. Sweet potato, sweet beans and osmanthus are a small journey, not an exam."], ["Guest at home", "Childhood taste matters more than fashion. Animals nearby, simple honest food, conversation if wanted."]], "darkTitle": "Autumn in the house now", "dark": ["In autumn the house is warm: maple and persimmon, hearty food and light in the window.", "Gifts with a card and sweets for evening tea. The winter osechi box is already in the catalogue, prices unchanged.", "In winter this chapter changes: snow, the house and indigo winter morning. In the house channel we show what is cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of an autumn room in the house: maple outside and tea"}}, "q5rest": ["tasty food", "animals nearby", "conversation", "time alone"]};
+var order=['winter','spring','summer','autumn'];
+var answers={},free={},season='winter',picked=-1;
+function byDate(){var m=new Date().getMonth();return m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn';}
+function initial(){var q=new URLSearchParams(location.search).get('season');if(order.indexOf(q)>-1)return q;try{var s=localStorage.getItem('yy-season');if(order.indexOf(s)>-1)return s;}catch(e){}return byDate();}
+function el(id){return document.getElementById(id);}
+function optionsFor(i){var s=D.seasons[season];if(i===2)return s.q3;if(i===4)return [s.q5].concat(D.q5rest);return D.questions[i].o;}
+function answered(){return Object.keys(answers).filter(function(k){return answers[k];}).length;}
+function compute(){
+ if(answered()<3)return -1;
+ if(answers[3]===D.questions[3].o[0])return 1;
+ var home=0;
+ if(answers[4]===D.q5rest[0]||answers[4]===D.q5rest[1])home++;
+ if(answers[5]&&answers[5]!==D.questions[5].o[3])home++;
+ if(answers[1])home++;
+ return home>=2?2:0;
+}
+function renderQuiz(){
+ var s=D.seasons[season];
+ el('quizTitle').textContent=s.title;
+ el('quizIntro').textContent=s.intro;
+ el('quizSeasonName').textContent=s.name;
+ el('quizSeasonKanji').textContent=s.kanji;
+ el('guestTitle').textContent=s.guestTitle;
+ el('quizSmell').textContent=s.smell;
+ var wrap=el('quizQuestions');wrap.innerHTML='';
+ D.questions.forEach(function(q,i){
+  var div=document.createElement('div');div.className='q';
+  var h=document.createElement('h3');h.innerHTML='<i>'+(i+1)+'</i>';h.appendChild(document.createTextNode(q.t));div.appendChild(h);
+  var opts=document.createElement('div');opts.className='opts';
+  optionsFor(i).forEach(function(o){
+   var b=document.createElement('button');b.type='button';b.className='opt';b.textContent=o;
+   b.setAttribute('aria-pressed',answers[i]===o?'true':'false');
+   b.addEventListener('click',function(){answers[i]=(answers[i]===o?'':o);renderQuiz();});
+   opts.appendChild(b);
+  });
+  div.appendChild(opts);
+  if(q.free){var lab=document.createElement('label');lab.className='free-label';lab.appendChild(document.createTextNode(q.free));
+   var inp=document.createElement('input');inp.type='text';inp.value=free[i]||'';inp.setAttribute('autocomplete','off');
+   inp.addEventListener('input',function(){free[i]=inp.value;});
+   lab.appendChild(inp);div.appendChild(lab);}
+  wrap.appendChild(div);
+ });
+ picked=compute();
+ var gw=el('quizGuests');gw.innerHTML='';
+ s.guests.forEach(function(g,i){
+  var d=document.createElement('div');d.className='guest'+(i===picked?' picked':'');
+  var badge=document.createElement('span');badge.className='badge';badge.textContent=D.picked;d.appendChild(badge);
+  var b=document.createElement('b');b.textContent=g[0];d.appendChild(b);
+  var sp=document.createElement('span');sp.textContent=g[1];d.appendChild(sp);
+  gw.appendChild(d);
+ });
+ el('quizNeed').textContent=picked>-1?'':D.need;
+}
+function applySeason(next,save){
+ season=next;var s=D.seasons[season];
+ document.body.setAttribute('data-season',season);
+ document.querySelectorAll('.seasons button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-season')===season?'true':'false');});
+ el('coverImg').src=D.base+'book-'+season+'-house.svg';
+ el('hankoKanji').textContent=s.kanji;el('hankoName').textContent=s.name;
+ el('roomImg').src=D.base+'book-'+season+'-room.svg';el('roomImg').alt=s.roomAlt;
+ el('darkTitle').textContent=s.darkTitle;
+ el('darkP1').textContent=s.dark[0];el('darkP2').textContent=s.dark[1];el('darkP3').textContent=s.dark[2];
+ if(answers[2]&&s.q3.indexOf(answers[2])<0)answers[2]='';
+ if(answers[4]&&optionsFor(4).indexOf(answers[4])<0)answers[4]='';
+ renderQuiz();
+ if(save){try{localStorage.setItem('yy-season',season);}catch(e){}}
+}
+document.querySelectorAll('.seasons button').forEach(function(b){
+ b.addEventListener('click',function(){applySeason(b.getAttribute('data-season'),true);});
+});
+el('quizStop').addEventListener('click',function(){renderQuiz();el('quizGuests').scrollIntoView({behavior:'smooth',block:'center'});});
+el('quizSend').addEventListener('click',function(e){
+ e.preventDefault();
+ var s=D.seasons[season];var lines=[D.msgHead+' ('+s.name+'):'];
+ D.questions.forEach(function(q,i){
+  var v=answers[i]||'';var f=(free[i]||'').trim();
+  if(v||f)lines.push((i+1)+' - '+(v||'')+(f?(v?', ':'')+f:''));
+ });
+ if(picked>-1)lines.push(D.msgGuest+s.guests[picked][0]+'.');
+ var a=document.createElement('a');
+ a.href='https://t.me/WithloveHabiba?text='+encodeURIComponent(lines.join('\n'));
+ document.body.appendChild(a);a.click();a.remove();
+});
+applySeason(initial(),false);
 })();
 </script>
 </body></html>
