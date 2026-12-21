@@ -1,3 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /yujin-yumeko/demo/
+Disallow: /yujin-yumeko/demo1/
+Disallow: /yujin-yumeko/demo2/
+Disallow: /yujin-yumeko/demo3/
 Sitemap: https://eugene-chernushevich.github.io/sitemap.xml
