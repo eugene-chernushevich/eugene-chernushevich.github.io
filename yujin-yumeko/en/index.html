@@ -401,6 +401,8 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 @media(min-width:700px){.jumpnav{padding:20px 48px 2px;justify-content:center}.glossary{margin:30px 48px 0}}
 html,body{overflow-x:clip}
 .taste-photo{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:22px;border:1px solid rgba(180,140,74,.55);margin:6px 0 18px;cursor:zoom-in}
+button,input,textarea,select{font:inherit}
+.glossary{margin-top:16px}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -421,6 +423,18 @@ html,body{overflow-x:clip}
 <div class="facts"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">We cook and sew only to your order</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Old recipes and traditional patterns</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Without white sugar, lactose or gluten</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Mochi XXL and real chocolate</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Weekly meals to your tastes</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Fitting and pickup, over tea</span></div>
 <p class="note">The house landscapes are drawn, like in an old book. The food and clothing in the photographs are real.</p>
 <nav class="jumpnav" aria-label="Chapters of the house"><a href="#house">House</a><a href="#start">Where to start</a><a href="#works">Works</a><a href="#shelves">Menu and prices</a><a href="#order">How to order</a></nav>
+<details class="glossary"><summary>Words of the house, if something is new</summary><dl>
+<div><dt>Mochi</dt><dd>a soft rice cake with cream and filling</dd></div>
+<div><dt>Wagashi</dt><dd>Japanese sweets for tea</dd></div>
+<div><dt>Osechi</dt><dd>a New Year box of food with wishes for the year</dd></div>
+<div><dt>Bento</dt><dd>food or a cake in a box, for a small company</dd></div>
+<div><dt>Furoshiki</dt><dd>a cloth for wrapping a gift beautifully</dd></div>
+<div><dt>Haori</dt><dd>a jacket worn over everyday clothes or kimono</dd></div>
+<div><dt>Yukata</dt><dd>a light summer kimono</dd></div>
+<div><dt>Obi</dt><dd>a wide belt for kimono</dd></div>
+</dl></details>
+
+
 
 
 <figure class="interlude" id="garden1"><img src="../assets/garden-pond-opt.svg" alt="" loading="lazy"><figcaption>The house is quiet, and the tea is already hot.</figcaption></figure>
@@ -444,7 +458,7 @@ html,body{overflow-x:clip}
 <article class="card"><img src="../assets/kimono-blue-orange-obi-800.svg" alt="Kimono with a blue pattern, oranges and an obi belt" width="800" height="533" decoding="async" loading="lazy"><div class="in"><div class="tag">Clothing for you</div><h3>Haori and kimono</h3><p>The price is for the work, fabric is paid for separately. A finished haori with fabric usually costs about <span class="nowrap">680-1180 BYN</span>.</p><div class="buy"><div class="price">from 380 <small>BYN</small></div><a class="ask" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20a%20haori%20or%20kimono%20to%20measure.%20Where%20do%20we%20start%3F">Talk about clothing</a></div></div></article>
 <article class="card"><img src="../assets/gift-set-wide-800.svg" alt="A gift set of sweets in small boxes with truffles" width="800" height="533" decoding="async" loading="lazy"><div class="in"><div class="tag">Until January</div><h3>Gift sets</h3><p>The Winter Tea set: 2 mochi, 2 truffles and a card. We can put other sets together for your occasion and date.</p><div class="buy"><div class="price">from 49 <small>BYN</small></div><a class="ask" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift%20set%20from%2049%20BYN.%20What%20do%20you%20suggest%20for%20my%20date%3F">Gather a gift</a></div></div></article>
 </div>
-<p class="calm">You can collect your order near Komarovka, we will give you the exact address and time when you order. Delivery is paid separately, and we will help you arrange a courier. The minimum order is <span class="nowrap">40 BYN</span>; the first mochi mini set for <span class="nowrap">24 BYN</span> for pickup and bread as a separate order from two loaves can be ordered without the minimum. <a href="#order">How to order and prepayment</a></p>
+<p class="calm">You can collect your order near Komarovka, we will give you the exact address and time when you order. Delivery is paid separately, and we will help you arrange a courier. The minimum order is <span class="nowrap">40 BYN</span>; the first mochi mini set for <span class="nowrap">24 BYN</span> for pickup and bread as a separate order from two loaves can be ordered without the minimum.</p><p class="calm"><a class="btn paperbtn" href="#order">How to order and prepayment</a></p>
 </section>
 
 <section id="voices"><div class="reviews"><div class="rlab">Customer reviews</div><div class="rgrid"><blockquote>“Ordered the strawberry mochi two days ahead, as asked. A bit pricey, but the size is large, one was enough for the evening”<small>Maria · Mofmarket · 5 stars</small></blockquote><blockquote>“Very tasty cookies, thank you so much!”<small>Olga · Kufar · 5 stars</small></blockquote></div></div></section>
@@ -464,17 +478,6 @@ html,body{overflow-x:clip}
 <img class="taste-photo" src="../assets/real-kitchen-table-600.webp" alt="A table at home with food and tea" loading="lazy" decoding="async">
 <div class="taste"><div><b>How we usually cook</b><span>Without added white sugar, without lactose and without gluten. Sweetness usually comes from stevia. If you want the classic version with sugar and ordinary milk, tell us when you order.</span></div><div><b>What we never use</b><span>We never use pork or pork gelatin. We do not put mastic on cakes.</span></div><div><b>Allergy and coeliac disease</b><span>If you have severe coeliac disease or a severe allergy, write to us in advance. We will honestly say whether we can cook safely for you. Every package lists the ingredients, date, shelf life and allergens.</span></div></div>
 </section>
-<details class="glossary"><summary>Words of the house, if something is new</summary><dl>
-<div><dt>Mochi</dt><dd>a soft rice cake with cream and filling</dd></div>
-<div><dt>Wagashi</dt><dd>Japanese sweets for tea</dd></div>
-<div><dt>Osechi</dt><dd>a New Year box of food with wishes for the year</dd></div>
-<div><dt>Bento</dt><dd>food or a cake in a box, for a small company</dd></div>
-<div><dt>Furoshiki</dt><dd>a cloth for wrapping a gift beautifully</dd></div>
-<div><dt>Haori</dt><dd>a jacket worn over everyday clothes or kimono</dd></div>
-<div><dt>Yukata</dt><dd>a light summer kimono</dd></div>
-<div><dt>Obi</dt><dd>a wide belt for kimono</dd></div>
-</dl></details>
-
 <section id="shelves">
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter five</div>
 <h2>What we make</h2>
@@ -486,7 +489,7 @@ html,body{overflow-x:clip}
 <article class="shelf"><img class="shelf-photo" src="../assets/gift-boxes-wide-800.svg" alt="Gift boxes with sweets on a table" width="800" height="533" loading="lazy" decoding="async"><h3>Gifts and small things</h3><p class="snote">Write to us who the gift is for and the date. We will put the set together and sign the card.</p><div class="row"><span>Gift sets</span><b>from 49 BYN</b></div><div class="row"><span>Handmade candles</span><b>from 12 BYN</b></div><div class="row"><span>Handmade soap</span><b>from 16 BYN</b></div><div class="row"><span>Cards with hanko</span><b>from 10 BYN</b></div><div class="row"><span>Furoshiki wrapping cloth</span><b>from 25 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift.%20Will%20you%20help%20choose%20the%20contents%3F">Gather a gift →</a></article>
 <article class="shelf"><img class="shelf-photo" src="../assets/kimono-person-apple-800.svg" alt="A person in a kimono holding an apple, face not shown" width="800" height="533" loading="lazy" decoding="async"><h3>Kimono for every day</h3><p class="snote">Kimono simply means clothing, something you live in every day. A haori is worn over ordinary clothes. We take measurements together, and the fitting is over tea. Prices are for the work, fabric is chosen and paid for separately.</p><div class="row"><span>Haori</span><b>from 380 BYN</b></div><div class="row"><span>Yukata</span><b>from 400 BYN</b></div><div class="row"><span>Kimono</span><b>from 600 BYN</b></div><div class="row"><span>Obi, juban - each piece</span><b>from 120 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20sewing%20to%20measure.%20Which%20fabrics%20and%20timelines%3F">Ask about sewing →</a></article>
 </div>
-<div class="btns" style="margin-top:22px"><a class="btn darkbtn" href="../catalog.pdf">Catalogue · 126 items, PDF in Russian</a><a class="btn paperbtn" href="../presentation.pdf">House presentation, PDF in Russian</a></div>
+<p class="calm">The full list of what we can make is in the catalogue. The presentation is a short story of the house, easy to forward.</p><div class="btns" style="margin-top:14px"><a class="btn darkbtn" href="../catalog.pdf">Catalogue: 126 items and prices, PDF in Russian</a><a class="btn paperbtn" href="../presentation.pdf">Presentation: the house in short, PDF in Russian</a></div>
 </section>
 
 <figure class="interlude" id="garden2"><img src="../assets/garden-tea-window-opt.svg" alt="" loading="lazy"><figcaption>Tea on the table, a garden outside the window. That is an ordinary evening in our house.</figcaption></figure>
