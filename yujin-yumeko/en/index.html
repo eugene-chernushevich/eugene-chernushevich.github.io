@@ -388,6 +388,17 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 .lightbox img{max-width:100%;max-height:82svh;object-fit:contain;border-radius:18px;border:1px solid var(--gold)}
 .lightbox figcaption{color:#f6ecd2;font-size:16px;margin-top:14px;text-align:center}
 .lightbox button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(13,21,46,.8);color:#f6ecd2;font-size:22px;cursor:pointer}
+
+.jumpnav{display:flex;gap:9px;overflow-x:auto;padding:16px 18px 2px;scrollbar-width:none}
+.jumpnav::-webkit-scrollbar{display:none}
+.jumpnav a{flex:0 0 auto;border:1px solid var(--gold);border-radius:999px;padding:10px 16px;color:var(--indigo);background:var(--cream);text-decoration:none;font-size:14.5px;white-space:nowrap}
+.glossary{margin:26px 18px 0;background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;padding:18px 20px}
+.glossary summary{cursor:pointer;color:var(--indigo);font-size:17px;font-weight:600}
+.glossary dl{margin-top:14px;display:grid;gap:10px}
+.glossary div{display:flex;gap:12px;font-size:15px;line-height:1.5}
+.glossary dt{color:var(--aka);font-weight:700;flex:0 0 92px}
+.glossary dd{color:#40362a}
+@media(min-width:700px){.jumpnav{padding:20px 48px 2px;justify-content:center}.glossary{margin:30px 48px 0}}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -407,6 +418,8 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 </header>
 <div class="facts"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">We cook and sew only to your order</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Old recipes and traditional patterns</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Without white sugar, lactose or gluten</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Mochi XXL and real chocolate</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Weekly meals to your tastes</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Fitting and pickup, over tea</span></div>
 <p class="note">The house landscapes are drawn, like in an old book. The food and clothing in the photographs are real.</p>
+<nav class="jumpnav" aria-label="Chapters of the house"><a href="#house">House</a><a href="#start">Where to start</a><a href="#works">Works</a><a href="#shelves">Menu and prices</a><a href="#order">How to order</a></nav>
+
 
 <figure class="interlude" id="garden1"><img src="../assets/garden-pond-opt.svg" alt="" loading="lazy"><figcaption>The house is quiet, and the tea is already hot.</figcaption></figure>
 
@@ -462,6 +475,16 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <p class="sub">Here, briefly, is what we cook with and what it is important to tell us in advance.</p>
 <div class="taste"><div><b>How we usually cook</b><span>Without added white sugar, without lactose and without gluten. Sweetness usually comes from stevia. If you want the classic version with sugar and ordinary milk, tell us when you order.</span></div><div><b>What we never use</b><span>We never use pork or pork gelatin. We do not put mastic on cakes.</span></div><div><b>Allergy and coeliac disease</b><span>If you have severe coeliac disease or a severe allergy, write to us in advance. We will honestly say whether we can cook safely for you. Every package lists the ingredients, date, shelf life and allergens.</span></div></div>
 </section>
+<details class="glossary"><summary>Words of the house, if something is new</summary><dl>
+<div><dt>Mochi</dt><dd>a soft rice cake with cream and filling</dd></div>
+<div><dt>Wagashi</dt><dd>Japanese sweets for tea</dd></div>
+<div><dt>Osechi</dt><dd>a New Year box of food with wishes for the year</dd></div>
+<div><dt>Bento</dt><dd>food or a cake in a box, for a small company</dd></div>
+<div><dt>Furoshiki</dt><dd>a cloth for wrapping a gift beautifully</dd></div>
+<div><dt>Haori</dt><dd>a jacket worn over everyday clothes or kimono</dd></div>
+<div><dt>Yukata</dt><dd>a light summer kimono</dd></div>
+<div><dt>Obi</dt><dd>a wide belt for kimono</dd></div>
+</dl></details>
 
 <figure class="interlude" id="garden2"><img src="../assets/garden-tea-window-opt.svg" alt="" loading="lazy"><figcaption>Tea on the table, a garden outside the window. That is an ordinary evening in our house.</figcaption></figure>
 

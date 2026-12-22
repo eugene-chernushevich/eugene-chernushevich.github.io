@@ -388,6 +388,17 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 .lightbox img{max-width:100%;max-height:82svh;object-fit:contain;border-radius:18px;border:1px solid var(--gold)}
 .lightbox figcaption{color:#f6ecd2;font-size:16px;margin-top:14px;text-align:center}
 .lightbox button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(13,21,46,.8);color:#f6ecd2;font-size:22px;cursor:pointer}
+
+.jumpnav{display:flex;gap:9px;overflow-x:auto;padding:16px 18px 2px;scrollbar-width:none}
+.jumpnav::-webkit-scrollbar{display:none}
+.jumpnav a{flex:0 0 auto;border:1px solid var(--gold);border-radius:999px;padding:10px 16px;color:var(--indigo);background:var(--cream);text-decoration:none;font-size:14.5px;white-space:nowrap}
+.glossary{margin:26px 18px 0;background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;padding:18px 20px}
+.glossary summary{cursor:pointer;color:var(--indigo);font-size:17px;font-weight:600}
+.glossary dl{margin-top:14px;display:grid;gap:10px}
+.glossary div{display:flex;gap:12px;font-size:15px;line-height:1.5}
+.glossary dt{color:var(--aka);font-weight:700;flex:0 0 92px}
+.glossary dd{color:#40362a}
+@media(min-width:700px){.jumpnav{padding:20px 48px 2px;justify-content:center}.glossary{margin:30px 48px 0}}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -407,6 +418,8 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 </header>
 <div class="facts"><span><img src="assets/logo-fan-uchiwa.svg" alt="">Готовим и шьем только под ваш заказ</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Старые рецепты и традиционный крой</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Без белого сахара, лактозы и глютена</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Моти XXL и настоящий шоколад</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Еда на неделю по вашим вкусам</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Примерка и выдача - за чаем</span></div>
 <p class="note">Пейзажи дома нарисованы, как в старой книге. Еда и одежда на фотографиях настоящие.</p>
+<nav class="jumpnav" aria-label="Главы дома"><a href="#house">Дом</a><a href="#start">С чего начать</a><a href="#works">Работы</a><a href="#shelves">Меню и цены</a><a href="#order">Как заказать</a></nav>
+
 
 <figure class="interlude" id="garden1"><img src="assets/garden-pond-opt.svg" alt="" loading="lazy"><figcaption>В доме тихо, а чай уже горячий.</figcaption></figure>
 
@@ -462,6 +475,16 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <p class="sub">Здесь коротко о том, из чего мы готовим и что важно сказать нам заранее.</p>
 <div class="taste"><div><b>Как мы готовим обычно</b><span>Без добавленного белого сахара, без лактозы и без глютена. Сладость обычно дает стевия. Если вы хотите классический вариант с сахаром и обычным молоком, скажите нам при заказе.</span></div><div><b>Чего мы не используем</b><span>Свинину и свиной желатин мы не используем никогда. Мастику на торты мы не кладем.</span></div><div><b>Аллергия и целиакия</b><span>Если у вас тяжелая целиакия или тяжелая аллергия, напишите нам заранее. Мы честно скажем, сможем ли приготовить безопасно. На упаковке указаны состав, дата, срок годности и аллергены.</span></div></div>
 </section>
+<details class="glossary"><summary>Слова дома, если что-то незнакомо</summary><dl>
+<div><dt>Моти</dt><dd>мягкое рисовое пирожное с кремом и начинкой</dd></div>
+<div><dt>Вагаси</dt><dd>японские сладости к чаю</dd></div>
+<div><dt>О-сэти</dt><dd>новогодняя коробка еды с пожеланиями на год</dd></div>
+<div><dt>Бенто</dt><dd>еда или торт в коробочке, для небольшой компании</dd></div>
+<div><dt>Фуросики</dt><dd>платок, в который красиво заворачивают подарок</dd></div>
+<div><dt>Хаори</dt><dd>накидка поверх обычной одежды или кимоно</dd></div>
+<div><dt>Юката</dt><dd>легкое летнее кимоно</dd></div>
+<div><dt>Оби</dt><dd>широкий пояс к кимоно</dd></div>
+</dl></details>
 
 <figure class="interlude" id="garden2"><img src="assets/garden-tea-window-opt.svg" alt="" loading="lazy"><figcaption>Чай на столе, за окном сад. Так выглядит обычный вечер в доме.</figcaption></figure>
 
