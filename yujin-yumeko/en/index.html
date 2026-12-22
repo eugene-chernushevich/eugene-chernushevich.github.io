@@ -382,14 +382,14 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 #voices{padding-top:10px}
 
 /* lightbox: tap a photo to see it large */
-.card img,.shelf-photo,.work img{cursor:zoom-in}
+.card img,.shelf-photo,.work img,.taste-photo{cursor:zoom-in}
 .lightbox{position:fixed;inset:0;z-index:40;background:rgba(10,16,34,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
 .lightbox.open{display:flex}
 .lightbox img{max-width:100%;max-height:82svh;object-fit:contain;border-radius:18px;border:1px solid var(--gold)}
 .lightbox figcaption{color:#f6ecd2;font-size:16px;margin-top:14px;text-align:center}
 .lightbox button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(13,21,46,.8);color:#f6ecd2;font-size:22px;cursor:pointer}
 
-.jumpnav{display:flex;gap:9px;overflow-x:auto;padding:16px 18px 2px;scrollbar-width:none}
+.jumpnav{display:flex;flex-wrap:wrap;gap:9px;padding:16px 18px 2px}
 .jumpnav::-webkit-scrollbar{display:none}
 .jumpnav a{flex:0 0 auto;border:1px solid var(--gold);border-radius:999px;padding:10px 16px;color:var(--indigo);background:var(--cream);text-decoration:none;font-size:14.5px;white-space:nowrap}
 .glossary{margin:26px 18px 0;background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;padding:18px 20px}
@@ -399,6 +399,8 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 .glossary dt{color:var(--aka);font-weight:700;flex:0 0 92px}
 .glossary dd{color:#40362a}
 @media(min-width:700px){.jumpnav{padding:20px 48px 2px;justify-content:center}.glossary{margin:30px 48px 0}}
+html,body{overflow-x:clip}
+.taste-photo{width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;border-radius:22px;border:1px solid rgba(180,140,74,.55);margin:6px 0 18px;cursor:zoom-in}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -455,24 +457,11 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <p class="calm">The photographs show real works of the house. Yours will be made for your taste, date and measurements, so it will be a little different and only yours.</p>
 </section>
 
-<section id="shelves">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter four</div>
-<h2>What we make</h2>
-<p class="sub">Here are five shelves with our main prices. The full list of 126 items is in the catalogue.</p>
-<div class="shelves">
-<article class="shelf"><img class="shelf-photo" src="../assets/bread-home-sliced-800.svg" alt="Home bread sliced, two loaves on a plate" width="800" height="533" loading="lazy" decoding="async"><h3>Meals and bread</h3><p class="snote">We cook food for several days and bake bread from flour we mill ourselves.</p><div class="row"><span>Meals for 3 days</span><b>110 BYN</b></div><div class="row"><span>Weekly meals, 21 portions</span><b>250 BYN</b></div><div class="row"><span>Subscription for 4 weeks</span><b>900 BYN</b></div><div class="row"><span>Mains and prepared dishes, per portion</span><b>12-22 BYN</b></div><div class="row"><span>Home bread, about 500 g</span><b>from 15 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20meals%20or%20bread.%20What%20do%20you%20suggest%3F">Ask about food →</a></article>
-<article class="shelf"><img class="shelf-photo" src="../assets/real-pastry-hand-600.webp" alt="A plate of mochi in different flavours" width="800" height="533" loading="lazy" decoding="async"><h3>Sweets for tea</h3><p class="snote">Mochi, wagashi, cookies and other sweets for tea and for a celebration.</p><div class="row"><span>Mochi XXL, each</span><b>11-13 BYN</b></div><div class="row"><span>Dorayaki and taiyaki</span><b>6 BYN</b></div><div class="row"><span>Seasonal shaped wagashi</span><b>from 10 BYN</b></div><div class="row"><span>Cookies, 300 g</span><b>12-16 BYN</b></div><div class="row"><span>Sweet week, with meal plan</span><b>50 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20sweets%20for%20tea.%20What%20is%20fresh%3F">Ask about sweets →</a></article>
-<article class="shelf"><img class="shelf-photo" src="../assets/island-art-cake-wide-800.svg" alt="Island art cake with green crumb and jelly" width="800" height="533" loading="lazy" decoding="async"><h3>Cakes and chocolate</h3><p class="snote">We make cakes without mastic. We make chocolate from grated cacao, the taste is soft, without strong bitterness.</p><div class="row"><span>Midi bento, 800-850 g</span><b>85 BYN</b></div><div class="row"><span>Cakes for a date</span><b>from 110 BYN/kg</b></div><div class="row"><span>Island art cake, 1.2 kg</span><b>130 BYN</b></div><div class="row"><span>Mochi cake</span><b>120 BYN/kg</b></div><div class="row"><span>Truffles, set of 10</span><b>60 BYN</b></div><div class="row"><span>Chocolate bar, 90-100 g</span><b>from 17 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20a%20cake%20or%20chocolate%20for%20a%20date.%20What%20do%20you%20suggest%3F">Ask about a cake →</a></article>
-<article class="shelf"><img class="shelf-photo" src="../assets/gift-boxes-wide-800.svg" alt="Gift boxes with sweets on a table" width="800" height="533" loading="lazy" decoding="async"><h3>Gifts and small things</h3><p class="snote">Write to us who the gift is for and the date. We will put the set together and sign the card.</p><div class="row"><span>Gift sets</span><b>from 49 BYN</b></div><div class="row"><span>Handmade candles</span><b>from 12 BYN</b></div><div class="row"><span>Handmade soap</span><b>from 16 BYN</b></div><div class="row"><span>Cards with hanko</span><b>from 10 BYN</b></div><div class="row"><span>Furoshiki wrapping cloth</span><b>from 25 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift.%20Will%20you%20help%20choose%20the%20contents%3F">Gather a gift →</a></article>
-<article class="shelf"><img class="shelf-photo" src="../assets/kimono-person-apple-800.svg" alt="A person in a kimono holding an apple, face not shown" width="800" height="533" loading="lazy" decoding="async"><h3>Kimono for every day</h3><p class="snote">Kimono simply means clothing, something you live in every day. A haori is worn over ordinary clothes. We take measurements together, and the fitting is over tea. Prices are for the work, fabric is chosen and paid for separately.</p><div class="row"><span>Haori</span><b>from 380 BYN</b></div><div class="row"><span>Yukata</span><b>from 400 BYN</b></div><div class="row"><span>Kimono</span><b>from 600 BYN</b></div><div class="row"><span>Obi, juban - each piece</span><b>from 120 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20sewing%20to%20measure.%20Which%20fabrics%20and%20timelines%3F">Ask about sewing →</a></article>
-</div>
-<div class="btns" style="margin-top:22px"><a class="btn darkbtn" href="../catalog.pdf">Catalogue · 126 items, PDF in Russian</a><a class="btn paperbtn" href="../presentation.pdf">House presentation, PDF in Russian</a></div>
-</section>
-
 <section id="taste">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter five</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter four</div>
 <h2>Taste and ingredients</h2>
 <p class="sub">Here, briefly, is what we cook with and what it is important to tell us in advance.</p>
+<img class="taste-photo" src="../assets/real-kitchen-table-600.webp" alt="A table at home with food and tea" loading="lazy" decoding="async">
 <div class="taste"><div><b>How we usually cook</b><span>Without added white sugar, without lactose and without gluten. Sweetness usually comes from stevia. If you want the classic version with sugar and ordinary milk, tell us when you order.</span></div><div><b>What we never use</b><span>We never use pork or pork gelatin. We do not put mastic on cakes.</span></div><div><b>Allergy and coeliac disease</b><span>If you have severe coeliac disease or a severe allergy, write to us in advance. We will honestly say whether we can cook safely for you. Every package lists the ingredients, date, shelf life and allergens.</span></div></div>
 </section>
 <details class="glossary"><summary>Words of the house, if something is new</summary><dl>
@@ -485,6 +474,20 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <div><dt>Yukata</dt><dd>a light summer kimono</dd></div>
 <div><dt>Obi</dt><dd>a wide belt for kimono</dd></div>
 </dl></details>
+
+<section id="shelves">
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter five</div>
+<h2>What we make</h2>
+<p class="sub">Here are five shelves with our main prices. The full list of 126 items is in the catalogue.</p>
+<div class="shelves">
+<article class="shelf"><img class="shelf-photo" src="../assets/bread-home-sliced-800.svg" alt="Home bread sliced, two loaves on a plate" width="800" height="533" loading="lazy" decoding="async"><h3>Meals and bread</h3><p class="snote">We cook food for several days and bake bread from flour we mill ourselves.</p><div class="row"><span>Meals for 3 days</span><b>110 BYN</b></div><div class="row"><span>Weekly meals, 21 portions</span><b>250 BYN</b></div><div class="row"><span>Subscription for 4 weeks</span><b>900 BYN</b></div><div class="row"><span>Mains and prepared dishes, per portion</span><b>12-22 BYN</b></div><div class="row"><span>Home bread, about 500 g</span><b>from 15 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20meals%20or%20bread.%20What%20do%20you%20suggest%3F">Ask about food →</a></article>
+<article class="shelf"><img class="shelf-photo" src="../assets/real-pastry-hand-600.webp" alt="A plate of mochi in different flavours" width="800" height="533" loading="lazy" decoding="async"><h3>Sweets for tea</h3><p class="snote">Mochi, wagashi, cookies and other sweets for tea and for a celebration.</p><div class="row"><span>Mochi XXL, each</span><b>11-13 BYN</b></div><div class="row"><span>Dorayaki and taiyaki</span><b>6 BYN</b></div><div class="row"><span>Seasonal shaped wagashi</span><b>from 10 BYN</b></div><div class="row"><span>Cookies, 300 g</span><b>12-16 BYN</b></div><div class="row"><span>Sweet week, with meal plan</span><b>50 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20sweets%20for%20tea.%20What%20is%20fresh%3F">Ask about sweets →</a></article>
+<article class="shelf"><img class="shelf-photo" src="../assets/island-art-cake-wide-800.svg" alt="Island art cake with green crumb and jelly" width="800" height="533" loading="lazy" decoding="async"><h3>Cakes and chocolate</h3><p class="snote">We make cakes without mastic. We make chocolate from grated cacao, the taste is soft, without strong bitterness.</p><div class="row"><span>Midi bento, 800-850 g</span><b>85 BYN</b></div><div class="row"><span>Cakes for a date</span><b>from 110 BYN/kg</b></div><div class="row"><span>Island art cake, 1.2 kg</span><b>130 BYN</b></div><div class="row"><span>Mochi cake</span><b>120 BYN/kg</b></div><div class="row"><span>Truffles, set of 10</span><b>60 BYN</b></div><div class="row"><span>Chocolate bar, 90-100 g</span><b>from 17 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20a%20cake%20or%20chocolate%20for%20a%20date.%20What%20do%20you%20suggest%3F">Ask about a cake →</a></article>
+<article class="shelf"><img class="shelf-photo" src="../assets/gift-boxes-wide-800.svg" alt="Gift boxes with sweets on a table" width="800" height="533" loading="lazy" decoding="async"><h3>Gifts and small things</h3><p class="snote">Write to us who the gift is for and the date. We will put the set together and sign the card.</p><div class="row"><span>Gift sets</span><b>from 49 BYN</b></div><div class="row"><span>Handmade candles</span><b>from 12 BYN</b></div><div class="row"><span>Handmade soap</span><b>from 16 BYN</b></div><div class="row"><span>Cards with hanko</span><b>from 10 BYN</b></div><div class="row"><span>Furoshiki wrapping cloth</span><b>from 25 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift.%20Will%20you%20help%20choose%20the%20contents%3F">Gather a gift →</a></article>
+<article class="shelf"><img class="shelf-photo" src="../assets/kimono-person-apple-800.svg" alt="A person in a kimono holding an apple, face not shown" width="800" height="533" loading="lazy" decoding="async"><h3>Kimono for every day</h3><p class="snote">Kimono simply means clothing, something you live in every day. A haori is worn over ordinary clothes. We take measurements together, and the fitting is over tea. Prices are for the work, fabric is chosen and paid for separately.</p><div class="row"><span>Haori</span><b>from 380 BYN</b></div><div class="row"><span>Yukata</span><b>from 400 BYN</b></div><div class="row"><span>Kimono</span><b>from 600 BYN</b></div><div class="row"><span>Obi, juban - each piece</span><b>from 120 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20sewing%20to%20measure.%20Which%20fabrics%20and%20timelines%3F">Ask about sewing →</a></article>
+</div>
+<div class="btns" style="margin-top:22px"><a class="btn darkbtn" href="../catalog.pdf">Catalogue · 126 items, PDF in Russian</a><a class="btn paperbtn" href="../presentation.pdf">House presentation, PDF in Russian</a></div>
+</section>
 
 <figure class="interlude" id="garden2"><img src="../assets/garden-tea-window-opt.svg" alt="" loading="lazy"><figcaption>Tea on the table, a garden outside the window. That is an ordinary evening in our house.</figcaption></figure>
 
@@ -678,7 +681,7 @@ applySeason(initial(),false);
   box.classList.add('open');btn.focus();
  }
  function close(){box.classList.remove('open');img.removeAttribute('src');}
- document.querySelectorAll('.card img,.shelf-photo,.work img').forEach(function(el){
+ document.querySelectorAll('.card img,.shelf-photo,.work img,.taste-photo').forEach(function(el){
   el.setAttribute('tabindex','0');el.setAttribute('role','button');
   el.addEventListener('click',function(){open(el);});
   el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el);}});
