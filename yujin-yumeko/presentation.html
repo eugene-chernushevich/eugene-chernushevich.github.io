@@ -8,7 +8,10 @@
 <link rel="canonical" href="https://eugene-chernushevich.github.io/yujin-yumeko/presentation.html">
 <meta property="og:title" content="Yujin &amp; Yumeko - презентация дома">
 <meta property="og:description" content="Еда на неделю, сладости, традиционное кимоно. Минск, у Комаровки.">
-<meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/mochi-cake.jpg">
+<meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/og-yujin-yumeko.jpg">
+<meta property="og:url" content="https://eugene-chernushevich.github.io/yujin-yumeko/presentation.html">
+<link rel="icon" href="assets/logo-fan-uchiwa.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
 :root{--indigo:#1d2a52;--aka:#b23a2e;--gold:#b48c4a;--gold2:#e3c37a;--cream:#fbf4e2;--paper:#f3ead6;--ink:#2a2118;--muted:#6f6046}
 *{box-sizing:border-box}html,body{overflow-x:clip}
@@ -82,7 +85,11 @@ footer img{width:84px;height:84px;border-radius:50%}
 footer .motto{font-family:Georgia,serif;font-size:26px;color:var(--indigo);margin:16px 0 8px}
 footer .motto span{display:block}
 footer p{color:var(--muted);font-size:15px}
-.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:5}
+.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:5;transition:transform .25s ease}
+.sticky.hidden{transform:translate(-50%,96px)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pdfline a{display:inline-block;padding:10px 4px}
+main{padding-bottom:96px}
 .sticky a{display:block;background:var(--aka);color:#fff;text-decoration:none;text-align:center;padding:15px 30px;font-size:16px;font-weight:700;white-space:nowrap;border-radius:999px;border:1px solid var(--gold);box-shadow:0 14px 34px rgba(13,21,46,.4)}
 .lightbox{position:fixed;inset:0;z-index:40;background:rgba(10,16,34,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
 .lightbox.open{display:flex}
@@ -93,6 +100,7 @@ footer p{color:var(--muted);font-size:15px}
  .screen{padding:72px 56px 60px}
  .hero{padding:44px 56px 52px}
  .cover .words{padding:10px 56px 56px}
+ .cover .art img{height:min(44svh,440px);min-height:0}
  .proof{grid-template-columns:1fr 1fr;column-gap:44px}
  .sticky{display:none}
  footer{padding-bottom:60px}
@@ -125,14 +133,14 @@ footer p{color:var(--muted);font-size:15px}
 <p class="lead">Мы не магазин готовых вещей. Yumeko ищет рецепты в книгах и записях, обращается к музеям и фрескам и воспроизводит вкус и крой, а не копирует картинку.</p>
 <div class="proof">
 <div><b>Рецепты из книг и крой</b><span>Вкус и одежда рождаются из поиска, а не из шаблона. Кимоно шьется по традиционному крою, а не собирается из нашивок и подделок под Японию.</span></div>
-<div><b>Небольшими партиями</b><span>Готовим и шьем только под ваш заказ. Вкус, размер, состав и дату обсуждаем заранее, до предоплаты.</span></div>
+<div><b>Небольшими партиями</b><span>Готовим и шьём только под ваш заказ. Вкус, размер, состав и дату обсуждаем заранее, до предоплаты.</span></div>
 <div><b>Встреча за чаем</b><span>Примерка и выдача проходят спокойно, с чаем. Истории о доме Yumeko рассказывает сама, когда вы приходите.</span></div>
 <div><b>Как дома</b><span>Для Yumeko Япония - корни и путь к себе. Поэтому в доме чай, тишина и вещи для конкретного человека.</span></div>
 </div>
 <div class="facts">
-<p>Обычно без белого сахара, лактозы и глютена</p>
+<p>Без белого сахара, лактозы и глютена</p>
 <p>Свинину и свиной желатин не используем никогда</p>
-<p>Самовывоз у Комаровки, доставка оплачивается отдельно</p>
+<p>Самовывоз на ул. Веры Хоружей, у Комаровки. Доставка в цену не входит, курьера заказывает и оплачивает покупатель</p>
 </div>
 <details class="glossary"><summary>Слова дома, если что-то незнакомо</summary><dl>
 <div><dt>Моти</dt><dd>мягкое рисовое пирожное с кремом и начинкой</dd></div>
@@ -163,11 +171,11 @@ footer p{color:var(--muted);font-size:15px}
 </article>
 
 <article class="hero">
-<div class="frame"><img src="assets/curry-pumpkin-rice-800.svg" alt="Карри с тыквой и морковью с рисом, порция домашней еды" loading="lazy"></div>
-<div class="kicker">Не готовить</div>
-<h3>Еда на 3 дня</h3>
-<p>9 порций домашней еды и 3 сладости, меню по вашим вкусам. Еда на неделю - 250 BYN.</p>
-<div class="buy"><div class="price">110 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B5%D0%B4%D0%B0%20%D0%BD%D0%B0%203%20%D0%B4%D0%BD%D1%8F%20%D0%B7%D0%B0%20110%20BYN.%20%D0%9A%D0%B0%D0%BA%20%D1%81%D0%BE%D0%B1%D0%B5%D1%80%D1%91%D0%BC%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B8%D0%BC%20%D0%B2%D0%BA%D1%83%D1%81%D0%B0%D0%BC%3F">Собрать меню</a></div>
+<div class="frame"><img src="assets/gift-set-wide-800.svg" alt="Подарочный набор сладостей в коробочках с трюфелями" loading="lazy"></div>
+<div class="kicker">К Новому году</div>
+<h3>Подарочные наборы</h3>
+<p>«Зимний чай»: 2 моти XXL, 2 трюфеля и открытка с ханко. Другие наборы соберём под ваш повод и дату.</p>
+<div class="buy"><div class="price">от 49 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%D0%BE%D1%82%2049%20BYN.%20%D0%A7%D1%82%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%20%D0%BA%20%D0%BC%D0%BE%D0%B5%D0%B9%20%D0%B4%D0%B0%D1%82%D0%B5%3F">Собрать подарок</a></div>
 </article>
 
 <article class="hero">
@@ -179,10 +187,18 @@ footer p{color:var(--muted);font-size:15px}
 </article>
 
 <article class="hero">
+<div class="frame"><img src="assets/curry-pumpkin-rice-800.svg" alt="Карри с тыквой и морковью с рисом, порция домашней еды" loading="lazy"></div>
+<div class="kicker">Не готовить</div>
+<h3>Еда на 3 дня</h3>
+<p>9 порций домашней еды и 3 сладости, меню по вашим вкусам. Неделя - 21 порция за 250 BYN, четыре недели с бронью кухни - 900 BYN.</p>
+<div class="buy"><div class="price">110 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B5%D0%B4%D0%B0%20%D0%BD%D0%B0%203%20%D0%B4%D0%BD%D1%8F%20%D0%B7%D0%B0%20110%20BYN.%20%D0%9A%D0%B0%D0%BA%20%D1%81%D0%BE%D0%B1%D0%B5%D1%80%D1%91%D0%BC%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B8%D0%BC%20%D0%B2%D0%BA%D1%83%D1%81%D0%B0%D0%BC%3F">Собрать меню</a></div>
+</article>
+
+<article class="hero">
 <div class="frame"><img src="assets/chocolate-truffles-800.svg" alt="Трюфели крупным планом, кокосовые и красные" loading="lazy"></div>
 <div class="kicker">Шоколад</div>
 <h3>Трюфели и плитки</h3>
-<p>Настоящий шоколад из тертого какао, вкус мягкий. В наборе 10 трюфелей, плитка от 17 BYN.</p>
+<p>Настоящий шоколад из тёртого какао, вкус мягкий. В наборе 10 трюфелей, плитка от 17 BYN.</p>
 <div class="buy"><div class="price">60 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%D1%82%D1%80%D1%8E%D1%84%D0%B5%D0%BB%D0%B5%D0%B9%20%D0%B7%D0%B0%2060%20BYN.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%B2%D0%BA%D1%83%D1%81%D1%8B%20%D0%B5%D1%81%D1%82%D1%8C%3F">Хочу трюфели</a></div>
 </article>
 
@@ -190,16 +206,8 @@ footer p{color:var(--muted);font-size:15px}
 <div class="frame"><img src="assets/kimono-blue-orange-obi-800.svg" alt="Кимоно с синим узором, апельсинами и поясом оби" loading="lazy"></div>
 <div class="kicker">Одежда для вас</div>
 <h3>Хаори и кимоно</h3>
-<p>По вашим меркам, примерка за чаем. Цена за работу, ткань отдельно, готовое хаори с тканью обычно 680-1180 BYN.</p>
+<p>Хаори от 380 BYN, кимоно от 600 BYN за работу, ткань отдельно. Готовое хаори с тканью обычно 680-1180 BYN, кимоно 900-1400 BYN. Ткани только натуральные, простые вещи от 1-2 дней. Мерки за чаем или пришлите свои.</p>
 <div class="buy"><div class="price">от 380 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%85%D0%B0%D0%BE%D1%80%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BA%D0%B8%D0%BC%D0%BE%D0%BD%D0%BE%20%D0%BF%D0%BE%20%D0%BC%D0%B5%D1%80%D0%BA%D0%B0%D0%BC.%20%D0%A1%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%BD%D1%91%D0%BC%3F">Обсудить одежду</a></div>
-</article>
-
-<article class="hero">
-<div class="frame"><img src="assets/gift-set-wide-800.svg" alt="Подарочный набор сладостей в коробочках с трюфелями" loading="lazy"></div>
-<div class="kicker">Подарок</div>
-<h3>Подарочные наборы</h3>
-<p>«Зимний чай»: 2 моти, 2 трюфеля и открытка. Другие наборы соберем под ваш повод и дату.</p>
-<div class="buy"><div class="price">от 49 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%D0%BE%D1%82%2049%20BYN.%20%D0%A7%D1%82%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%20%D0%BA%20%D0%BC%D0%BE%D0%B5%D0%B9%20%D0%B4%D0%B0%D1%82%D0%B5%3F">Собрать подарок</a></div>
 </article>
 
 <div class="rule"></div>
@@ -211,12 +219,13 @@ footer p{color:var(--muted);font-size:15px}
 <div class="lines">
 <div class="row"><span>Моти XXL, поштучно<small>85-90 г, крем и начинка в мягком рисовом тесте</small></span><b>11-13 BYN</b></div>
 <div class="row"><span>Моти-торт<small>Торт целиком под шапкой мягкого теста моти</small></span><b>120 BYN/кг</b></div>
-<div class="row"><span>Домашний хлеб, около 500 г<small>Печем из муки, которую мелем сами</small></span><b>от 15 BYN</b></div>
+<div class="row"><span>Домашний хлеб, около 500 г<small>Печём из муки, которую мелем сами</small></span><b>от 15 BYN</b></div>
 <div class="row"><span>Печенье, 300 г<small>К чаю, несколько видов на выбор</small></span><b>12-16 BYN</b></div>
-<div class="row"><span>Плитка шоколада, 90-100 г<small>Из тертого какао, обычно на стевии</small></span><b>от 17 BYN</b></div>
+<div class="row"><span>Плитка шоколада, 90-100 г<small>Из тёртого какао, обычно на стевии</small></span><b>от 17 BYN</b></div>
 <div class="row"><span>Арт-торт «Остров», 1,2 кг<small>Шоколадные скалы, мусс и желейная лагуна</small></span><b>130 BYN</b></div>
-<div class="row"><span>Свечи и мыло ручной работы<small>Соевые свечи, нежное мыло на каждый день</small></span><b>от 12 BYN</b></div>
-<div class="row"><span>Юката, работа без ткани<small>Легкое летнее кимоно по вашим меркам</small></span><b>от 400 BYN</b></div>
+<div class="row"><span>Свечи ручной работы<small>Соевые свечи, нежное мыло на каждый день</small></span><b>от 12 BYN</b></div>
+<div class="row"><span>Мыло ручной работы<small>Нежное, на каждый день</small></span><b>от 16 BYN</b></div>
+<div class="row"><span>Юката, работа без ткани<small>Лёгкое летнее кимоно по вашим меркам</small></span><b>от 400 BYN</b></div>
 <div class="row"><span>Оби и дзюбан, каждая вещь<small>Оби - широкий пояс, дзюбан - нижний слой</small></span><b>от 120 BYN</b></div>
 </div>
 <p class="lead" style="margin-top:24px">Минимальный заказ - 40 BYN. Первый мини-сет моти при самовывозе и хлеб от двух буханок можно без минимума.</p>
@@ -234,12 +243,14 @@ footer p{color:var(--muted);font-size:15px}
 <p class="lead">Напишите заранее, и мы честно скажем, успеем ли к вашей дате.</p>
 <div class="steps">
 <div><i>1</i><p><b>Напишите Yumeko,</b> что хотите и к какой дате. Моти часто успеваем в тот же день, еду готовим за сутки, торт за 2-3 дня.</p></div>
-<div><i>2</i><p><b>Обсудим состав и предоплату.</b><span class="paylines"><span>До 50 BYN - полностью.</span><span>От 50 до 150 BYN - наполовину.</span><span>Свыше 150 BYN, рационы и пошив - продукты или материалы полностью и половина работы.</span></span>Чек выдаем, перед выдачей пришлем фото заказа.</p></div>
-<div><i>3</i><p><b>Заберите у Комаровки.</b> Точный адрес и время назовем при заказе, курьера поможем оформить.</p></div>
+<div><i>2</i><p><b>Обсудим состав и предоплату.</b><span class="paylines"><span>Меньше 50 BYN - полностью.</span><span>От 50 до 150 BYN - половина.</span><span>Свыше 150 BYN - продукты или материалы полностью и половина работы.</span></span>Точную сумму назовём до оплаты, чек выдаём при оплате. Отмена до закупки и начала работы - полный возврат, после - остаток за вычетом невозвратного и выполненного. Перед выдачей пришлём фото заказа. При тяжёлой целиакии или тяжёлой аллергии напишите заранее, честно скажем, сможем ли приготовить безопасно.</p></div>
+<div><i>3</i><p><b>Заберите на ул. Веры Хоружей, у Комаровки.</b> Точный адрес и время назовём при заказе. Доставка в цену не входит: курьера заказывает и оплачивает покупатель, мы поможем с оформлением и назовём ориентир стоимости до предоплаты. В заказ кладётся маленький сладкий подарок.</p></div>
 </div>
 <div class="contacts">
 <a class="main" href="https://t.me/WithloveHabiba">Написать Yumeko в Telegram</a>
-<a class="light" href="https://wa.me/375445732529">WhatsApp · +375 44 573-25-29</a>
+<a class="light" href="https://wa.me/375445732529">WhatsApp и Viber · +375 44 573-25-29</a>
+<a class="light" href="https://t.me/YUJIN_YUMEKO">Канал дома @YUJIN_YUMEKO</a>
+<a class="light" href="https://www.instagram.com/yujin.yumeko/">Instagram @yujin.yumeko</a>
 <a class="light" href="./">Вернуться на сайт дома</a>
 </div>
 </section>
@@ -247,7 +258,9 @@ footer p{color:var(--muted);font-size:15px}
 <footer>
 <img src="assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko, веер утива">
 <p class="motto"><span>Будь собой.</span><span>Как дома.</span></p>
-<p>Yujin &amp; Yumeko · Минск, у Комаровки</p>
+<p>Yujin &amp; Yumeko · Минск, ул. Веры Хоружей, у Комаровки</p>
+<p>Заказ принимает Yumeko, Telegram @WithloveHabiba, WhatsApp и Viber +375 44 573-25-29.<br>Если знаете человека, которому здесь будет хорошо, перешлите ему эту страницу.</p>
+<p>«Очень вкусное печенье, спасибо большое!» - Ольга, Kufar, 5 звёзд. «Моти с клубникой заказали за два дня, как просили. Дороговато, но размер большой, одного хватило на вечер» - Maria, Mofmarket, 5 звёзд.</p>
 </footer>
 </main>
 
@@ -270,6 +283,12 @@ footer p{color:var(--muted);font-size:15px}
  box.addEventListener('click',function(e){if(e.target===box)close();});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
+</script>
+<script>
+(function(){var bar=document.querySelector('.sticky');if(!bar)return;var last=window.scrollY;
+window.addEventListener('scroll',function(){var y=window.scrollY;
+if(y>320&&y>last+8)bar.classList.add('hidden');else if(y<last-8||y<320)bar.classList.remove('hidden');
+last=y;},{passive:true});})();
 </script>
 </body>
 </html>
