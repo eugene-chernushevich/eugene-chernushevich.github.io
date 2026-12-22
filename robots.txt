@@ -6,17 +6,37 @@ Disallow: /yujin-yumeko/demo2/
 Disallow: /yujin-yumeko/demo3/
 User-agent: GPTBot
 Allow: /
+Disallow: /yujin-yumeko/demo/
+Disallow: /yujin-yumeko/demo1/
+Disallow: /yujin-yumeko/demo2/
+Disallow: /yujin-yumeko/demo3/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /yujin-yumeko/demo/
+Disallow: /yujin-yumeko/demo1/
+Disallow: /yujin-yumeko/demo2/
+Disallow: /yujin-yumeko/demo3/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /yujin-yumeko/demo/
+Disallow: /yujin-yumeko/demo1/
+Disallow: /yujin-yumeko/demo2/
+Disallow: /yujin-yumeko/demo3/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /yujin-yumeko/demo/
+Disallow: /yujin-yumeko/demo1/
+Disallow: /yujin-yumeko/demo2/
+Disallow: /yujin-yumeko/demo3/
 
 User-agent: YandexAdditionalBot
 Allow: /
+Disallow: /yujin-yumeko/demo/
+Disallow: /yujin-yumeko/demo1/
+Disallow: /yujin-yumeko/demo2/
+Disallow: /yujin-yumeko/demo3/
 
 Sitemap: https://eugene-chernushevich.github.io/sitemap.xml
