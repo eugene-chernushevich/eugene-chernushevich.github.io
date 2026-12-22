@@ -374,6 +374,15 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
  .postulates{background:rgba(13,21,46,.38);font-size:14px;line-height:1.52}
 }
 .calm a{color:var(--aka)}
+
+/* works gallery: real photos, made to order */
+.works{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.work{margin:0;background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;overflow:hidden;box-shadow:0 12px 28px rgba(42,33,24,.10)}
+.work img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.work figcaption{padding:11px 14px 13px;font-size:14.5px;color:var(--indigo);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.work.wide{grid-column:span 2}
+.work.wide img{aspect-ratio:16/8}
+@media(min-width:700px){.works{grid-template-columns:repeat(4,1fr);gap:18px}.work.wide{grid-column:span 2}}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -417,6 +426,14 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <div class="proof"><div><b>Моти XXL, 85-90 г</b><span>Один наш моти весит как полтора-два обычных магазинных. Внутри крем и ягодная начинка, тесто мы делаем из специальной рисовой муки. Моти мы готовим в день выдачи, вкуснее всего они в первые 48 часов.</span></div><div><b>Еда по вашим вкусам</b><span>Меню и торт мы обсудим с вами заранее: что вы любите, что вам нельзя и на сколько человек мы готовим. Дома мы сами не едим лактозу, поэтому умеем готовить без нее.</span></div><div><b>Торты без мастики</b><span>Коржи мы печем сами, шоколад делаем небольшими партиями. Чужую картинку мы не копируем: обсудим с вами вкус и внешний вид и сделаем торт под ваш праздник.</span></div><div><b>Старые книги и крой</b><span>Yumeko изучает старые рецепты и традиционный японский крой. Одежду мы шьем из натуральных тканей, а примерка проходит спокойно, с чаем.</span></div></div>
 <div class="concept"><b>Как живет наш дом</b><p>Для Yumeko Япония - это корни и путь к себе. Она изучает музеи, книги, старые документы и фрески, и постепенно это стало жизнью нашего дома: чай, тишина и вещи, сделанные для конкретного человека.</p><p>На сайте мы показываем, что можно заказать. Истории о доме Yumeko рассказывает сама, когда вы приходите. У нас рады гостю таким, какой он есть.</p></div>
 <div class="reviews"><div class="rlab">Отзывы покупателей</div><div class="rgrid"><blockquote>«Моти с клубникой заказали за два дня, как просили. Дороговато, но размер большой, одного хватило на вечер»<small>Maria · Mofmarket · 5 звёзд</small></blockquote><blockquote>«Очень вкусное печенье, спасибо большое!»<small>Ольга · Kufar · 5 звёзд</small></blockquote></div></div>
+</section>
+
+<section id="works">
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Работы дома</div>
+<h2>Сделано под заказ</h2>
+<p class="sub">Это не готовые вещи и не перепродажа. За каждой работой кропотливый поиск: старые рецепты и записи, книги, музеи и фрески. Yumeko воспроизводит вкус и крой, а не копирует картинку. Такого сочетания еды, сладостей и традиционного пошива в одном доме в Минске мы не знаем.</p>
+<div class="works"><figure class="work wide"><img src="assets/real-cookies-600.webp" alt="Печенье к чаю, тарелка домашнего печенья с кунжутом" loading="lazy" decoding="async"><figcaption>Печенье к чаю</figcaption></figure><figure class="work "><img src="assets/mochi-xxl-cut.jpg" alt="Моти XXL в разрезе, виден крем внутри" loading="lazy" decoding="async"><figcaption>Моти XXL в разрезе</figcaption></figure><figure class="work "><img src="assets/island-art-cake.jpg" alt="Арт-торт Остров с зеленой крошкой и желе" loading="lazy" decoding="async"><figcaption>Арт-торт «Остров»</figcaption></figure><figure class="work "><img src="assets/real-haori-jacquard.svg" alt="Хаори из жаккарда с драконами и пагодами" loading="lazy" decoding="async"><figcaption>Хаори с драконами</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="assets/yukata-full.webp" alt="Юката с синим узором и поясом оби, сшита по меркам" loading="lazy" decoding="async"><figcaption>Юката по меркам</figcaption></figure><figure class="work "><img src="assets/real-mochi-plate-600.webp" alt="Тарелка моти разных вкусов" loading="lazy" decoding="async"><figcaption>Моти разных вкусов</figcaption></figure><figure class="work "><img src="assets/ny-yokan-600.webp" alt="Ёкан, японская сладость к чаю, на тарелке" loading="lazy" decoding="async"><figcaption>Ёкан к чаю</figcaption></figure><figure class="work "><img src="assets/real-truffles-plate-600.webp" alt="Трюфели ручной работы на тарелке" loading="lazy" decoding="async"><figcaption>Трюфели ручной работы</figcaption></figure><figure class="work "><img src="assets/real-dango-gift-600.webp" alt="Данго на шпажках для подарочного набора" loading="lazy" decoding="async"><figcaption>Данго для подарка</figcaption></figure></div>
+<p class="calm">На фотографиях настоящие работы дома. Вашу мы сделаем под ваш вкус, дату и мерки, поэтому она будет немного другой и только вашей.</p>
 </section>
 
 <figure class="interlude" id="garden1"><img src="assets/garden-pond-opt.svg" alt="" loading="lazy"><figcaption>В доме тихо, а чай уже горячий.</figcaption></figure>
