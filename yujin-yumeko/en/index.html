@@ -313,8 +313,6 @@ h2{font-size:min(38px,7.6vw);white-space:nowrap}
 /* QA 2026-12-22: mobile first, gradual. Cover and story stay, heroes and menu get eyes. */
 html{scroll-padding-top:18px}
 .top a{padding:12px 10px;margin-right:-10px}
-.postulates{margin-top:18px;max-width:560px;background:rgba(13,21,46,.46);border:1px solid rgba(227,195,122,.55);border-radius:18px;padding:13px 16px;font-size:15px;line-height:1.55;color:#f6ecd2;backdrop-filter:blur(3px)}
-.postulates b{color:var(--gold2);font-weight:600}
 .seasons button{min-height:46px}
 .facts span{font-size:15.5px}
 .card .buy{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:16px}
@@ -334,7 +332,6 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
  .hero img.bg{height:min(90svh,740px);min-height:640px}
  .hero .in{padding:18px 20px 22px}
  .kicker{margin-top:34px}
- .postulates{font-size:14.5px;padding:12px 14px}
  .seasons-label{font-size:11px}
  .seasons button{font-size:13.5px;padding:9px 2px}
  .facts{grid-template-columns:1fr;padding:10px 18px;margin:16px 12px 2px}
@@ -362,7 +359,6 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
  footer{margin-top:58px}
 }
 @media(min-width:700px){
- .postulates{font-size:16px}
  .card h3{white-space:normal}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -371,7 +367,6 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
  .btn{width:100%}
  .kicker{font-size:min(10.5px,2.65vw);letter-spacing:.1em;padding-right:62px}
  .lead{font-size:min(18px,4.4vw)}
- .postulates{background:rgba(13,21,46,.38);font-size:14px;line-height:1.52}
 }
 .calm a{color:var(--aka)}
 
@@ -383,6 +378,16 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 .work.wide{grid-column:span 2}
 .work.wide img{aspect-ratio:16/8}
 @media(min-width:700px){.works{grid-template-columns:repeat(4,1fr);gap:18px}.work.wide{grid-column:span 2}}
+@media(min-width:700px){.proof{grid-template-columns:repeat(3,1fr);column-gap:22px}}
+#voices{padding-top:10px}
+
+/* lightbox: tap a photo to see it large */
+.card img,.shelf-photo,.work img{cursor:zoom-in}
+.lightbox{position:fixed;inset:0;z-index:40;background:rgba(10,16,34,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:82svh;object-fit:contain;border-radius:18px;border:1px solid var(--gold)}
+.lightbox figcaption{color:#f6ecd2;font-size:16px;margin-top:14px;text-align:center}
+.lightbox button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(13,21,46,.8);color:#f6ecd2;font-size:22px;cursor:pointer}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -394,18 +399,24 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <div class="rule"></div>
 <div class="kicker">A Japanese house · Minsk, Komarovka</div>
 <h1><span>Be yourself.</span><span>At home</span></h1>
-<p class="lead"><span>Food for the week, with care for yourself.</span><span>Sweets, like a small happiness.</span><span>Kimono - for every day.</span></p>
-<p class="postulates"><b>Our postulates:</b> we cook and sew to your order, in small batches, from old recipes and traditional patterns. Usually without white sugar, lactose or gluten.</p>
+<p class="lead"><span>Food for the week, with care for yourself.</span><span>Sweets, like a small happiness.</span><span>Traditional kimono for every day.</span></p>
 <div class="sp"></div>
 <div><div class="seasons" role="group" aria-label="Season of the house"><button type="button" data-season="winter" aria-pressed="true"><span>冬</span>winter</button><button type="button" data-season="spring" aria-pressed="false"><span>春</span>spring</button><button type="button" data-season="summer" aria-pressed="false"><span>夏</span>summer</button><button type="button" data-season="autumn" aria-pressed="false"><span>秋</span>autumn</button></div></div>
 <div class="btns"><a class="btn main" href="#start">Where to start</a><a class="btn ghost" href="#shelves">Menu and prices</a></div>
 </div>
 </header>
-<div class="facts"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Mochi XXL and real chocolate</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Weekly meals to your tastes</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Traditional kimono for every day</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Without white sugar, lactose or gluten</span></div>
+<div class="facts"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">We cook and sew only to your order</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Old recipes and traditional patterns</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Without white sugar, lactose or gluten</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Mochi XXL and real chocolate</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Weekly meals to your tastes</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Fitting and pickup, over tea</span></div>
 <p class="note">The house landscapes are drawn, like in an old book. The food and clothing in the photographs are real.</p>
 
-<section id="start">
+<section id="house">
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter one</div>
+<h2>A house that lives the old way</h2>
+<p class="sub">We are not a shop of ready-made goods. Yumeko searches old recipes and records, turns to books, museums and frescoes, and recreates taste and pattern rather than copying a picture. For her, Japan is roots and a path back to herself, so the house holds tea, quiet and things made for one particular person.</p>
+<div class="proof"><div><b>Old recipes and patterns</b><span>Taste and clothing are born from research, not from a template. We know of no other house in Minsk combining food, sweets and traditional sewing like this. Kimono are sewn from traditional patterns, not assembled from patches and imitations of Japan.</span></div><div><b>In small batches</b><span>We cook and sew to your order. Taste, size, ingredients and date are agreed in advance, before prepayment.</span></div><div><b>A meeting over tea</b><span>Fitting and pickup are calm, over tea. Yumeko tells the stories of the house herself when you come. A guest is welcome as they are.</span></div></div>
+</section>
+
+<section id="start">
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter two</div>
 <h2>Where to start</h2>
 <p class="sub">If this is your first visit, start with one of these. The price is written beside it. Tap the button and we will help you write your first message to Yumeko.</p>
 <div class="cards">
@@ -419,32 +430,25 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <p class="calm">You can collect your order near Komarovka, we will give you the exact address and time when you order. Delivery is paid separately, and we will help you arrange a courier. The minimum order is <span class="nowrap">40 BYN</span>; the first mochi mini set for <span class="nowrap">24 BYN</span> for pickup and bread as a separate order from two loaves can be ordered without the minimum. <a href="#order">How to order and prepayment</a></p>
 </section>
 
-<section id="diff">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter two</div>
-<h2>How we are different</h2>
-<p class="sub">We cook and sew in small batches, for your order. That is why we can agree the taste, size and ingredients with you in advance.</p>
-<div class="proof"><div><b>Mochi XXL, 85-90 g</b><span>One of our mochi weighs as much as one and a half to two ordinary shop mochi. Inside there is cream and berry filling, and we make the dough from special rice flour. We make mochi on the pickup day, they taste best in the first 48&nbsp;hours.</span></div><div><b>Food to your tastes</b><span>We will agree the menu or cake with you in advance: what you like, what you must avoid, and how many people we are cooking for. We do not eat lactose at home ourselves, so we know how to cook without it.</span></div><div><b>Cakes without mastic</b><span>We bake the layers ourselves and make chocolate in small batches. We do not copy someone else's picture: we will agree the taste and look with you and make a cake for your celebration.</span></div><div><b>Old books and patterns</b><span>Yumeko studies old recipes and traditional Japanese patterns. We sew clothes from natural fabrics, and fittings are calm, with tea.</span></div></div>
-<div class="concept"><b>How our house lives</b><p>For Yumeko, Japan means roots and a path back to herself. She studies museums, books, old documents and frescoes, and slowly this became the life of our house: tea, quiet, and things made for one particular person.</p><p>On this site we show what you can order. Yumeko tells the stories of the house herself when you come. Guests are welcome here as they are.</p></div>
-<div class="reviews"><div class="rlab">Customer reviews</div><div class="rgrid"><blockquote>“Ordered the strawberry mochi two days ahead, as asked. A bit pricey, but the size is large, one was enough for the evening”<small>Maria · Mofmarket · 5 stars</small></blockquote><blockquote>“Very tasty cookies, thank you so much!”<small>Olga · Kufar · 5 stars</small></blockquote></div></div>
-</section>
-
 <section id="works">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Works of the house</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter three</div>
 <h2>Made to order</h2>
-<p class="sub">These are not ready-made goods and not resale. Behind every piece is painstaking research: old recipes and records, books, museums and frescoes. Yumeko recreates the taste and the pattern, she does not copy a picture. We know of no other house in Minsk combining food, sweets and traditional sewing like this.</p>
-<div class="works"><figure class="work wide"><img src="../assets/real-cookies-600.webp" alt="Cookies for tea, a plate of home sesame cookies" loading="lazy" decoding="async"><figcaption>Cookies for tea</figcaption></figure><figure class="work "><img src="../assets/mochi-xxl-cut.jpg" alt="Mochi XXL cut open, cream inside" loading="lazy" decoding="async"><figcaption>Mochi XXL, cut open</figcaption></figure><figure class="work "><img src="../assets/island-art-cake.jpg" alt="Island art cake with green crumb and jelly" loading="lazy" decoding="async"><figcaption>Island art cake</figcaption></figure><figure class="work "><img src="../assets/real-haori-jacquard.svg" alt="Haori in jacquard with dragons and pagodas" loading="lazy" decoding="async"><figcaption>Haori with dragons</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="../assets/yukata-full.webp" alt="Yukata with a blue pattern and obi belt, sewn to measure" loading="lazy" decoding="async"><figcaption>Yukata to measure</figcaption></figure><figure class="work "><img src="../assets/real-mochi-plate-600.webp" alt="A plate of mochi in different flavours" loading="lazy" decoding="async"><figcaption>Mochi, many flavours</figcaption></figure><figure class="work "><img src="../assets/ny-yokan-600.webp" alt="Yokan, a Japanese sweet for tea, on a plate" loading="lazy" decoding="async"><figcaption>Yokan for tea</figcaption></figure><figure class="work "><img src="../assets/real-truffles-plate-600.webp" alt="Handmade truffles on a plate" loading="lazy" decoding="async"><figcaption>Handmade truffles</figcaption></figure><figure class="work "><img src="../assets/real-dango-gift-600.webp" alt="Dango on skewers for a gift set" loading="lazy" decoding="async"><figcaption>Dango for a gift</figcaption></figure></div>
+<p class="sub">Every piece here was made by the hands of the house for one particular person. Nothing ready-made, nothing borrowed.</p>
+<div class="works"><figure class="work wide"><img src="../assets/real-cookies-600.webp" alt="Cookies for tea, a plate of home sesame cookies" loading="lazy" decoding="async"><figcaption>Cookies for tea</figcaption></figure><figure class="work "><img src="../assets/tile-mango-600.webp" alt="Mango mochi, two large mochi with juicy topping" loading="lazy" decoding="async"><figcaption>Mango mochi</figcaption></figure><figure class="work "><img src="../assets/island-art-cake.jpg" alt="Island art cake with green crumb and jelly" loading="lazy" decoding="async"><figcaption>Island art cake</figcaption></figure><figure class="work "><img src="../assets/real-haori-jacquard.svg" alt="Haori in jacquard with dragons and pagodas" loading="lazy" decoding="async"><figcaption>Haori with dragons</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="../assets/yukata-full.webp" alt="Yukata with a blue pattern and obi belt, sewn to measure" loading="lazy" decoding="async"><figcaption>Yukata to measure</figcaption></figure><figure class="work "><img src="../assets/real-mochi-plate-600.webp" alt="A plate of mochi in different flavours" loading="lazy" decoding="async"><figcaption>Mochi, many flavours</figcaption></figure><figure class="work "><img src="../assets/ny-yokan-600.webp" alt="Yokan, a Japanese sweet for tea, on a plate" loading="lazy" decoding="async"><figcaption>Yokan for tea</figcaption></figure><figure class="work "><img src="../assets/real-truffles-plate-600.webp" alt="Handmade truffles on a plate" loading="lazy" decoding="async"><figcaption>Handmade truffles</figcaption></figure><figure class="work "><img src="../assets/real-dango-gift-600.webp" alt="Dango on skewers for a gift set" loading="lazy" decoding="async"><figcaption>Dango for a gift</figcaption></figure></div>
 <p class="calm">The photographs show real works of the house. Yours will be made for your taste, date and measurements, so it will be a little different and only yours.</p>
 </section>
+
+<section id="voices"><div class="reviews"><div class="rlab">Customer reviews</div><div class="rgrid"><blockquote>“Ordered the strawberry mochi two days ahead, as asked. A bit pricey, but the size is large, one was enough for the evening”<small>Maria · Mofmarket · 5 stars</small></blockquote><blockquote>“Very tasty cookies, thank you so much!”<small>Olga · Kufar · 5 stars</small></blockquote></div></div></section>
 
 <figure class="interlude" id="garden1"><img src="../assets/garden-pond-opt.svg" alt="" loading="lazy"><figcaption>The house is quiet, and the tea is already hot.</figcaption></figure>
 
 <section id="shelves">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter three</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter four</div>
 <h2>What we make</h2>
 <p class="sub">Here are five shelves with our main prices. The full list of 126 items is in the catalogue.</p>
 <div class="shelves">
 <article class="shelf"><img class="shelf-photo" src="../assets/bread-home-sliced-800.svg" alt="Home bread sliced, two loaves on a plate" width="800" height="533" loading="lazy" decoding="async"><h3>Meals and bread</h3><p class="snote">We cook food for several days and bake bread from flour we mill ourselves.</p><div class="row"><span>Meals for 3 days</span><b>110 BYN</b></div><div class="row"><span>Weekly meals, 21 portions</span><b>250 BYN</b></div><div class="row"><span>Subscription for 4 weeks</span><b>900 BYN</b></div><div class="row"><span>Mains and prepared dishes, per portion</span><b>12-22 BYN</b></div><div class="row"><span>Home bread, about 500 g</span><b>from 15 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20meals%20or%20bread.%20What%20do%20you%20suggest%3F">Ask about food →</a></article>
-<article class="shelf"><img class="shelf-photo" src="../assets/mochi-plate-assorted-800.svg" alt="A plate of mochi in different flavours" width="800" height="533" loading="lazy" decoding="async"><h3>Sweets for tea</h3><p class="snote">Mochi, wagashi, cookies and other sweets for tea and for a celebration.</p><div class="row"><span>Mochi XXL, each</span><b>11-13 BYN</b></div><div class="row"><span>Dorayaki and taiyaki</span><b>6 BYN</b></div><div class="row"><span>Seasonal shaped wagashi</span><b>from 10 BYN</b></div><div class="row"><span>Cookies, 300 g</span><b>12-16 BYN</b></div><div class="row"><span>Sweet week, with meal plan</span><b>50 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20sweets%20for%20tea.%20What%20is%20fresh%3F">Ask about sweets →</a></article>
+<article class="shelf"><img class="shelf-photo" src="../assets/real-pastry-hand-600.webp" alt="A plate of mochi in different flavours" width="800" height="533" loading="lazy" decoding="async"><h3>Sweets for tea</h3><p class="snote">Mochi, wagashi, cookies and other sweets for tea and for a celebration.</p><div class="row"><span>Mochi XXL, each</span><b>11-13 BYN</b></div><div class="row"><span>Dorayaki and taiyaki</span><b>6 BYN</b></div><div class="row"><span>Seasonal shaped wagashi</span><b>from 10 BYN</b></div><div class="row"><span>Cookies, 300 g</span><b>12-16 BYN</b></div><div class="row"><span>Sweet week, with meal plan</span><b>50 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20sweets%20for%20tea.%20What%20is%20fresh%3F">Ask about sweets →</a></article>
 <article class="shelf"><img class="shelf-photo" src="../assets/island-art-cake-wide-800.svg" alt="Island art cake with green crumb and jelly" width="800" height="533" loading="lazy" decoding="async"><h3>Cakes and chocolate</h3><p class="snote">We make cakes without mastic. We make chocolate from grated cacao, the taste is soft, without strong bitterness.</p><div class="row"><span>Midi bento, 800-850 g</span><b>85 BYN</b></div><div class="row"><span>Cakes for a date</span><b>from 110 BYN/kg</b></div><div class="row"><span>Island art cake, 1.2 kg</span><b>130 BYN</b></div><div class="row"><span>Mochi cake</span><b>120 BYN/kg</b></div><div class="row"><span>Truffles, set of 10</span><b>60 BYN</b></div><div class="row"><span>Chocolate bar, 90-100 g</span><b>from 17 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20a%20cake%20or%20chocolate%20for%20a%20date.%20What%20do%20you%20suggest%3F">Ask about a cake →</a></article>
 <article class="shelf"><img class="shelf-photo" src="../assets/gift-boxes-wide-800.svg" alt="Gift boxes with sweets on a table" width="800" height="533" loading="lazy" decoding="async"><h3>Gifts and small things</h3><p class="snote">Write to us who the gift is for and the date. We will put the set together and sign the card.</p><div class="row"><span>Gift sets</span><b>from 49 BYN</b></div><div class="row"><span>Handmade candles</span><b>from 12 BYN</b></div><div class="row"><span>Handmade soap</span><b>from 16 BYN</b></div><div class="row"><span>Cards with hanko</span><b>from 10 BYN</b></div><div class="row"><span>Furoshiki wrapping cloth</span><b>from 25 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift.%20Will%20you%20help%20choose%20the%20contents%3F">Gather a gift →</a></article>
 <article class="shelf"><img class="shelf-photo" src="../assets/kimono-person-apple-800.svg" alt="A person in a kimono holding an apple, face not shown" width="800" height="533" loading="lazy" decoding="async"><h3>Kimono for every day</h3><p class="snote">Kimono simply means clothing, something you live in every day. A haori is worn over ordinary clothes. We take measurements together, and the fitting is over tea. Prices are for the work, fabric is chosen and paid for separately.</p><div class="row"><span>Haori</span><b>from 380 BYN</b></div><div class="row"><span>Yukata</span><b>from 400 BYN</b></div><div class="row"><span>Kimono</span><b>from 600 BYN</b></div><div class="row"><span>Obi, juban - each piece</span><b>from 120 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20sewing%20to%20measure.%20Which%20fabrics%20and%20timelines%3F">Ask about sewing →</a></article>
@@ -453,7 +457,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 </section>
 
 <section id="taste">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter four</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter five</div>
 <h2>Taste and ingredients</h2>
 <p class="sub">Here, briefly, is what we cook with and what it is important to tell us in advance.</p>
 <div class="taste"><div><b>How we usually cook</b><span>Without added white sugar, without lactose and without gluten. Sweetness usually comes from stevia. If you want the classic version with sugar and ordinary milk, tell us when you order.</span></div><div><b>What we never use</b><span>We never use pork or pork gelatin. We do not put mastic on cakes.</span></div><div><b>Allergy and coeliac disease</b><span>If you have severe coeliac disease or a severe allergy, write to us in advance. We will honestly say whether we can cook safely for you. Every package lists the ingredients, date, shelf life and allergens.</span></div></div>
@@ -462,7 +466,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <figure class="interlude" id="garden2"><img src="../assets/garden-tea-window-opt.svg" alt="" loading="lazy"><figcaption>Tea on the table, a garden outside the window. That is an ordinary evening in our house.</figcaption></figure>
 
 <div class="dark" id="season">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter five</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter six</div>
 <h2 id="darkTitle">Winter in the house now</h2>
 <div class="cols">
 <img class="room" id="roomImg" src="../assets/book-winter-room.svg" alt="Illustration of a winter room in the house: tea, a candle and an old book" loading="lazy">
@@ -477,7 +481,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 </div>
 
 <section id="quiz">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter six</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter seven</div>
 <h2 id="quizTitle">Your winter taste</h2>
 <p class="sub" id="quizIntro"></p>
 <div class="quiz">
@@ -496,7 +500,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <figure class="interlude" id="garden3"><img src="../assets/garden-path-opt.svg" alt="" loading="lazy"><figcaption>Write to us when you are ready. We will reply and agree a date.</figcaption></figure>
 
 <section id="order">
-<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter seven</div>
+<div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter eight</div>
 <h2>How to order</h2>
 <p class="sub">Write to us in advance and we will honestly say whether we can make it by your date.</p>
 <div class="steps"><div><i>1</i><p><b>Write to Yumeko on Telegram,</b> what you would like and for which date. We can often make mochi the same day, meals need a day, a cake needs 2-3 days.</p></div><div><i>2</i><p><b>We will agree the contents and prepayment.</b> Up to <span class="nowrap">50 BYN</span> in full, <span class="nowrap">50-150 BYN</span> half in advance. Above <span class="nowrap">150 BYN</span>, and for meal plans and sewing, groceries or materials in full plus half the work. We issue a receipt. Cancel before we buy groceries or start work for a full refund; after that we return the rest minus non-refundable and completed work.</p></div><div><i>3</i><p><b>Collect your order near Komarovka.</b> We will give you the exact address and time when you order. If you need a courier, we will help you arrange one. Before pickup we send a photo of the finished order.</p></div></div>
@@ -630,6 +634,35 @@ el('quizSend').addEventListener('click',function(e){
 function rotateSeasons(){var box=document.querySelector('.seasons');var start=order.indexOf(byDate());for(var i=0;i<4;i++){var key=order[(start+i)%4];var btn=box.querySelector('[data-season="'+key+'"]');if(btn)box.appendChild(btn);}}
 rotateSeasons();
 applySeason(initial(),false);
+})();
+</script>
+
+<script>
+(function(){
+ var box=document.createElement('figure');box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+ box.innerHTML='<button type="button" aria-label="Close">\u00d7</button><img alt=""><figcaption></figcaption>';
+ document.body.appendChild(box);
+ var img=box.querySelector('img'),cap=box.querySelector('figcaption'),btn=box.querySelector('button');
+ function full(src){
+  if(/-800\.svg$/.test(src))return src.replace(/-800\.svg$/,'.jpg');
+  if(/-600\.webp$/.test(src))return src.replace(/-600\.webp$/,'.webp');
+  return src;
+ }
+ function open(el){
+  img.src=full(el.getAttribute('src'));img.alt=el.alt||'';
+  var fig=el.closest('figure'),card=el.closest('.card,.shelf');
+  cap.textContent=(fig&&fig.querySelector('figcaption'))?fig.querySelector('figcaption').textContent:((card&&card.querySelector('h3'))?card.querySelector('h3').textContent:(el.alt||''));
+  box.classList.add('open');btn.focus();
+ }
+ function close(){box.classList.remove('open');img.removeAttribute('src');}
+ document.querySelectorAll('.card img,.shelf-photo,.work img').forEach(function(el){
+  el.setAttribute('tabindex','0');el.setAttribute('role','button');
+  el.addEventListener('click',function(){open(el);});
+  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el);}});
+ });
+ btn.addEventListener('click',close);
+ box.addEventListener('click',function(e){if(e.target===box)close();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
 </script>
 </body></html>

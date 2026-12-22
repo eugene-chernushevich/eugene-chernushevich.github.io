@@ -313,8 +313,6 @@ h2{font-size:min(38px,7.6vw);white-space:nowrap}
 /* QA 2026-12-22: mobile first, gradual. Cover and story stay, heroes and menu get eyes. */
 html{scroll-padding-top:18px}
 .top a{padding:12px 10px;margin-right:-10px}
-.postulates{margin-top:18px;max-width:560px;background:rgba(13,21,46,.46);border:1px solid rgba(227,195,122,.55);border-radius:18px;padding:13px 16px;font-size:15px;line-height:1.55;color:#f6ecd2;backdrop-filter:blur(3px)}
-.postulates b{color:var(--gold2);font-weight:600}
 .seasons button{min-height:46px}
 .facts span{font-size:15.5px}
 .card .buy{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:16px}
@@ -334,7 +332,6 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
  .hero img.bg{height:min(90svh,740px);min-height:640px}
  .hero .in{padding:18px 20px 22px}
  .kicker{margin-top:34px}
- .postulates{font-size:14.5px;padding:12px 14px}
  .seasons-label{font-size:11px}
  .seasons button{font-size:13.5px;padding:9px 2px}
  .facts{grid-template-columns:1fr;padding:10px 18px;margin:16px 12px 2px}
@@ -362,7 +359,6 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
  footer{margin-top:58px}
 }
 @media(min-width:700px){
- .postulates{font-size:16px}
  .card h3{white-space:normal}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -371,7 +367,6 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
  .btn{width:100%}
  .kicker{font-size:min(10.5px,2.65vw);letter-spacing:.1em;padding-right:62px}
  .lead{font-size:min(18px,4.4vw)}
- .postulates{background:rgba(13,21,46,.38);font-size:14px;line-height:1.52}
 }
 .calm a{color:var(--aka)}
 
@@ -383,6 +378,16 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 .work.wide{grid-column:span 2}
 .work.wide img{aspect-ratio:16/8}
 @media(min-width:700px){.works{grid-template-columns:repeat(4,1fr);gap:18px}.work.wide{grid-column:span 2}}
+@media(min-width:700px){.proof{grid-template-columns:repeat(3,1fr);column-gap:22px}}
+#voices{padding-top:10px}
+
+/* lightbox: tap a photo to see it large */
+.card img,.shelf-photo,.work img{cursor:zoom-in}
+.lightbox{position:fixed;inset:0;z-index:40;background:rgba(10,16,34,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:82svh;object-fit:contain;border-radius:18px;border:1px solid var(--gold)}
+.lightbox figcaption{color:#f6ecd2;font-size:16px;margin-top:14px;text-align:center}
+.lightbox button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(13,21,46,.8);color:#f6ecd2;font-size:22px;cursor:pointer}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -394,18 +399,24 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <div class="rule"></div>
 <div class="kicker">Японский дом · Минск, у&nbsp;Комаровки</div>
 <h1><span>Будь собой.</span><span>Как дома</span></h1>
-<p class="lead"><span>Еда на неделю, с заботой о себе.</span><span>Сладости, как маленькое счастье.</span><span>Кимоно - на каждый день.</span></p>
-<p class="postulates"><b>Наши постулаты:</b> готовим и шьем под ваш заказ, небольшими партиями, по старым рецептам и традиционному крою. Обычно без белого сахара, лактозы и глютена.</p>
+<p class="lead"><span>Еда на неделю, с заботой о себе.</span><span>Сладости, как маленькое счастье.</span><span>Традиционное кимоно на каждый день.</span></p>
 <div class="sp"></div>
 <div><div class="seasons" role="group" aria-label="Сезон дома"><button type="button" data-season="winter" aria-pressed="true"><span>冬</span>зима</button><button type="button" data-season="spring" aria-pressed="false"><span>春</span>весна</button><button type="button" data-season="summer" aria-pressed="false"><span>夏</span>лето</button><button type="button" data-season="autumn" aria-pressed="false"><span>秋</span>осень</button></div></div>
 <div class="btns"><a class="btn main" href="#start">С чего начать</a><a class="btn ghost" href="#shelves">Меню и цены</a></div>
 </div>
 </header>
-<div class="facts"><span><img src="assets/logo-fan-uchiwa.svg" alt="">Моти XXL и настоящий шоколад</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Еда на неделю по вашим вкусам</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Традиционное кимоно на каждый день</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Без белого сахара, лактозы и глютена</span></div>
+<div class="facts"><span><img src="assets/logo-fan-uchiwa.svg" alt="">Готовим и шьем только под ваш заказ</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Старые рецепты и традиционный крой</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Без белого сахара, лактозы и глютена</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Моти XXL и настоящий шоколад</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Еда на неделю по вашим вкусам</span><span><img src="assets/logo-fan-uchiwa.svg" alt="">Примерка и выдача - за чаем</span></div>
 <p class="note">Пейзажи дома нарисованы, как в старой книге. Еда и одежда на фотографиях настоящие.</p>
 
-<section id="start">
+<section id="house">
 <div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава первая</div>
+<h2>Дом, где живут по-старому</h2>
+<p class="sub">Мы не магазин готовых вещей. Yumeko ищет старые рецепты и записи, обращается к книгам, музеям и фрескам и воспроизводит вкус и крой, а не копирует картинку. Для нее Япония - корни и путь к себе, поэтому в доме чай, тишина и вещи для конкретного человека.</p>
+<div class="proof"><div><b>Старые рецепты и крой</b><span>Вкус и одежда рождаются из поиска, а не из шаблона. Такого сочетания еды, сладостей и традиционного пошива в одном доме в Минске мы не знаем. Кимоно шьется по традиционному крою, а не собирается из нашивок и подделок под Японию.</span></div><div><b>Небольшими партиями</b><span>Готовим и шьем под ваш заказ. Вкус, размер, состав и дату обсуждаем заранее, до предоплаты.</span></div><div><b>Встреча за чаем</b><span>Примерка и выдача проходят спокойно, с чаем. Истории о доме Yumeko рассказывает сама, когда вы приходите. Гостю рады таким, какой он есть.</span></div></div>
+</section>
+
+<section id="start">
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава вторая</div>
 <h2>С чего начать</h2>
 <p class="sub">Если вы у нас впервые, начните с одной из этих вещей. Цена написана рядом. Нажмите кнопку, и мы поможем составить первое сообщение для Yumeko.</p>
 <div class="cards">
@@ -419,32 +430,25 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <p class="calm">Заказ можно забрать у Комаровки, точный адрес и время мы назовем при заказе. Доставка оплачивается отдельно, курьера мы поможем оформить. Минимальный заказ - <span class="nowrap">40 BYN</span>, первый мини-сет моти за <span class="nowrap">24 BYN</span> при самовывозе и хлеб отдельным заказом от двух буханок можно заказать без минимума. <a href="#order">Как заказать и предоплата</a></p>
 </section>
 
-<section id="diff">
-<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава вторая</div>
-<h2>Чем мы отличаемся</h2>
-<p class="sub">Мы готовим и шьем небольшими партиями, под ваш заказ. Поэтому вкус, размер и состав можно обсудить заранее.</p>
-<div class="proof"><div><b>Моти XXL, 85-90 г</b><span>Один наш моти весит как полтора-два обычных магазинных. Внутри крем и ягодная начинка, тесто мы делаем из специальной рисовой муки. Моти мы готовим в день выдачи, вкуснее всего они в первые 48 часов.</span></div><div><b>Еда по вашим вкусам</b><span>Меню и торт мы обсудим с вами заранее: что вы любите, что вам нельзя и на сколько человек мы готовим. Дома мы сами не едим лактозу, поэтому умеем готовить без нее.</span></div><div><b>Торты без мастики</b><span>Коржи мы печем сами, шоколад делаем небольшими партиями. Чужую картинку мы не копируем: обсудим с вами вкус и внешний вид и сделаем торт под ваш праздник.</span></div><div><b>Старые книги и крой</b><span>Yumeko изучает старые рецепты и традиционный японский крой. Одежду мы шьем из натуральных тканей, а примерка проходит спокойно, с чаем.</span></div></div>
-<div class="concept"><b>Как живет наш дом</b><p>Для Yumeko Япония - это корни и путь к себе. Она изучает музеи, книги, старые документы и фрески, и постепенно это стало жизнью нашего дома: чай, тишина и вещи, сделанные для конкретного человека.</p><p>На сайте мы показываем, что можно заказать. Истории о доме Yumeko рассказывает сама, когда вы приходите. У нас рады гостю таким, какой он есть.</p></div>
-<div class="reviews"><div class="rlab">Отзывы покупателей</div><div class="rgrid"><blockquote>«Моти с клубникой заказали за два дня, как просили. Дороговато, но размер большой, одного хватило на вечер»<small>Maria · Mofmarket · 5 звёзд</small></blockquote><blockquote>«Очень вкусное печенье, спасибо большое!»<small>Ольга · Kufar · 5 звёзд</small></blockquote></div></div>
-</section>
-
 <section id="works">
-<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Работы дома</div>
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава третья</div>
 <h2>Сделано под заказ</h2>
-<p class="sub">Это не готовые вещи и не перепродажа. За каждой работой кропотливый поиск: старые рецепты и записи, книги, музеи и фрески. Yumeko воспроизводит вкус и крой, а не копирует картинку. Такого сочетания еды, сладостей и традиционного пошива в одном доме в Минске мы не знаем.</p>
-<div class="works"><figure class="work wide"><img src="assets/real-cookies-600.webp" alt="Печенье к чаю, тарелка домашнего печенья с кунжутом" loading="lazy" decoding="async"><figcaption>Печенье к чаю</figcaption></figure><figure class="work "><img src="assets/mochi-xxl-cut.jpg" alt="Моти XXL в разрезе, виден крем внутри" loading="lazy" decoding="async"><figcaption>Моти XXL в разрезе</figcaption></figure><figure class="work "><img src="assets/island-art-cake.jpg" alt="Арт-торт Остров с зеленой крошкой и желе" loading="lazy" decoding="async"><figcaption>Арт-торт «Остров»</figcaption></figure><figure class="work "><img src="assets/real-haori-jacquard.svg" alt="Хаори из жаккарда с драконами и пагодами" loading="lazy" decoding="async"><figcaption>Хаори с драконами</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="assets/yukata-full.webp" alt="Юката с синим узором и поясом оби, сшита по меркам" loading="lazy" decoding="async"><figcaption>Юката по меркам</figcaption></figure><figure class="work "><img src="assets/real-mochi-plate-600.webp" alt="Тарелка моти разных вкусов" loading="lazy" decoding="async"><figcaption>Моти разных вкусов</figcaption></figure><figure class="work "><img src="assets/ny-yokan-600.webp" alt="Ёкан, японская сладость к чаю, на тарелке" loading="lazy" decoding="async"><figcaption>Ёкан к чаю</figcaption></figure><figure class="work "><img src="assets/real-truffles-plate-600.webp" alt="Трюфели ручной работы на тарелке" loading="lazy" decoding="async"><figcaption>Трюфели ручной работы</figcaption></figure><figure class="work "><img src="assets/real-dango-gift-600.webp" alt="Данго на шпажках для подарочного набора" loading="lazy" decoding="async"><figcaption>Данго для подарка</figcaption></figure></div>
+<p class="sub">Каждая вещь здесь сделана руками дома под конкретного человека. Ничего готового и ничего чужого.</p>
+<div class="works"><figure class="work wide"><img src="assets/real-cookies-600.webp" alt="Печенье к чаю, тарелка домашнего печенья с кунжутом" loading="lazy" decoding="async"><figcaption>Печенье к чаю</figcaption></figure><figure class="work "><img src="assets/tile-mango-600.webp" alt="Моти с манго, два больших моти с сочной начинкой сверху" loading="lazy" decoding="async"><figcaption>Моти с манго</figcaption></figure><figure class="work "><img src="assets/island-art-cake.jpg" alt="Арт-торт Остров с зеленой крошкой и желе" loading="lazy" decoding="async"><figcaption>Арт-торт «Остров»</figcaption></figure><figure class="work "><img src="assets/real-haori-jacquard.svg" alt="Хаори из жаккарда с драконами и пагодами" loading="lazy" decoding="async"><figcaption>Хаори с драконами</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="assets/yukata-full.webp" alt="Юката с синим узором и поясом оби, сшита по меркам" loading="lazy" decoding="async"><figcaption>Юката по меркам</figcaption></figure><figure class="work "><img src="assets/real-mochi-plate-600.webp" alt="Тарелка моти разных вкусов" loading="lazy" decoding="async"><figcaption>Моти разных вкусов</figcaption></figure><figure class="work "><img src="assets/ny-yokan-600.webp" alt="Ёкан, японская сладость к чаю, на тарелке" loading="lazy" decoding="async"><figcaption>Ёкан к чаю</figcaption></figure><figure class="work "><img src="assets/real-truffles-plate-600.webp" alt="Трюфели ручной работы на тарелке" loading="lazy" decoding="async"><figcaption>Трюфели дома</figcaption></figure><figure class="work "><img src="assets/real-dango-gift-600.webp" alt="Данго на шпажках для подарочного набора" loading="lazy" decoding="async"><figcaption>Данго для подарка</figcaption></figure></div>
 <p class="calm">На фотографиях настоящие работы дома. Вашу мы сделаем под ваш вкус, дату и мерки, поэтому она будет немного другой и только вашей.</p>
 </section>
+
+<section id="voices"><div class="reviews"><div class="rlab">Отзывы покупателей</div><div class="rgrid"><blockquote>«Моти с клубникой заказали за два дня, как просили. Дороговато, но размер большой, одного хватило на вечер»<small>Maria · Mofmarket · 5 звёзд</small></blockquote><blockquote>«Очень вкусное печенье, спасибо большое!»<small>Ольга · Kufar · 5 звёзд</small></blockquote></div></div></section>
 
 <figure class="interlude" id="garden1"><img src="assets/garden-pond-opt.svg" alt="" loading="lazy"><figcaption>В доме тихо, а чай уже горячий.</figcaption></figure>
 
 <section id="shelves">
-<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава третья</div>
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава четвертая</div>
 <h2>Что у нас есть</h2>
 <p class="sub">Пять полок с основными ценами. Полный список из 126 позиций - в каталоге.</p>
 <div class="shelves">
 <article class="shelf"><img class="shelf-photo" src="assets/bread-home-sliced-800.svg" alt="Домашний хлеб в разрезе, две буханки на тарелке" width="800" height="533" loading="lazy" decoding="async"><h3>Еда и хлеб</h3><p class="snote">Мы готовим еду на несколько дней и печём хлеб из муки, которую мелем сами.</p><div class="row"><span>Еда на 3 дня</span><b>110 BYN</b></div><div class="row"><span>Недельный рацион, 21 порция</span><b>250 BYN</b></div><div class="row"><span>Подписка на 4 недели</span><b>900 BYN</b></div><div class="row"><span>Горячее и заготовки, порция</span><b>12-22 BYN</b></div><div class="row"><span>Домашний хлеб, около 500 г</span><b>от 15 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B5%D0%B4%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D1%85%D0%BB%D0%B5%D0%B1.%20%D0%A7%D1%82%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%3F">Спросить про еду →</a></article>
-<article class="shelf"><img class="shelf-photo" src="assets/mochi-plate-assorted-800.svg" alt="Тарелка моти разных вкусов" width="800" height="533" loading="lazy" decoding="async"><h3>Сладости к чаю</h3><p class="snote">Моти, вагаси, печенье и другие сладости к чаю и к празднику.</p><div class="row"><span>Моти XXL, поштучно</span><b>11-13 BYN</b></div><div class="row"><span>Дораяки и тайяки</span><b>6 BYN</b></div><div class="row"><span>Фигурные вагаси по сезону</span><b>от 10 BYN</b></div><div class="row"><span>Печенье, 300 г</span><b>12-16 BYN</b></div><div class="row"><span>Сладкая неделя, к рациону</span><b>50 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%BB%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%B8%20%D0%BA%20%D1%87%D0%B0%D1%8E.%20%D0%A7%D1%82%D0%BE%20%D0%B5%D1%81%D1%82%D1%8C%20%D1%81%D0%B2%D0%B5%D0%B6%D0%B5%D0%B5%3F">Спросить про сладости →</a></article>
+<article class="shelf"><img class="shelf-photo" src="assets/real-pastry-hand-600.webp" alt="Тарелка моти разных вкусов" width="800" height="533" loading="lazy" decoding="async"><h3>Сладости к чаю</h3><p class="snote">Моти, вагаси, печенье и другие сладости к чаю и к празднику.</p><div class="row"><span>Моти XXL, поштучно</span><b>11-13 BYN</b></div><div class="row"><span>Дораяки и тайяки</span><b>6 BYN</b></div><div class="row"><span>Фигурные вагаси по сезону</span><b>от 10 BYN</b></div><div class="row"><span>Печенье, 300 г</span><b>12-16 BYN</b></div><div class="row"><span>Сладкая неделя, к рациону</span><b>50 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%81%D0%BB%D0%B0%D0%B4%D0%BE%D1%81%D1%82%D0%B8%20%D0%BA%20%D1%87%D0%B0%D1%8E.%20%D0%A7%D1%82%D0%BE%20%D0%B5%D1%81%D1%82%D1%8C%20%D1%81%D0%B2%D0%B5%D0%B6%D0%B5%D0%B5%3F">Спросить про сладости →</a></article>
 <article class="shelf"><img class="shelf-photo" src="assets/island-art-cake-wide-800.svg" alt="Арт-торт Остров с зеленой крошкой и желе" width="800" height="533" loading="lazy" decoding="async"><h3>Торты и шоколад</h3><p class="snote">Торты мы делаем без мастики. Шоколад мы делаем из тертого какао, вкус у него мягкий, без сильной горечи.</p><div class="row"><span>Миди-бенто, 800-850 г</span><b>85 BYN</b></div><div class="row"><span>Торты к дате</span><b>от 110 BYN/кг</b></div><div class="row"><span>Арт-торт «Остров», 1,2 кг</span><b>130 BYN</b></div><div class="row"><span>Моти-торт</span><b>120 BYN/кг</b></div><div class="row"><span>Трюфели, набор 10 штук</span><b>60 BYN</b></div><div class="row"><span>Плитка шоколада, 90-100 г</span><b>от 17 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D0%BE%D1%80%D1%82%20%D0%B8%D0%BB%D0%B8%20%D1%88%D0%BE%D0%BA%D0%BE%D0%BB%D0%B0%D0%B4%20%D0%BA%20%D0%B4%D0%B0%D1%82%D0%B5.%20%D0%A7%D1%82%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%3F">Спросить про торт →</a></article>
 <article class="shelf"><img class="shelf-photo" src="assets/gift-boxes-wide-800.svg" alt="Подарочные коробочки со сладостями на столе" width="800" height="533" loading="lazy" decoding="async"><h3>Подарки и мелочи</h3><p class="snote">Напишите нам, кому подарок и к какой дате. Мы соберем набор и подпишем открытку.</p><div class="row"><span>Подарочные наборы</span><b>от 49 BYN</b></div><div class="row"><span>Свечи ручной работы</span><b>от 12 BYN</b></div><div class="row"><span>Мыло ручной работы</span><b>от 16 BYN</b></div><div class="row"><span>Открытки с ханко</span><b>от 10 BYN</b></div><div class="row"><span>Фуросики для упаковки</span><b>от 25 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D0%BA.%20%D0%9F%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%D0%B5%20%D0%BF%D0%BE%D0%B4%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%3F">Собрать подарок →</a></article>
 <article class="shelf"><img class="shelf-photo" src="assets/kimono-person-apple-800.svg" alt="Человек в кимоно держит яблоко, лица не видно" width="800" height="533" loading="lazy" decoding="async"><h3>Кимоно на каждый день</h3><p class="snote">Кимоно буквально значит одежда, в ней живут каждый день. Хаори носят поверх обычной одежды. Мерки мы снимем вместе, примерка будет за чаем. Цены указаны за работу, ткань выбирается и оплачивается отдельно.</p><div class="row"><span>Хаори</span><b>от 380 BYN</b></div><div class="row"><span>Юката</span><b>от 400 BYN</b></div><div class="row"><span>Кимоно</span><b>от 600 BYN</b></div><div class="row"><span>Оби, дзюбан - каждая вещь</span><b>от 120 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BF%D0%BE%D1%88%D0%B8%D0%B2%20%D0%BF%D0%BE%20%D0%BC%D0%B5%D1%80%D0%BA%D0%B0%D0%BC.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D1%82%D0%BA%D0%B0%D0%BD%D0%B8%20%D0%B8%20%D1%81%D1%80%D0%BE%D0%BA%D0%B8%3F">Спросить про пошив →</a></article>
@@ -453,7 +457,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 </section>
 
 <section id="taste">
-<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава четвёртая</div>
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава пятая</div>
 <h2>Вкус и состав</h2>
 <p class="sub">Здесь коротко о том, из чего мы готовим и что важно сказать нам заранее.</p>
 <div class="taste"><div><b>Как мы готовим обычно</b><span>Без добавленного белого сахара, без лактозы и без глютена. Сладость обычно дает стевия. Если вы хотите классический вариант с сахаром и обычным молоком, скажите нам при заказе.</span></div><div><b>Чего мы не используем</b><span>Свинину и свиной желатин мы не используем никогда. Мастику на торты мы не кладем.</span></div><div><b>Аллергия и целиакия</b><span>Если у вас тяжелая целиакия или тяжелая аллергия, напишите нам заранее. Мы честно скажем, сможем ли приготовить безопасно. На упаковке указаны состав, дата, срок годности и аллергены.</span></div></div>
@@ -462,7 +466,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <figure class="interlude" id="garden2"><img src="assets/garden-tea-window-opt.svg" alt="" loading="lazy"><figcaption>Чай на столе, за окном сад. Так выглядит обычный вечер в доме.</figcaption></figure>
 
 <div class="dark" id="season">
-<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава пятая</div>
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава шестая</div>
 <h2 id="darkTitle">Сейчас в доме зима</h2>
 <div class="cols">
 <img class="room" id="roomImg" src="assets/book-winter-room.svg" alt="Иллюстрация зимней комнаты дома: чай, свеча и старая книга" loading="lazy">
@@ -477,7 +481,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 </div>
 
 <section id="quiz">
-<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава шестая</div>
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава седьмая</div>
 <h2 id="quizTitle">Ваш зимний вкус</h2>
 <p class="sub" id="quizIntro"></p>
 <div class="quiz">
@@ -496,7 +500,7 @@ footer .contacts a{border:1px solid rgba(227,195,122,.65);border-radius:15px;pad
 <figure class="interlude" id="garden3"><img src="assets/garden-path-opt.svg" alt="" loading="lazy"><figcaption>Напишите нам, когда будете готовы. Мы ответим и обсудим дату.</figcaption></figure>
 
 <section id="order">
-<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава седьмая</div>
+<div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="">Глава восьмая</div>
 <h2>Как заказать</h2>
 <p class="sub">Напишите нам заранее, и мы честно скажем, успеем ли к вашей дате.</p>
 <div class="steps"><div><i>1</i><p><b>Напишите Yumeko в Telegram,</b> что вы хотите и к какой дате. Моти мы часто успеваем сделать в тот же день, еду готовим за сутки, торт - за 2-3 дня.</p></div><div><i>2</i><p><b>Мы обсудим состав и предоплату.</b> До <span class="nowrap">50 BYN</span> - полностью, <span class="nowrap">50-150 BYN</span> - наполовину. Свыше <span class="nowrap">150 BYN</span>, а также рационы и пошив - продукты или материалы полностью плюс половина работы. Чек мы выдаем. Отмена до закупки и начала работы - полный возврат предоплаты, после - остаток за вычетом невозвратного и выполненного.</p></div><div><i>3</i><p><b>Заберите заказ у Комаровки.</b> Точный адрес и время мы назовем при заказе. Если нужен курьер, мы поможем его оформить. Перед выдачей мы пришлем фото готового заказа.</p></div></div>
@@ -635,6 +639,35 @@ el('quizSend').addEventListener('click',function(e){
 function rotateSeasons(){var box=document.querySelector('.seasons');var start=order.indexOf(byDate());for(var i=0;i<4;i++){var key=order[(start+i)%4];var btn=box.querySelector('[data-season="'+key+'"]');if(btn)box.appendChild(btn);}}
 rotateSeasons();
 applySeason(initial(),false);
+})();
+</script>
+
+<script>
+(function(){
+ var box=document.createElement('figure');box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+ box.innerHTML='<button type="button" aria-label="Close">\u00d7</button><img alt=""><figcaption></figcaption>';
+ document.body.appendChild(box);
+ var img=box.querySelector('img'),cap=box.querySelector('figcaption'),btn=box.querySelector('button');
+ function full(src){
+  if(/-800\.svg$/.test(src))return src.replace(/-800\.svg$/,'.jpg');
+  if(/-600\.webp$/.test(src))return src.replace(/-600\.webp$/,'.webp');
+  return src;
+ }
+ function open(el){
+  img.src=full(el.getAttribute('src'));img.alt=el.alt||'';
+  var fig=el.closest('figure'),card=el.closest('.card,.shelf');
+  cap.textContent=(fig&&fig.querySelector('figcaption'))?fig.querySelector('figcaption').textContent:((card&&card.querySelector('h3'))?card.querySelector('h3').textContent:(el.alt||''));
+  box.classList.add('open');btn.focus();
+ }
+ function close(){box.classList.remove('open');img.removeAttribute('src');}
+ document.querySelectorAll('.card img,.shelf-photo,.work img').forEach(function(el){
+  el.setAttribute('tabindex','0');el.setAttribute('role','button');
+  el.addEventListener('click',function(){open(el);});
+  el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el);}});
+ });
+ btn.addEventListener('click',close);
+ box.addEventListener('click',function(e){if(e.target===box)close();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
 </script>
 </body></html>
