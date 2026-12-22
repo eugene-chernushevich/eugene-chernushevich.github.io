@@ -10,108 +10,130 @@
 <meta property="og:description" content="Еда на неделю, сладости, традиционное кимоно. Минск, у Комаровки.">
 <meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/mochi-cake.jpg">
 <style>
-:root{--indigo:#1d2a52;--aka:#b23a2e;--gold:#b48c4a;--cream:#fbf4e2;--paper:#f3ead6;--ink:#2a2118}
+:root{--indigo:#1d2a52;--aka:#b23a2e;--gold:#b48c4a;--gold2:#e3c37a;--cream:#fbf4e2;--paper:#f3ead6;--ink:#2a2118;--muted:#6f6046}
 *{box-sizing:border-box}html,body{overflow-x:clip}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
-main{max-width:880px;margin:0 auto;padding:0 18px 90px}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--indigo);line-height:1.15}
-h1{font-size:clamp(38px,10vw,64px);margin:10px 0}
-h1 span{display:block}
-h2{font-size:clamp(28px,7vw,40px);margin:44px 0 10px}
-p{font-size:17px}
-.kicker{letter-spacing:.14em;text-transform:uppercase;color:var(--aka);font-size:13px;font-weight:700}
-.cover{margin:18px -18px 0;position:relative}
-.cover img{width:100%;height:52svh;object-fit:cover;display:block}
-.cover .in{position:absolute;inset:auto 0 0 0;padding:70px 22px 22px;color:#f8efdb;background:linear-gradient(180deg,transparent,rgba(13,21,46,.78))}
-.cover h1{color:#f8efdb}.cover p{margin:4px 0;font-family:Georgia,serif;font-size:19px}
-.grid{display:grid;grid-template-columns:1fr;gap:14px}
-@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;overflow:hidden}
-.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
-.card .in{padding:16px 18px}
-.card h3{margin:0 0 6px;font-size:22px}
-.price{color:var(--aka);font-weight:800;font-size:20px}
-.btn{display:block;text-align:center;background:var(--aka);color:#fff;text-decoration:none;border-radius:16px;padding:16px;font-size:17px;font-weight:700;margin-top:14px}
-.btn.light{background:var(--cream);color:var(--indigo);border:1px solid var(--gold)}
-.lines{background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;padding:8px 20px}
-.lines p{border-bottom:1px dotted var(--gold);padding:10px 0;margin:0}
-.lines p:last-child{border-bottom:0}
-.row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dotted var(--gold);padding:10px 0}
-.row b{color:var(--aka);white-space:nowrap}
-footer{text-align:center;padding:36px 0 10px}
-footer .motto{font-family:Georgia,serif;font-size:24px;color:var(--indigo)}
-footer .motto span{display:block}
-@media print{body{background:#fff}.btn{break-inside:avoid}h2{break-before:page}}
-
-/* QA 2026-12-22b: same quality as the site */
-body{background:#101c3a}
-main{max-width:880px;padding:0 0 110px;background:#ece1c9;background-image:radial-gradient(rgba(122,90,50,.07) 1px,transparent 1.4px);background-size:23px 23px;box-shadow:0 0 60px rgba(0,0,0,.55);overflow:hidden}
-.pad{padding:0 18px}
-.cover{margin:0}
-.cover img{height:min(64svh,560px);min-height:500px}
-.cover .in{padding:90px 22px 24px;background:linear-gradient(180deg,transparent,rgba(13,21,46,.55) 42%,rgba(13,21,46,.88))}
-.cover .kicker{color:#e3c37a;font-size:min(12.5px,3.3vw);letter-spacing:.1em;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.9)}
-.cover h1{font-size:min(56px,13vw);margin:10px 0 12px;text-shadow:0 2px 18px rgba(0,0,0,.6)}
-.cover p{font-size:min(19px,4.9vw);line-height:1.5;white-space:nowrap;text-shadow:0 1px 10px rgba(0,0,0,.85)}
-.cover .btns{display:flex;gap:10px;margin-top:18px}
-.cover .btn{flex:1;margin-top:0;padding:15px 8px;font-size:16px;white-space:nowrap}
-.cover .btn.ghost{background:rgba(13,21,46,.55);color:#f6ecd2;border:1px solid #b48c4a}
-.jumpnav{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:16px 18px 2px}
-.jumpnav a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:50px;border:1px solid #b48c4a;border-radius:999px;padding:10px 8px;color:var(--indigo);background:var(--cream);text-decoration:none;font-size:15px;white-space:nowrap}
-h2{font-size:min(34px,8.4vw);white-space:nowrap;margin:46px 0 12px}
-.sub{color:#5b4c39;font-size:16.5px;line-height:1.65;margin:0 0 20px}
-.lines{border-radius:24px;padding:6px 20px;box-shadow:0 12px 30px rgba(42,33,24,.08)}
-.lines p{font-size:16px;line-height:1.55}
-.card{border-radius:24px;box-shadow:0 14px 34px rgba(42,33,24,.10);display:flex;flex-direction:column}
-.card .in{display:flex;flex-direction:column;flex:1}
-.card h3{white-space:nowrap;font-size:min(22px,5.8vw)}
-.card p{margin:0 0 6px;line-height:1.6}
-.buy{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:14px}
-.buy .price{font-size:22px;white-space:nowrap}
-.buy a{flex:1;text-align:center;background:var(--indigo);color:#f6ecd2;text-decoration:none;border-radius:15px;padding:14px 8px;font-size:15.5px;white-space:nowrap}
-.row{align-items:baseline}
-.row span small{display:block;color:#5b4c39;font-size:14px;margin-top:2px;line-height:1.5}
-.glossary{margin-top:18px;background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;padding:18px 20px}
+html{scroll-behavior:smooth;scroll-padding-top:14px}
+body{margin:0;background:#101c3a;color:var(--ink);font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.6}
+main{max-width:880px;margin:0 auto;background:var(--paper);background-image:radial-gradient(rgba(122,90,50,.07) 1px,transparent 1.4px);background-size:23px 23px;box-shadow:0 0 60px rgba(0,0,0,.55);overflow:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--indigo);line-height:1.15;font-weight:600}
+.screen{padding:56px 22px 48px;position:relative}
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--aka);font-size:11.5px;font-weight:700;white-space:nowrap}
+h2{font-size:min(34px,7.6vw);white-space:nowrap;margin:14px 0 12px}
+.lead{font-family:Georgia,serif;font-size:18px;line-height:1.6;color:#40362a;margin:0 0 8px;text-wrap:balance}
+p{text-wrap:balance}
+/* cover, like the PDF slide */
+.cover{padding:0}
+.cover .art{position:relative}
+.cover .art img{width:100%;height:min(58svh,540px);min-height:420px;object-fit:cover;display:block}
+.cover .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,28,58,.25),transparent 40%,transparent 62%,rgba(243,234,214,1))}
+.cover .words{padding:6px 24px 44px;text-align:left}
+.cover .mark{width:54px;height:54px;border-radius:50%;margin-bottom:14px}
+.cover h1{font-size:min(46px,11vw);margin:10px 0 6px;white-space:nowrap}
+.cover .motto{font-family:Georgia,serif;font-size:22px;color:var(--aka);margin:0 0 10px}
+.cover .line{font-size:17px;color:#40362a;margin:0 0 24px;text-wrap:balance}
+.btns{display:flex;gap:10px}
+.btn{flex:1;text-align:center;background:var(--aka);color:#fff;text-decoration:none;border-radius:16px;padding:16px 8px;font-size:16px;font-weight:700;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--indigo);border:1px solid var(--gold)}
+/* quiet proof lines with red rules, like the PDF */
+.proof{margin-top:30px;display:grid;gap:0}
+.proof div{border-top:2px solid var(--aka);padding:20px 2px 22px}
+.proof b{font-family:Georgia,serif;color:var(--indigo);display:block;font-size:20px;margin-bottom:6px;white-space:nowrap}
+.proof span{font-size:15.5px;color:#40362a;text-wrap:balance}
+.facts{margin-top:8px}
+.facts p{border-bottom:1px dotted var(--gold);padding:11px 0;margin:0;font-size:16px;color:var(--indigo)}
+.facts p:last-child{border-bottom:0}
+/* one hero, one screen */
+.hero{padding:34px 22px 40px}
+.hero .frame{border:1px solid var(--gold);outline:1px solid rgba(180,140,74,.45);outline-offset:5px;border-radius:18px;overflow:hidden;margin-bottom:22px}
+.hero img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;cursor:zoom-in}
+.hero h3{font-size:min(30px,7.4vw);white-space:nowrap;margin:10px 0 8px}
+.hero p{font-size:16.5px;color:#40362a;margin:0;text-wrap:balance}
+.buy{display:flex;align-items:center;gap:16px;margin-top:20px}
+.price{color:var(--aka);font-family:Georgia,serif;font-weight:700;font-size:24px;white-space:nowrap}
+.buy a{flex:1;text-align:center;background:var(--indigo);color:#f6ecd2;text-decoration:none;border-radius:15px;padding:15px 8px;font-size:16px;white-space:nowrap}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:0 22px}
+/* quiet list */
+.lines{margin-top:22px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px dotted rgba(180,140,74,.85);padding:13px 2px}
+.row span{font-size:16px;color:var(--indigo)}
+.row small{display:block;color:var(--muted);font-size:14px;margin-top:2px;text-wrap:balance}
+.row b{color:var(--aka);font-family:Georgia,serif;white-space:nowrap;font-size:17px}
+.glossary{margin-top:26px;background:var(--cream);border:1px solid rgba(180,140,74,.55);border-radius:22px;padding:18px 20px}
 .glossary summary{cursor:pointer;color:var(--indigo);font-size:min(17px,4.55vw);font-weight:600;white-space:nowrap;padding:8px 0}
 .glossary dl{margin:14px 0 0;display:grid;gap:10px}
 .glossary div{display:flex;gap:12px;font-size:15px;line-height:1.5}
 .glossary dt{color:var(--aka);font-weight:700;flex:0 0 92px;margin:0}
 .glossary dd{margin:0;color:#40362a}
-.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:min(880px,100%);background:rgba(13,21,46,.97);display:flex;z-index:5;border-top:1px solid #b48c4a;border-radius:24px 24px 0 0;overflow:hidden;padding-bottom:env(safe-area-inset-bottom)}
-.sticky a{flex:1;color:#f6ecd2;text-decoration:none;text-align:center;padding:16px 6px;font-size:15px;white-space:nowrap;min-height:54px;display:flex;align-items:center;justify-content:center}
-.sticky a.mid{background:var(--aka);color:#fff}
-.card img{cursor:zoom-in}
+.steps{display:grid;gap:20px;margin-top:26px}
+.steps>div{display:flex;gap:16px}
+.steps i{font-style:normal;border:2px solid var(--aka);color:var(--aka);width:40px;height:40px;border-radius:50%;flex:0 0 40px;display:flex;align-items:center;justify-content:center;font-size:17px}
+.steps p{margin:6px 0 0;font-size:16px}
+.steps b{color:var(--indigo)}
+.paylines{display:block;margin:6px 0}
+.paylines span{display:block;padding:3px 0}
+.contacts{display:grid;gap:10px;margin-top:28px}
+.contacts a{display:block;text-align:center;text-decoration:none;border-radius:16px;padding:16px 8px;font-size:16px;font-weight:700;white-space:nowrap}
+.contacts .main{background:var(--aka);color:#fff}
+.contacts .light{background:var(--cream);color:var(--indigo);border:1px solid var(--gold)}
+.pdfline{text-align:center;margin:18px 0 0;font-size:15px;color:var(--muted)}
+.pdfline a{color:var(--aka)}
+footer{text-align:center;padding:54px 24px 120px}
+footer img{width:84px;height:84px;border-radius:50%}
+footer .motto{font-family:Georgia,serif;font-size:26px;color:var(--indigo);margin:16px 0 8px}
+footer .motto span{display:block}
+footer p{color:var(--muted);font-size:15px}
+.sticky{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:5}
+.sticky a{display:block;background:var(--aka);color:#fff;text-decoration:none;text-align:center;padding:15px 30px;font-size:16px;font-weight:700;white-space:nowrap;border-radius:999px;border:1px solid var(--gold);box-shadow:0 14px 34px rgba(13,21,46,.4)}
 .lightbox{position:fixed;inset:0;z-index:40;background:rgba(10,16,34,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:18px}
 .lightbox.open{display:flex}
-.lightbox img{max-width:100%;max-height:82svh;object-fit:contain;border-radius:18px;border:1px solid #b48c4a}
+.lightbox img{max-width:100%;max-height:82svh;object-fit:contain;border-radius:18px;border:1px solid var(--gold)}
 .lightbox figcaption{color:#f6ecd2;font-size:16px;margin-top:14px;text-align:center}
-.lightbox button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid #b48c4a;background:rgba(13,21,46,.8);color:#f6ecd2;font-size:22px;cursor:pointer}
-@media(min-width:700px){main{padding-bottom:40px}.pad{padding:0 48px}.jumpnav{padding:20px 48px 2px;display:flex}.jumpnav a{flex:1}.sticky{display:none}.cover .in{padding:90px 48px 32px}}
-html{scroll-padding-top:18px}
+.lightbox button{position:absolute;top:14px;right:14px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(13,21,46,.8);color:#f6ecd2;font-size:22px;cursor:pointer}
+@media(min-width:700px){
+ .screen{padding:72px 56px 60px}
+ .hero{padding:44px 56px 52px}
+ .cover .words{padding:10px 56px 56px}
+ .proof{grid-template-columns:1fr 1fr;column-gap:44px}
+ .sticky{display:none}
+ footer{padding-bottom:60px}
+}
+@media print{
+ body{background:#fff}.sticky,.btns,.buy a,.contacts{display:none}
+ .screen,.hero{break-inside:avoid;padding:36px 40px}
+ .cover .art img{height:340px;min-height:0}
+}
 </style>
 </head>
 <body>
 <main>
-<div class="cover"><img src="assets/book-winter-house-opt.svg" alt="Японский дом зимой вечером, свет в окнах"><div class="in">
-<div class="kicker">Японский дом · Минск, у Комаровки</div>
-<h1><span>Будь собой.</span><span>Как дома</span></h1>
-<p>Еда на неделю, с заботой о себе.</p>
-<p>Сладости, как маленькое счастье.</p>
-<p>Традиционное кимоно на каждый день.</p>
-<div class="btns"><a class="btn" href="#start">С чего начать</a><a class="btn ghost" href="#order">Как заказать</a></div>
-</div></div>
-<nav class="jumpnav" aria-label="Главы презентации"><a href="#house">Дом</a><a href="#start">С чего начать</a><a href="#more">Что умеет дом</a><a href="#order">Как заказать</a></nav>
-<div class="pad">
 
-<h2 id="house">Дом японского уклада</h2>
-<p>Мы не магазин готовых вещей. Yumeko ищет рецепты в книгах и записях, обращается к музеям и фрескам и воспроизводит вкус и крой, а не копирует картинку. Готовим и шьем только под ваш заказ, небольшими партиями. Примерка и выдача проходят за чаем.</p>
-<div class="lines">
+<section class="cover">
+<div class="art"><img src="assets/book-winter-house-opt.svg" alt="Японский дом зимой вечером, свет в окнах"><div class="veil"></div></div>
+<div class="words">
+<img class="mark" src="assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko, веер утива">
+<div class="kicker">Японский дом · Минск, у Комаровки</div>
+<h1>Yujin &amp; Yumeko</h1>
+<p class="motto">Будь собой. Как дома.</p>
+<p class="line">Еда на неделю, с заботой о себе. Сладости, как маленькое счастье. Традиционное кимоно на каждый день.</p>
+<div class="btns"><a class="btn" href="#start">С чего начать</a><a class="btn ghost" href="#order">Как заказать</a></div>
+</div>
+</section>
+
+<section class="screen" id="house">
+<div class="kicker">Дом</div>
+<h2>Дом и уклад</h2>
+<p class="lead">Мы не магазин готовых вещей. Yumeko ищет рецепты в книгах и записях, обращается к музеям и фрескам и воспроизводит вкус и крой, а не копирует картинку.</p>
+<div class="proof">
+<div><b>Рецепты из книг и крой</b><span>Вкус и одежда рождаются из поиска, а не из шаблона. Кимоно шьется по традиционному крою, а не собирается из нашивок и подделок под Японию.</span></div>
+<div><b>Небольшими партиями</b><span>Готовим и шьем только под ваш заказ. Вкус, размер, состав и дату обсуждаем заранее, до предоплаты.</span></div>
+<div><b>Встреча за чаем</b><span>Примерка и выдача проходят спокойно, с чаем. Истории о доме Yumeko рассказывает сама, когда вы приходите.</span></div>
+<div><b>Как дома</b><span>Для Yumeko Япония - корни и путь к себе. Поэтому в доме чай, тишина и вещи для конкретного человека.</span></div>
+</div>
+<div class="facts">
 <p>Обычно без белого сахара, лактозы и глютена</p>
 <p>Свинину и свиной желатин не используем никогда</p>
-<p>Кимоно шьется по традиционному крою, не из нашивок</p>
 <p>Самовывоз у Комаровки, доставка оплачивается отдельно</p>
 </div>
-
 <details class="glossary"><summary>Слова дома, если что-то незнакомо</summary><dl>
 <div><dt>Моти</dt><dd>мягкое рисовое пирожное с кремом и начинкой</dd></div>
 <div><dt>Вагаси</dt><dd>японские сладости к чаю</dd></div>
@@ -122,45 +144,114 @@ html{scroll-padding-top:18px}
 <div><dt>Юката</dt><dd>легкое летнее кимоно</dd></div>
 <div><dt>Оби</dt><dd>широкий пояс к кимоно</dd></div>
 </dl></details>
-<h2 id="start">С чего начать</h2>
-<div class="grid">
-<article class="card"><img src="assets/mochi-strawberry-mini-set-800.svg" alt="Мини-сет моти XXL с клубникой"><div class="in"><h3>Мини-сет моти XXL</h3><p>Два больших моти, чтобы познакомиться с домом.</p><div class="buy"><div class="price">24 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BC%D0%B8%D0%BD%D0%B8-%D1%81%D0%B5%D1%82%20%D0%BC%D0%BE%D1%82%D0%B8%20XXL%20%D0%B7%D0%B0%2024%20BYN%2C%20%D1%81%D0%B0%D0%BC%D0%BE%D0%B2%D1%8B%D0%B2%D0%BE%D0%B7.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%B2%D0%BA%D1%83%D1%81%D1%8B%20%D1%81%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F%20%D0%B8%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C%3F">Хочу попробовать</a></div></div></article>
-<article class="card"><img src="assets/curry-pumpkin-rice-800.svg" alt="Карри с тыквой и морковью с рисом, порция домашней еды"><div class="in"><h3>Еда на 3 дня</h3><p>9 порций и 3 сладости по вашим вкусам. Неделя - 250 BYN.</p><div class="buy"><div class="price">110 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B5%D0%B4%D0%B0%20%D0%BD%D0%B0%203%20%D0%B4%D0%BD%D1%8F%20%D0%B7%D0%B0%20110%20BYN.%20%D0%9A%D0%B0%D0%BA%20%D1%81%D0%BE%D0%B1%D0%B5%D1%80%D1%91%D0%BC%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B8%D0%BC%20%D0%B2%D0%BA%D1%83%D1%81%D0%B0%D0%BC%3F">Собрать меню</a></div></div></article>
-<article class="card"><img src="assets/midi-bento-whole-800.svg" alt="Миди-бенто торт"><div class="in"><h3>Миди-бенто</h3><p>Небольшой торт к дате, 800-850 г, хватит на 4-6 человек.</p><div class="buy"><div class="price">85 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BC%D0%B8%D0%B4%D0%B8-%D0%B1%D0%B5%D0%BD%D1%82%D0%BE%20%D0%B7%D0%B0%2085%20BYN%20%D0%BA%20%D0%B4%D0%B0%D1%82%D0%B5.%20%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B2%D0%BA%D1%83%D1%81%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%3F">Обсудить торт</a></div></div></article>
-<article class="card"><img src="assets/mochi-cake.jpg" alt="Шоколадный моти-торт под шапкой мягкого теста моти"><div class="in"><h3>Моти-торт</h3><p>Торт целиком под шапкой мягкого теста моти. Не большая мотина, а торт.</p><div class="buy"><div class="price">120 BYN/кг</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%BE%D1%82%D0%B8-%D1%82%D0%BE%D1%80%D1%82%2C%20120%20BYN/%D0%BA%D0%B3.%20%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B2%D0%BA%D1%83%D1%81%20%D0%B8%20%D0%B2%D0%B5%D1%81%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%3F">Обсудить торт</a></div></div></article>
-<article class="card"><img src="assets/kimono-blue-orange-obi-800.svg" alt="Хаори и оби, традиционный пошив"><div class="in"><h3>Хаори и кимоно</h3><p>Работа по вашим меркам, ткань отдельно. Готовое хаори с тканью обычно около 680-1180 BYN.</p><div class="buy"><div class="price">от 380 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%85%D0%B0%D0%BE%D1%80%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BA%D0%B8%D0%BC%D0%BE%D0%BD%D0%BE%20%D0%BF%D0%BE%20%D0%BC%D0%B5%D1%80%D0%BA%D0%B0%D0%BC.%20%D0%A1%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%BD%D1%91%D0%BC%3F">Обсудить одежду</a></div></div></article>
-<article class="card"><img src="assets/gift-set-wide-800.svg" alt="Подарочный набор сладостей"><div class="in"><h3>Подарочные наборы</h3><p>Набор «Зимний чай»: 2 моти, 2 трюфеля и открытка.</p><div class="buy"><div class="price">от 49 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%D0%BE%D1%82%2049%20BYN.%20%D0%A7%D1%82%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%20%D0%BA%20%D0%BC%D0%BE%D0%B5%D0%B9%20%D0%B4%D0%B0%D1%82%D0%B5%3F">Собрать подарок</a></div></div></article>
-</div>
+</section>
 
-<h2 id="more">Что еще умеет дом</h2>
+<div class="rule"></div>
+
+<section class="screen" id="start" style="padding-bottom:8px">
+<div class="kicker">Впервые у нас</div>
+<h2>С чего начать</h2>
+<p class="lead">Начните с того, что ближе. Цена рядом, кнопка ведет к Yumeko.</p>
+</section>
+
+<article class="hero">
+<div class="frame"><img src="assets/mochi-strawberry-mini-set-800.svg" alt="Мини-сет моти XXL с клубникой" loading="lazy"></div>
+<div class="kicker">Попробовать</div>
+<h3>Мини-сет моти XXL</h3>
+<p>Два больших моти, каждый 85-90 г, крем и ягодная начинка. Готовим в день выдачи.</p>
+<div class="buy"><div class="price">24 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BC%D0%B8%D0%BD%D0%B8-%D1%81%D0%B5%D1%82%20%D0%BC%D0%BE%D1%82%D0%B8%20XXL%20%D0%B7%D0%B0%2024%20BYN%2C%20%D1%81%D0%B0%D0%BC%D0%BE%D0%B2%D1%8B%D0%B2%D0%BE%D0%B7.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%B2%D0%BA%D1%83%D1%81%D1%8B%20%D1%81%D0%B5%D0%B3%D0%BE%D0%B4%D0%BD%D1%8F%20%D0%B8%20%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%20%D0%B7%D0%B0%D0%B1%D1%80%D0%B0%D1%82%D1%8C%3F">Хочу попробовать</a></div>
+</article>
+
+<article class="hero">
+<div class="frame"><img src="assets/curry-pumpkin-rice-800.svg" alt="Карри с тыквой и морковью с рисом, порция домашней еды" loading="lazy"></div>
+<div class="kicker">Не готовить</div>
+<h3>Еда на 3 дня</h3>
+<p>9 порций домашней еды и 3 сладости, меню по вашим вкусам. Еда на неделю - 250 BYN.</p>
+<div class="buy"><div class="price">110 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B5%D0%B4%D0%B0%20%D0%BD%D0%B0%203%20%D0%B4%D0%BD%D1%8F%20%D0%B7%D0%B0%20110%20BYN.%20%D0%9A%D0%B0%D0%BA%20%D1%81%D0%BE%D0%B1%D0%B5%D1%80%D1%91%D0%BC%20%D0%BC%D0%B5%D0%BD%D1%8E%20%D0%BF%D0%BE%20%D0%BC%D0%BE%D0%B8%D0%BC%20%D0%B2%D0%BA%D1%83%D1%81%D0%B0%D0%BC%3F">Собрать меню</a></div>
+</article>
+
+<article class="hero">
+<div class="frame"><img src="assets/midi-bento-whole-800.svg" alt="Миди-бенто: кокосовый торт с ягодами и мятой" loading="lazy"></div>
+<div class="kicker">К дате</div>
+<h3>Миди-бенто</h3>
+<p>Небольшой торт, 800-850 г, на 4-6 человек. Без мастики, крем без лактозы.</p>
+<div class="buy"><div class="price">85 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BC%D0%B8%D0%B4%D0%B8-%D0%B1%D0%B5%D0%BD%D1%82%D0%BE%20%D0%B7%D0%B0%2085%20BYN%20%D0%BA%20%D0%B4%D0%B0%D1%82%D0%B5.%20%D0%9A%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B2%D0%BA%D1%83%D1%81%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%3F">Обсудить торт</a></div>
+</article>
+
+<article class="hero">
+<div class="frame"><img src="assets/chocolate-truffles-800.svg" alt="Трюфели крупным планом, кокосовые и красные" loading="lazy"></div>
+<div class="kicker">Шоколад</div>
+<h3>Трюфели и плитки</h3>
+<p>Настоящий шоколад из тертого какао, вкус мягкий. В наборе 10 трюфелей, плитка от 17 BYN.</p>
+<div class="buy"><div class="price">60 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%D1%82%D1%80%D1%8E%D1%84%D0%B5%D0%BB%D0%B5%D0%B9%20%D0%B7%D0%B0%2060%20BYN.%20%D0%9A%D0%B0%D0%BA%D0%B8%D0%B5%20%D0%B2%D0%BA%D1%83%D1%81%D1%8B%20%D0%B5%D1%81%D1%82%D1%8C%3F">Хочу трюфели</a></div>
+</article>
+
+<article class="hero">
+<div class="frame"><img src="assets/kimono-blue-orange-obi-800.svg" alt="Кимоно с синим узором, апельсинами и поясом оби" loading="lazy"></div>
+<div class="kicker">Одежда для вас</div>
+<h3>Хаори и кимоно</h3>
+<p>По вашим меркам, примерка за чаем. Цена за работу, ткань отдельно, готовое хаори с тканью обычно 680-1180 BYN.</p>
+<div class="buy"><div class="price">от 380 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%85%D0%B0%D0%BE%D1%80%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BA%D0%B8%D0%BC%D0%BE%D0%BD%D0%BE%20%D0%BF%D0%BE%20%D0%BC%D0%B5%D1%80%D0%BA%D0%B0%D0%BC.%20%D0%A1%20%D1%87%D0%B5%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%87%D0%BD%D1%91%D0%BC%3F">Обсудить одежду</a></div>
+</article>
+
+<article class="hero">
+<div class="frame"><img src="assets/gift-set-wide-800.svg" alt="Подарочный набор сладостей в коробочках с трюфелями" loading="lazy"></div>
+<div class="kicker">Подарок</div>
+<h3>Подарочные наборы</h3>
+<p>«Зимний чай»: 2 моти, 2 трюфеля и открытка. Другие наборы соберем под ваш повод и дату.</p>
+<div class="buy"><div class="price">от 49 BYN</div><a href="https://t.me/WithloveHabiba?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20Yumeko.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BD%D0%B0%D0%B1%D0%BE%D1%80%20%D0%BE%D1%82%2049%20BYN.%20%D0%A7%D1%82%D0%BE%20%D0%BF%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%83%D0%B5%D1%82%D0%B5%20%D0%BA%20%D0%BC%D0%BE%D0%B5%D0%B9%20%D0%B4%D0%B0%D1%82%D0%B5%3F">Собрать подарок</a></div>
+</article>
+
+<div class="rule"></div>
+
+<section class="screen" id="more">
+<div class="kicker">Еще в доме</div>
+<h2>Что еще умеет дом</h2>
+<p class="lead">Коротко о главном. Полный список из 126 позиций - в каталоге.</p>
 <div class="lines">
 <div class="row"><span>Моти XXL, поштучно<small>85-90 г, крем и начинка в мягком рисовом тесте</small></span><b>11-13 BYN</b></div>
+<div class="row"><span>Моти-торт<small>Торт целиком под шапкой мягкого теста моти</small></span><b>120 BYN/кг</b></div>
 <div class="row"><span>Домашний хлеб, около 500 г<small>Печем из муки, которую мелем сами</small></span><b>от 15 BYN</b></div>
 <div class="row"><span>Печенье, 300 г<small>К чаю, несколько видов на выбор</small></span><b>12-16 BYN</b></div>
-<div class="row"><span>Трюфели, набор 10 штук<small>Из настоящего шоколада, мягкий вкус</small></span><b>60 BYN</b></div>
 <div class="row"><span>Плитка шоколада, 90-100 г<small>Из тертого какао, обычно на стевии</small></span><b>от 17 BYN</b></div>
 <div class="row"><span>Арт-торт «Остров», 1,2 кг<small>Шоколадные скалы, мусс и желейная лагуна</small></span><b>130 BYN</b></div>
-<div class="row"><span>Свечи ручной работы<small>Соевые в банке и из вощины</small></span><b>от 12 BYN</b></div>
-<div class="row"><span>Мыло ручной работы<small>Нежное, на каждый день</small></span><b>от 16 BYN</b></div>
+<div class="row"><span>Свечи и мыло ручной работы<small>Соевые свечи, нежное мыло на каждый день</small></span><b>от 12 BYN</b></div>
 <div class="row"><span>Юката, работа без ткани<small>Легкое летнее кимоно по вашим меркам</small></span><b>от 400 BYN</b></div>
-<div class="row"><span>Оби, дзюбан - каждая вещь<small>Оби - широкий пояс, дзюбан - нижний слой</small></span><b>от 120 BYN</b></div>
+<div class="row"><span>Оби и дзюбан, каждая вещь<small>Оби - широкий пояс, дзюбан - нижний слой</small></span><b>от 120 BYN</b></div>
 </div>
-<p class="sub">Полный список из 126 позиций с ценами лежит в каталоге на сайте. Минимальный заказ - 40 BYN, первый мини-сет моти при самовывозе и хлеб от двух буханок можно без минимума.</p>
+<p class="lead" style="margin-top:24px">Минимальный заказ - 40 BYN. Первый мини-сет моти при самовывозе и хлеб от двух буханок можно без минимума.</p>
+<div class="contacts">
+<a class="light" href="catalog.html">Каталог: 126 позиций и цены</a>
+</div>
+<p class="pdfline">Удобнее файлом, чтобы переслать? <a href="presentation.pdf" download="Yujin &amp; Yumeko - презентация.pdf">Скачать презентацию PDF</a></p>
+</section>
 
-<a class="btn light" href="catalog.html">Каталог: 126 позиций и цены</a>
-<h2 id="order">Как заказать</h2>
-<p>Напишите Yumeko, что вы хотите и к какой дате. Мы обсудим вкус, состав и предоплату и честно скажем, успеваем ли к вашей дате. Перед выдачей пришлем фото готового заказа.</p>
-<a class="btn" href="https://t.me/WithloveHabiba">Написать Yumeko в Telegram</a>
-<a class="btn light" href="https://wa.me/375445732529">WhatsApp · +375 44 573-25-29</a>
-<a class="btn light" href="./">Вернуться на сайт дома</a>
+<div class="rule"></div>
+
+<section class="screen" id="order">
+<div class="kicker">Заказ</div>
+<h2>Как заказать</h2>
+<p class="lead">Напишите заранее, и мы честно скажем, успеем ли к вашей дате.</p>
+<div class="steps">
+<div><i>1</i><p><b>Напишите Yumeko,</b> что хотите и к какой дате. Моти часто успеваем в тот же день, еду готовим за сутки, торт за 2-3 дня.</p></div>
+<div><i>2</i><p><b>Обсудим состав и предоплату.</b><span class="paylines"><span>До 50 BYN - полностью.</span><span>От 50 до 150 BYN - наполовину.</span><span>Свыше 150 BYN, рационы и пошив - продукты или материалы полностью и половина работы.</span></span>Чек выдаем, перед выдачей пришлем фото заказа.</p></div>
+<div><i>3</i><p><b>Заберите у Комаровки.</b> Точный адрес и время назовем при заказе, курьера поможем оформить.</p></div>
+</div>
+<div class="contacts">
+<a class="main" href="https://t.me/WithloveHabiba">Написать Yumeko в Telegram</a>
+<a class="light" href="https://wa.me/375445732529">WhatsApp · +375 44 573-25-29</a>
+<a class="light" href="./">Вернуться на сайт дома</a>
+</div>
+</section>
 
 <footer>
+<img src="assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko, веер утива">
 <p class="motto"><span>Будь собой.</span><span>Как дома.</span></p>
 <p>Yujin &amp; Yumeko · Минск, у Комаровки</p>
 </footer>
-</div>
 </main>
-<nav class="sticky" aria-label="Быстрый переход"><a href="catalog.html">Каталог</a><a class="mid" href="https://t.me/WithloveHabiba">Написать Yumeko</a><a href="#order">Как заказать</a></nav>
+
+<nav class="sticky" aria-label="Быстрый переход"><a href="https://t.me/WithloveHabiba">Написать Yumeko</a></nav>
 <script>
 (function(){
  var box=document.createElement('figure');box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
@@ -168,9 +259,9 @@ html{scroll-padding-top:18px}
  document.body.appendChild(box);
  var img=box.querySelector('img'),cap=box.querySelector('figcaption'),btn=box.querySelector('button');
  function full(src){if(/(curry-pumpkin-rice|mochi-cake-raspberry)-800\.svg$/.test(src))return src;if(/-800\.svg$/.test(src))return src.replace(/-800\.svg$/,'.jpg');return src;}
- document.querySelectorAll('.card img').forEach(function(el){
+ document.querySelectorAll('.hero img').forEach(function(el){
   el.setAttribute('tabindex','0');el.setAttribute('role','button');
-  function open(){img.src=full(el.getAttribute('src'));img.alt=el.alt||'';var c=el.closest('.card');cap.textContent=c?c.querySelector('h3').textContent:(el.alt||'');box.classList.add('open');btn.focus();}
+  function open(){img.src=full(el.getAttribute('src'));img.alt=el.alt||'';var c=el.closest('.hero');cap.textContent=c?c.querySelector('h3').textContent:(el.alt||'');box.classList.add('open');btn.focus();}
   el.addEventListener('click',open);
   el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
  });

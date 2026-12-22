@@ -419,6 +419,16 @@ footer p a{display:inline-block;padding:7px 2px}
  .jumpnav a{flex:1 1 0}
  .proof b,.taste b{font-size:20px}
 }
+
+/* QA 2026-12-22c: headings fit Android serif too, no orphan words */
+h2{font-size:min(36px,7.6vw)}
+html[lang="en"] h2{font-size:min(34px,6.9vw)}
+p,.sub,.card p,.proof span,.taste span,.row span,.steps p,.calm,.faq p{text-wrap:balance}
+.q h3{text-wrap:balance}
+.paylines{display:block;margin:6px 0}
+.paylines span{display:block;padding:3px 0}
+.pdfline{margin-top:14px;font-size:15px;color:var(--muted)}
+.pdfline a{color:var(--aka)}
 </style></head><body>
 <div class="book">
 <header class="hero">
@@ -436,7 +446,7 @@ footer p a{display:inline-block;padding:7px 2px}
 <div class="btns"><a class="btn main" href="#start">Where to start</a><a class="btn ghost" href="#shelves">Menu and prices</a></div>
 </div>
 </header>
-<div class="facts"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">We cook and sew only to your order</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Recipes from books, traditional patterns</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Without white sugar, lactose or gluten</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Mochi XXL and real chocolate</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Weekly meals to your tastes</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Fitting and pickup, over tea</span></div>
+<div class="facts"><span><img src="../assets/logo-fan-uchiwa.svg" alt="">We cook and sew only to your order</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Recipes from books, true patterns</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Without white sugar, lactose or gluten</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Mochi XXL and real chocolate</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Weekly meals to your tastes</span><span><img src="../assets/logo-fan-uchiwa.svg" alt="">Fitting and pickup, over tea</span></div>
 <p class="note">The house landscapes are drawn, like in a book of engravings. The food and clothing in the photographs are real.</p>
 <nav class="jumpnav" aria-label="Chapters of the house"><a href="#house">House</a><a href="#start">Where to start</a><a href="#shelves">Menu and prices</a><a href="#works">Works</a><a href="#order">How to order</a></nav>
 <details class="glossary"><summary>Words of the house, explained</summary><dl>
@@ -457,7 +467,7 @@ footer p a{display:inline-block;padding:7px 2px}
 
 <section id="house">
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter one</div>
-<h2>A Japanese way of life</h2>
+<h2>House and its rhythm</h2>
 <p class="sub">We are not a shop of ready-made goods. Yumeko searches recipes in books and records, turns to museums and frescoes, and recreates taste and pattern rather than copying a picture. For her, Japan is roots and a path back to herself, so the house holds tea, quiet and things made for one particular person.</p>
 <div class="proof"><div><b>From books and records</b><span>Taste and clothing are born from research, not from a template. We know of no other house in Minsk combining food, sweets and traditional sewing like this. Kimono are sewn from traditional patterns, not assembled from patches and imitations of Japan.</span></div><div><b>In small batches</b><span>We cook and sew to your order. Taste, size, ingredients and date are agreed in advance, before prepayment.</span></div><div><b>A meeting over tea</b><span>Fitting and pickup are calm, over tea. Yumeko tells the stories of the house herself when you come. A guest is welcome as they are.</span></div></div>
 </section>
@@ -489,7 +499,7 @@ footer p a{display:inline-block;padding:7px 2px}
 <article class="shelf"><img class="shelf-photo" src="../assets/gift-boxes-wide-800.svg" alt="Gift boxes with sweets on a table" width="800" height="533" loading="lazy" decoding="async"><h3>Gifts and small things</h3><p class="snote">Write to us who the gift is for and the date. We will put the set together and sign the card.</p><div class="row"><span>Gift sets</span><b>from 49 BYN</b></div><div class="row"><span>Handmade candles</span><b>from 12 BYN</b></div><div class="row"><span>Handmade soap</span><b>from 16 BYN</b></div><div class="row"><span>Cards with hanko</span><b>from 10 BYN</b></div><div class="row"><span>Furoshiki wrapping cloth</span><b>from 25 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20would%20like%20a%20gift.%20Will%20you%20help%20choose%20the%20contents%3F">Gather a gift →</a></article>
 <article class="shelf"><img class="shelf-photo" src="../assets/kimono-person-apple-800.svg" alt="A person in a kimono holding an apple, face not shown" width="800" height="533" loading="lazy" decoding="async"><h3>Kimono for every day</h3><p class="snote">Kimono simply means clothing, something you live in every day. A haori is worn over ordinary clothes. We take measurements together, and the fitting is over tea. Prices are for the work, fabric is chosen and paid for separately.</p><div class="row"><span>Haori</span><b>from 380 BYN</b></div><div class="row"><span>Yukata</span><b>from 400 BYN</b></div><div class="row"><span>Kimono</span><b>from 600 BYN</b></div><div class="row"><span>Obi, juban - each piece</span><b>from 120 BYN</b></div><a class="more" href="https://t.me/WithloveHabiba?text=Hello%20Yumeko.%20I%20am%20interested%20in%20sewing%20to%20measure.%20Which%20fabrics%20and%20timelines%3F">Ask about sewing →</a></article>
 </div>
-<p class="calm">The full list of what we can make is in the catalogue. The presentation is a short story of the house, easy to forward.</p><div class="btns" style="margin-top:14px"><a class="btn darkbtn" href="../catalog.html">Catalogue: 126 items and prices, in Russian</a><a class="btn paperbtn" href="../presentation.html">Presentation: the house in short</a></div>
+<p class="calm">The full list of what we can make is in the catalogue. The presentation is a short story of the house, easy to forward.</p><div class="btns" style="margin-top:14px"><a class="btn darkbtn" href="../catalog.html">Catalogue: 126 items and prices, in Russian</a><a class="btn paperbtn" href="../presentation.html">Presentation: the house in short</a></div><p class="pdfline">Prefer a file to forward? <a href="../presentation.pdf" download="Yujin &amp; Yumeko - presentation.pdf">Presentation PDF</a> and <a href="../catalog.pdf" download="Yujin &amp; Yumeko - catalogue.pdf">catalogue PDF</a>.</p>
 </section>
 
 <section id="taste">
@@ -550,7 +560,7 @@ footer p a{display:inline-block;padding:7px 2px}
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="">Chapter eight</div>
 <h2>How to order</h2>
 <p class="sub">Write to us in advance and we will honestly say whether we can make it by your date.</p>
-<div class="steps"><div><i>1</i><p><b>Write to Yumeko on Telegram,</b> what you would like and for which date. We can often make mochi the same day, meals need a day, a cake needs 2-3 days.</p></div><div><i>2</i><p><b>We will agree the contents and prepayment.</b> Up to <span class="nowrap">50 BYN</span> in full, <span class="nowrap">50-150 BYN</span> half in advance. Above <span class="nowrap">150 BYN</span>, and for meal plans and sewing, groceries or materials in full plus half the work. We issue a receipt. Cancel before we buy groceries or start work for a full refund; after that we return the rest minus non-refundable and completed work.</p></div><div><i>3</i><p><b>Collect your order near Komarovka.</b> We will give you the exact address and time when you order. If you need a courier, we will help you arrange one. Before pickup we send a photo of the finished order.</p></div></div>
+<div class="steps"><div><i>1</i><p><b>Write to Yumeko on Telegram,</b> what you would like and for which date. We can often make mochi the same day, meals need a day, a cake needs 2-3 days.</p></div><div><i>2</i><p><b>We will agree the contents and prepayment.</b><span class="paylines"><span>Up to 50 BYN - in full.</span><span>From 50 to 150 BYN - half.</span><span>Over 150 BYN, meal plans and sewing - ingredients or materials in full, plus half the work.</span></span>We issue a receipt. Cancel before shopping and work begins for a full refund; after that, the remainder minus non-refundable costs and work done.</p></div><div><i>3</i><p><b>Collect your order near Komarovka.</b> We will give you the exact address and time when you order. If you need a courier, we will help you arrange one. Before pickup we send a photo of the finished order.</p></div></div>
 <p class="calm">The minimum order is <span class="nowrap">40 BYN</span>. The first mochi mini set for <span class="nowrap">24 BYN</span> for pickup and bread as a separate order from two loaves can be ordered without the minimum.</p>
 </section>
 
