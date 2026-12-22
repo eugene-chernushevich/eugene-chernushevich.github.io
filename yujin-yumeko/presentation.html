@@ -3,13 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" as="image" href="assets/book-winter-house-opt.svg" fetchpriority="high">
 <title>Yujin &amp; Yumeko - презентация дома</title>
 <meta name="description" content="Японский дом в Минске у Комаровки: еда на неделю, сладости как маленькое счастье, традиционное кимоно на каждый день. Цены, работы и как заказать.">
 <link rel="canonical" href="https://eugene-chernushevich.github.io/yujin-yumeko/presentation.html">
+<meta name="robots" content="noindex, follow">
 <meta property="og:title" content="Yujin &amp; Yumeko - презентация дома">
 <meta property="og:description" content="Еда на неделю, сладости, традиционное кимоно. Минск, у Комаровки.">
 <meta property="og:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/og-yujin-yumeko.jpg">
 <meta property="og:url" content="https://eugene-chernushevich.github.io/yujin-yumeko/presentation.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_BY">
+<meta property="og:site_name" content="Yujin &amp; Yumeko">
+<meta property="og:image:alt" content="Yujin &amp; Yumeko - японский дом в Минске у Комаровки">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yujin &amp; Yumeko - презентация дома">
+<meta name="twitter:description" content="Японский дом в Минске у Комаровки: еда на неделю, сладости как маленькое счастье, традиционное кимоно на каждый день. Цены, работы и как заказать.">
+<meta name="twitter:image" content="https://eugene-chernushevich.github.io/yujin-yumeko/assets/og-yujin-yumeko.jpg">
 <link rel="icon" href="assets/logo-fan-uchiwa.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <style>
@@ -23,7 +33,7 @@ h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--indigo);line-he
 .kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--aka);font-size:11.5px;font-weight:700;white-space:nowrap}
 h2{font-size:min(34px,7.6vw);white-space:nowrap;margin:14px 0 12px}
 .lead{font-family:Georgia,serif;font-size:18px;line-height:1.6;color:#40362a;margin:0 0 8px;text-wrap:balance}
-p{text-wrap:balance}
+p{text-wrap:pretty;text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 /* cover, like the PDF slide */
 .cover{padding:0}
 .cover .art{position:relative}
@@ -41,7 +51,7 @@ p{text-wrap:balance}
 .proof{margin-top:30px;display:grid;gap:0}
 .proof div{border-top:2px solid var(--aka);padding:20px 2px 22px}
 .proof b{font-family:Georgia,serif;color:var(--indigo);display:block;font-size:20px;margin-bottom:6px;white-space:nowrap}
-.proof span{font-size:15.5px;color:#40362a;text-wrap:balance}
+.proof span{font-size:15.5px;color:#40362a;text-wrap:pretty}
 .facts{margin-top:8px}
 .facts p{border-bottom:1px dotted var(--gold);padding:11px 0;margin:0;font-size:16px;color:var(--indigo)}
 .facts p:last-child{border-bottom:0}
@@ -50,7 +60,7 @@ p{text-wrap:balance}
 .hero .frame{border:1px solid var(--gold);outline:1px solid rgba(180,140,74,.45);outline-offset:5px;border-radius:18px;overflow:hidden;margin-bottom:22px}
 .hero img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;cursor:zoom-in}
 .hero h3{font-size:min(30px,7.4vw);white-space:nowrap;margin:10px 0 8px}
-.hero p{font-size:16.5px;color:#40362a;margin:0;text-wrap:balance}
+.hero p{font-size:16.5px;color:#40362a;margin:0;text-wrap:pretty}
 .buy{display:flex;align-items:center;gap:16px;margin-top:20px}
 .price{color:var(--aka);font-family:Georgia,serif;font-weight:700;font-size:24px;white-space:nowrap}
 .buy a{flex:1;text-align:center;background:var(--indigo);color:#f6ecd2;text-decoration:none;border-radius:15px;padding:15px 8px;font-size:16px;white-space:nowrap}
@@ -116,9 +126,9 @@ main{padding-bottom:96px}
 <main>
 
 <section class="cover">
-<div class="art"><img src="assets/book-winter-house-opt.svg" alt="Японский дом зимой вечером, свет в окнах"><div class="veil"></div></div>
+<div class="art"><img src="assets/book-winter-house-opt.svg" alt="Японский дом зимой вечером, свет в окнах" fetchpriority="high" decoding="async" width="800" height="1000"><div class="veil"></div></div>
 <div class="words">
-<img class="mark" src="assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko, веер утива">
+<img class="mark" src="assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko, веер утива" decoding="async" width="224" height="224">
 <div class="kicker">Японский дом · Минск, у Комаровки</div>
 <h1>Yujin &amp; Yumeko</h1>
 <p class="motto">Будь собой. Как дома.</p>
@@ -163,7 +173,7 @@ main{padding-bottom:96px}
 </section>
 
 <article class="hero">
-<div class="frame"><img src="assets/mochi-strawberry-mini-set-800.svg" alt="Мини-сет моти XXL с клубникой" loading="lazy"></div>
+<div class="frame"><img src="assets/mochi-strawberry-mini-set-800.svg" alt="Мини-сет моти XXL с клубникой" loading="lazy" decoding="async" width="800" height="533"></div>
 <div class="kicker">Попробовать</div>
 <h3>Мини-сет моти XXL</h3>
 <p>Два больших моти, каждый 85-90 г, крем и ягодная начинка. Готовим в день выдачи.</p>
@@ -171,7 +181,7 @@ main{padding-bottom:96px}
 </article>
 
 <article class="hero">
-<div class="frame"><img src="assets/gift-set-wide-800.svg" alt="Подарочный набор сладостей в коробочках с трюфелями" loading="lazy"></div>
+<div class="frame"><img src="assets/gift-set-wide-800.svg" alt="Подарочный набор сладостей в коробочках с трюфелями" loading="lazy" decoding="async" width="800" height="533"></div>
 <div class="kicker">К Новому году</div>
 <h3>Подарочные наборы</h3>
 <p>«Зимний чай»: 2 моти XXL, 2 трюфеля и открытка с ханко. Другие наборы соберём под ваш повод и дату.</p>
@@ -179,7 +189,7 @@ main{padding-bottom:96px}
 </article>
 
 <article class="hero">
-<div class="frame"><img src="assets/midi-bento-whole-800.svg" alt="Миди-бенто: кокосовый торт с ягодами и мятой" loading="lazy"></div>
+<div class="frame"><img src="assets/midi-bento-whole-800.svg" alt="Миди-бенто: кокосовый торт с ягодами и мятой" loading="lazy" decoding="async" width="800" height="533"></div>
 <div class="kicker">К дате</div>
 <h3>Миди-бенто</h3>
 <p>Небольшой торт, 800-850 г, на 4-6 человек. Без мастики, крем без лактозы.</p>
@@ -187,7 +197,7 @@ main{padding-bottom:96px}
 </article>
 
 <article class="hero">
-<div class="frame"><img src="assets/curry-pumpkin-rice-800.svg" alt="Карри с тыквой и морковью с рисом, порция домашней еды" loading="lazy"></div>
+<div class="frame"><img src="assets/curry-pumpkin-rice-800.svg" alt="Карри с тыквой и морковью с рисом, порция домашней еды" loading="lazy" decoding="async" width="800" height="533"></div>
 <div class="kicker">Не готовить</div>
 <h3>Еда на 3 дня</h3>
 <p>9 порций домашней еды и 3 сладости, меню по вашим вкусам. Неделя - 21 порция за 250 BYN, четыре недели с бронью кухни - 900 BYN.</p>
@@ -195,7 +205,7 @@ main{padding-bottom:96px}
 </article>
 
 <article class="hero">
-<div class="frame"><img src="assets/chocolate-truffles-800.svg" alt="Трюфели крупным планом, кокосовые и красные" loading="lazy"></div>
+<div class="frame"><img src="assets/chocolate-truffles-800.svg" alt="Трюфели крупным планом, кокосовые и красные" loading="lazy" decoding="async" width="800" height="533"></div>
 <div class="kicker">Шоколад</div>
 <h3>Трюфели и плитки</h3>
 <p>Настоящий шоколад из тёртого какао, вкус мягкий. В наборе 10 трюфелей, плитка от 17 BYN.</p>
@@ -203,7 +213,7 @@ main{padding-bottom:96px}
 </article>
 
 <article class="hero">
-<div class="frame"><img src="assets/kimono-blue-orange-obi-800.svg" alt="Кимоно с синим узором, апельсинами и поясом оби" loading="lazy"></div>
+<div class="frame"><img src="assets/kimono-blue-orange-obi-800.svg" alt="Кимоно с синим узором, апельсинами и поясом оби" loading="lazy" decoding="async" width="800" height="533"></div>
 <div class="kicker">Одежда для вас</div>
 <h3>Хаори и кимоно</h3>
 <p>Хаори от 380 BYN, кимоно от 600 BYN за работу, ткань отдельно. Готовое хаори с тканью обычно 680-1180 BYN, кимоно 900-1400 BYN. Ткани только натуральные, простые вещи от 1-2 дней. Мерки за чаем или пришлите свои.</p>
@@ -256,7 +266,7 @@ main{padding-bottom:96px}
 </section>
 
 <footer>
-<img src="assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko, веер утива">
+<img src="assets/logo-fan-uchiwa.svg" alt="Yujin &amp; Yumeko, веер утива" decoding="async" width="224" height="224">
 <p class="motto"><span>Будь собой.</span><span>Как дома.</span></p>
 <p>Yujin &amp; Yumeko · Минск, ул. Веры Хоружей, у Комаровки</p>
 <p>Заказ принимает Yumeko, Telegram @WithloveHabiba, WhatsApp и Viber +375 44 573-25-29.<br>Если знаете человека, которому здесь будет хорошо, перешлите ему эту страницу.</p>

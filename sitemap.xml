@@ -19,21 +19,9 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://eugene-chernushevich.github.io/yujin-yumeko/catalog.pdf</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://eugene-chernushevich.github.io/yujin-yumeko/presentation.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
   </url>
 </urlset>
