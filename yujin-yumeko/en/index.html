@@ -524,6 +524,30 @@ section:before,.dark:before{opacity:.15}
  .hero .in{padding:16px 18px 20px}
 }
 @media(prefers-reduced-motion:reduce){.sticky{transition:none}}
+
+/* premium pass round 2: hero grows with content, nothing clipped, no dead air */
+.hero{display:block}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;min-height:0;max-height:none}
+.hero .veil{position:absolute;inset:0}
+.hero .in{position:relative;inset:auto;min-height:min(94svh,760px)}
+.lead span,h1 span,.kicker,.num,.tag,.ask,.btn{white-space:normal}
+.lead{font-size:clamp(17px,4.6vw,20px);line-height:1.5}
+.hero-order{margin-top:12px}
+.book{padding-bottom:18px}
+footer{margin-bottom:16px}
+.cards,.shelves,.works{align-items:stretch}
+.card,.shelf,.work{height:100%}
+.shelf{display:flex;flex-direction:column}
+.shelf .more{margin-top:auto}
+.work{display:flex;flex-direction:column}
+.work img{flex:1 1 auto;min-height:0}
+.work figcaption{margin-top:auto}
+@media(max-width:699px){
+ .hero .in{min-height:min(96svh,780px);padding:18px 20px 24px}
+ .kicker{margin-top:26px;letter-spacing:.12em}
+ h1{font-size:clamp(36px,10.5vw,44px)}
+}
+@media(max-width:699px){.note{padding:14px 4px 0;max-width:none}.calm{max-width:none}}
 </style></head><body><a class="skip" href="#main">Skip to content</a>
 <main class="book" id="main">
 <header class="hero">
