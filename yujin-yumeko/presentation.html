@@ -156,6 +156,20 @@ footer{padding-bottom:44px}
 @media(max-width:699px){.cover .art img{max-height:46svh}}
 @media(max-width:699px){p,li,figcaption,.sec-intro,.item span{text-wrap:balance}}
 @media(max-width:699px){.steps p{text-wrap:pretty}section{padding-top:30px}.screen{padding-top:36px;padding-bottom:36px}}
+
+/* fluid mobile + readable blocks */
+.hero p b,.lead b,.facts b{color:var(--indigo,#1d2a52)}
+@media(max-width:699px){
+ .cover .art img{max-height:38svh}
+ .cover h1{font-size:clamp(32px,9.5vw,42px)}
+ .screen{padding:34px 18px}
+ .hero{padding:26px 18px}
+ .hero h3{font-size:clamp(26px,7.5vw,32px)}
+ .hero p,.lead{font-size:17px;line-height:1.65}
+ h2{font-size:clamp(26px,7.5vw,32px)}
+ .row span{font-size:15.5px}
+ .steps p{font-size:16px;line-height:1.6}
+}
 </style>
 </head>
 <body>

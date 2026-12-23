@@ -141,6 +141,21 @@ main{padding-bottom:110px}
 main{padding-bottom:40px}
 @media(max-width:699px){p,li,figcaption,.sec-intro,.item span{text-wrap:balance}}
 @media(max-width:699px){.steps p{text-wrap:pretty}section{padding-top:30px}.screen{padding-top:36px;padding-bottom:36px}}
+
+/* fluid mobile + readable blocks */
+.intro b,.sec-intro b,.note b{color:var(--indigo,#1d2a52)}
+@media(max-width:699px){
+ main{padding-left:16px;padding-right:16px}
+ .cover{margin-left:-16px;margin-right:-16px;padding:22px 16px 26px}
+ .cover h1{font-size:clamp(30px,9vw,40px)}
+ .cover p{font-size:clamp(15px,4.4vw,17px);line-height:1.55}
+ .intro,.sec-intro{font-size:16px;line-height:1.65;margin:12px 0}
+ h2{font-size:clamp(24px,7vw,30px)}
+ .item{padding:10px 2px}
+ .item h3{font-size:16px}
+ .item span{font-size:14.5px;line-height:1.5}
+ .side strong{font-size:16px;white-space:nowrap}
+}
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html", "name": "Каталог Yujin & Yumeko", "url": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html", "inLanguage": "ru", "description": "126 позиций с ценами: рационы и еда на неделю, моти XXL, бенто торты, хлеб, горячая кухня, пошив кимоно. Без белого сахара, лактозы и глютена. Минск, у Комаровки, минимальный заказ 40 BYN.", "isPartOf": {"@id": "https://eugene-chernushevich.github.io/yujin-yumeko/#house"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Yujin & Yumeko", "item": "https://eugene-chernushevich.github.io/yujin-yumeko/"}, {"@type": "ListItem", "position": 2, "name": "Каталог и цены", "item": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html"}]}]}</script></head><body><main>
 <div class="cover">
 <div class="frame"><img src="assets/book-winter-house-opt.svg" alt="Японский дом зимой вечером, свет в окнах" fetchpriority="high" decoding="async" width="800" height="1000"></div>
@@ -150,8 +165,8 @@ main{padding-bottom:40px}
 <p class="motto">Будь собой. Как дома.</p>
 <div class="heroes"><div>Еда на 3 дня<b>110 BYN</b><span>9 порций и 3 сладости</span></div><div>Еда на неделю<b>250 BYN</b><span>21 порция, по вкусам</span></div><div>Мини‑сет моти<b>24 BYN</b><span>2 штуки, самовывоз</span></div></div>
 </div>
-<p class="intro">126 позиций с ценами, у каждой коротко, что это такое. Без белого сахара, лактозы и глютена, классический вариант с сахаром, обычным молоком или пшеничной мукой - по запросу. Не нашли нужное - напишите, возможности шире каталога, цена называется до оплаты.</p>
-<p class="intro">Минимальный заказ - 40 BYN, первый мини‑сет моти и хлеб от двух буханок можно без минимума. Мелкие позиции добавляются к заказу от 40 BYN или собираются в набор. Предоплата: меньше 50 BYN полностью, от 50 до 150 BYN половина, свыше 150 BYN продукты или материалы полностью и половина работы. Отмена до закупки и начала работы - полный возврат. Самовывоз на ул. Веры Хоружей, у Комаровки, точный адрес при заказе. Свинину и свиной желатин не используем никогда.</p>
+<p class="intro">126 позиций с ценами, у каждой коротко, что это такое.</p><p class="intro"><b>Без белого сахара, лактозы и глютена, классический вариант с сахаром, обычным молоком или пшеничной мукой - по запросу.</b></p><p class="intro">Не нашли нужное - напишите, возможности шире каталога, цена называется до оплаты.</p>
+<p class="intro"><b>Минимальный заказ - 40 BYN.</b> первый мини‑сет моти и хлеб от двух буханок можно без минимума. Мелкие позиции добавляются к заказу от 40 BYN или собираются в набор.</p><p class="intro"><b>Предоплата:</b> меньше 50 BYN полностью, от 50 до 150 BYN половина, свыше 150 BYN продукты или материалы полностью и половина работы.</p><p class="intro"><b>Отмена до закупки и начала работы - полный возврат.</p><p class="intro"><b>Самовывоз</b> на ул. Веры Хоружей, у Комаровки, точный адрес при заказе.</p><p class="intro"><b>Свинину и свиной желатин не используем никогда.</b></p>
 <input class="search" id="q" type="search" placeholder="Найти: моти, хлеб, кимоно..." aria-label="Поиск по каталогу">
 <p class="search-count" id="searchCount" aria-live="polite"></p>
 <div class="search-empty" id="searchEmpty">Ничего не нашлось. Напишите Yumeko, возможности шире каталога. <a href="https://t.me/WithloveHabiba">Telegram @WithloveHabiba</a></div>
