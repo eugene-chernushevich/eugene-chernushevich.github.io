@@ -117,7 +117,26 @@ main{padding-bottom:150px}
  .item h3{font-size:15.5px}
  section{padding-top:44px}
 }
-.cover p,.cover .motto{text-align:center}footer p a{display:inline-block;padding:10px 2px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html", "name": "Каталог Yujin & Yumeko", "url": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html", "inLanguage": "ru", "description": "126 позиций с ценами: рационы и еда на неделю, моти XXL, бенто торты, хлеб, горячая кухня, пошив кимоно. Без белого сахара, лактозы и глютена. Минск, у Комаровки, минимальный заказ 40 BYN.", "isPartOf": {"@id": "https://eugene-chernushevich.github.io/yujin-yumeko/#house"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Yujin & Yumeko", "item": "https://eugene-chernushevich.github.io/yujin-yumeko/"}, {"@type": "ListItem", "position": 2, "name": "Каталог и цены", "item": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html"}]}]}</script></head><body><main>
+.cover p,.cover .motto{text-align:center}footer p a{display:inline-block;padding:10px 2px}
+/* premium pass 2026-12-23 */
+img{max-width:100%}
+summary{white-space:normal;text-wrap:balance}
+h1,h2,h3{text-wrap:balance}
+.heroes div{display:flex;flex-direction:column;align-items:center}
+.heroes b{white-space:normal}
+.heroes span{margin-top:auto}
+.item{align-items:start}
+.item h3{line-height:1.35}
+.sticky{transition:transform .25s ease,opacity .25s ease}
+.sticky.hidden{transform:translate(-50%,110px);opacity:0;pointer-events:none}
+main{padding-bottom:110px}
+@media(max-width:699px){
+ .heroes{gap:8px}
+ .heroes div{padding:12px 6px;font-size:12.5px;min-height:104px}
+ .item{gap:12px;padding:14px 0}
+}
+@media(prefers-reduced-motion:reduce){.sticky{transition:none}}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html", "name": "Каталог Yujin & Yumeko", "url": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html", "inLanguage": "ru", "description": "126 позиций с ценами: рационы и еда на неделю, моти XXL, бенто торты, хлеб, горячая кухня, пошив кимоно. Без белого сахара, лактозы и глютена. Минск, у Комаровки, минимальный заказ 40 BYN.", "isPartOf": {"@id": "https://eugene-chernushevich.github.io/yujin-yumeko/#house"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Yujin & Yumeko", "item": "https://eugene-chernushevich.github.io/yujin-yumeko/"}, {"@type": "ListItem", "position": 2, "name": "Каталог и цены", "item": "https://eugene-chernushevich.github.io/yujin-yumeko/catalog.html"}]}]}</script></head><body><main>
 <div class="cover">
 <div class="frame"><img src="assets/book-winter-house-opt.svg" alt="Японский дом зимой вечером, свет в окнах" fetchpriority="high" decoding="async" width="800" height="1000"></div>
 <div class="kicker">Японский дом · Минск, у Комаровки</div>
@@ -154,9 +173,9 @@ q.addEventListener('input',function(){
 });
 (function(){var bar=null,last=window.scrollY;function find(){bar=document.querySelector('.sticky');}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',find);else find();
 window.addEventListener('scroll',function(){if(!bar)find();if(!bar)return;var y=window.scrollY;
-if(y>320&&y>last+8){bar.classList.add('hidden');bar.setAttribute('inert','');}else if(y<last-8||y<320){bar.classList.remove('hidden');bar.removeAttribute('inert');}
+if(y<640||y>last+8){bar.classList.add('hidden');bar.setAttribute('inert','');}else if(y<last-8){bar.classList.remove('hidden');bar.removeAttribute('inert');}
 last=y;},{passive:true});})();
-</script><nav class="sticky" aria-label="Быстрый переход"><a class="mid" href="https://t.me/WithloveHabiba">Написать Yumeko</a></nav>
+</script><nav class="sticky hidden" inert aria-label="Быстрый переход"><a class="mid" href="https://t.me/WithloveHabiba">Написать Yumeko</a></nav>
 <script>
 (function(){
  var box=document.createElement('figure');box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');

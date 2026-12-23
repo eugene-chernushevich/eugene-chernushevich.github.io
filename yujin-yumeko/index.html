@@ -487,7 +487,44 @@ h1,h2,h3{text-wrap:balance}
  .hero .btn{padding:12px}
  .hero-first{font-size:14.5px;margin-top:12px}
 }
-.hero-order{text-align:center;margin:14px 0 0;font-size:16.5px;color:#f6ecd2;text-shadow:0 1px 10px rgba(0,0,0,.75)}.hero-order a{padding:12px 2px;color:#f6ecd2;text-underline-offset:3px}</style></head><body><a class="skip" href="#main">К содержанию</a>
+.hero-order{text-align:center;margin:14px 0 0;font-size:16.5px;color:#f6ecd2;text-shadow:0 1px 10px rgba(0,0,0,.75)}.hero-order a{padding:12px 2px;color:#f6ecd2;text-underline-offset:3px}
+/* premium pass 2026-12-23: even rhythm, no overlaps, readable hero */
+img{max-width:100%}
+summary{white-space:normal;text-wrap:balance}
+h1,h2,h3{text-wrap:balance}
+.hero .veil{background:linear-gradient(180deg,rgba(13,21,46,.78),rgba(13,21,46,.30) 34%,rgba(13,21,46,.08) 52%,rgba(13,21,46,.82))}
+.btn.ghost{background:rgba(13,21,46,.86)}
+.hero-first{background:rgba(13,21,46,.72);border:1px solid rgba(227,195,122,.45);border-radius:16px;padding:12px 14px}
+.hero-order{background:rgba(13,21,46,.55);border-radius:12px;padding:4px 10px}
+section:before,.dark:before{opacity:.15}
+.rgrid{align-items:stretch}
+.reviews blockquote{display:flex;flex-direction:column;height:100%}
+.reviews small{margin-top:auto;padding-top:16px}
+.faq{gap:10px}
+.faq details{padding:4px 18px}
+.faq summary{padding:14px 0;font-size:16.5px}
+.work figcaption{min-height:3.1em;display:flex;align-items:center}
+.card p{font-size:15px}
+.sticky{left:10px;right:10px;transform:none;width:auto;bottom:calc(10px + env(safe-area-inset-bottom));border:1px solid rgba(227,195,122,.65);border-radius:18px;overflow:hidden;box-shadow:0 16px 38px rgba(13,21,46,.45);transition:transform .25s ease,opacity .25s ease}
+.sticky.hidden{transform:translateY(110px);opacity:0;pointer-events:none}
+.sticky a{font-size:14.5px;min-height:52px;padding:12px 4px}
+.book{padding-bottom:96px}
+@media(max-width:699px){
+ section:before,.dark:before{width:118px;height:86px;top:2px;right:0;opacity:.13}
+ .hero img.bg{height:min(94svh,760px);min-height:600px}
+ .kicker{margin-top:34px}
+ .lead{font-size:19px;line-height:1.5}
+ .opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+ .opt{width:100%;min-height:50px}
+ section{padding:46px 18px 8px}
+ .sub{margin-bottom:22px}
+}
+@media(max-width:380px){
+ .sticky a{font-size:13.5px}
+ .hero .in{padding:16px 18px 20px}
+}
+@media(prefers-reduced-motion:reduce){.sticky{transition:none}}
+</style></head><body><a class="skip" href="#main">К содержанию</a>
 <main class="book" id="main">
 <header class="hero">
 <img class="bg" id="coverImg" alt="" fetchpriority="high" decoding="async" width="800" height="1000"><noscript><img class="bg" src="assets/book-winter-house-opt.svg" alt="" decoding="async" width="800" height="1000"></noscript><script>document.getElementById("coverImg").src="assets/book-"+(window.__season||"winter")+"-house-opt.svg";</script>
@@ -575,7 +612,7 @@ h1,h2,h3{text-wrap:balance}
 <div class="num"><img src="assets/logo-fan-uchiwa.svg" alt="" decoding="async" width="224" height="224">Глава пятая</div>
 <h2>Сделано под заказ</h2>
 <p class="sub">Каждая вещь здесь сделана руками дома под конкретного человека. Ничего готового и ничего чужого.</p>
-<div class="works"><figure class="work wide"><img src="assets/real-cookies-600.webp" alt="Печенье к чаю, тарелка домашнего печенья с кунжутом" loading="lazy" decoding="async" width="600" height="400"><figcaption>Печенье к чаю</figcaption></figure><figure class="work "><img src="assets/tile-mango-600.webp" alt="Моти с манго, два больших моти с сочной начинкой сверху" loading="lazy" decoding="async" width="600" height="400"><figcaption>Моти с манго</figcaption></figure><figure class="work "><img src="assets/island-art-cake-opt.svg" alt="Арт-торт Остров с зеленой крошкой и желе" loading="lazy" decoding="async"><figcaption>Арт‑торт «Остров»</figcaption></figure><figure class="work "><img src="assets/real-haori-jacquard.svg" alt="Хаори из жаккарда с драконами и пагодами" loading="lazy" decoding="async" width="600" height="800"><figcaption>Хаори с драконами</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="assets/yukata-full.webp" alt="Юката с синим узором и поясом оби, сшита по меркам" loading="lazy" decoding="async" width="632" height="1470"><figcaption>Юката по меркам</figcaption></figure><figure class="work "><img src="assets/real-mochi-plate-600.webp" alt="Тарелка моти разных вкусов" loading="lazy" decoding="async" width="600" height="576"><figcaption>Моти разных вкусов</figcaption></figure><figure class="work "><img src="assets/ny-yokan-600.webp" alt="Ёкан, японская сладость к чаю, на тарелке" loading="lazy" decoding="async" width="600" height="400"><figcaption>Ёкан к чаю</figcaption></figure><figure class="work "><img src="assets/mochi-cake-raspberry-800.svg" alt="Моти-торт с малиной: шоколадный купол под мягким тестом моти, сверху малина" loading="lazy" decoding="async" width="700" height="525"><figcaption>Моти‑торт, 120&nbsp;BYN/кг</figcaption></figure><figure class="work "><img src="assets/real-dango-gift-600.webp" alt="Данго на шпажках для подарочного набора" loading="lazy" decoding="async" width="600" height="400"><figcaption>Данго для подарка</figcaption></figure></div>
+<div class="works"><figure class="work wide"><img src="assets/real-cookies-600.webp" alt="Печенье к чаю, тарелка домашнего печенья с кунжутом" loading="lazy" decoding="async" width="600" height="400"><figcaption>Печенье к чаю</figcaption></figure><figure class="work "><img src="assets/tile-mango-600.webp" alt="Моти с манго, два больших моти с сочной начинкой сверху" loading="lazy" decoding="async" width="600" height="400"><figcaption>Моти с манго</figcaption></figure><figure class="work "><img src="assets/real-jelly-cake-600.webp" alt="Фруктовый заливной торт с ягодами" loading="lazy" decoding="async" width="600" height="400"><figcaption>Фруктовый заливной торт</figcaption></figure><figure class="work "><img src="assets/real-haori-jacquard.svg" alt="Хаори из жаккарда с драконами и пагодами" loading="lazy" decoding="async" width="600" height="800"><figcaption>Хаори с драконами</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="assets/yukata-full.webp" alt="Юката с синим узором и поясом оби, сшита по меркам" loading="lazy" decoding="async" width="632" height="1470"><figcaption>Юката по меркам</figcaption></figure><figure class="work "><img src="assets/real-mochi-plate-600.webp" alt="Тарелка моти разных вкусов" loading="lazy" decoding="async" width="600" height="576"><figcaption>Моти разных вкусов</figcaption></figure><figure class="work "><img src="assets/ny-yokan-600.webp" alt="Ёкан, японская сладость к чаю, на тарелке" loading="lazy" decoding="async" width="600" height="400"><figcaption>Ёкан к чаю</figcaption></figure><figure class="work "><img src="assets/mochi-cake-raspberry-800.svg" alt="Моти-торт с малиной: шоколадный купол под мягким тестом моти, сверху малина" loading="lazy" decoding="async" width="700" height="525"><figcaption>Моти‑торт, 120&nbsp;BYN/кг</figcaption></figure><figure class="work "><img src="assets/real-dango-gift-600.webp" alt="Данго на шпажках для подарочного набора" loading="lazy" decoding="async" width="600" height="400"><figcaption>Данго для подарка</figcaption></figure></div>
 <p class="calm">На фотографиях настоящие работы дома. Вашу мы сделаем под ваш вкус, дату и мерки, поэтому она будет немного другой и только вашей.</p>
 </section>
 
@@ -638,7 +675,7 @@ h1,h2,h3{text-wrap:balance}
 <p>Заказ принимает Yumeko.<br>Канал дома <a href="https://t.me/YUJIN_YUMEKO">@YUJIN_YUMEKO</a><br>Что готовится сейчас и сезонные наборы первыми.<br>Instagram <a href="https://www.instagram.com/yujin.yumeko/">@yujin.yumeko</a></p><div class="contacts"><a href="https://t.me/WithloveHabiba">Telegram @WithloveHabiba</a><a href="https://wa.me/375445732529">WhatsApp</a><a href="viber://chat?number=%2B375445732529">Viber</a><a href="tel:+375445732529">+375 44 573‑25‑29</a></div>
 </footer>
 </main>
-<nav class="sticky" aria-label="Быстрый переход"><a href="#shelves">Меню</a><a class="mid" href="https://t.me/WithloveHabiba">Написать Yumeko</a><a href="#order">Как заказать</a></nav>
+<nav class="sticky hidden" inert aria-label="Быстрый переход"><a href="#shelves">Меню</a><a class="mid" href="https://t.me/WithloveHabiba">Написать Yumeko</a><a href="#order">Как заказать</a></nav>
 <div class="sheet-back" id="sheetBack"><div class="sheet" role="dialog" aria-modal="true" aria-label="Сообщение для Yumeko готово">
 <h3>Сообщение для Yumeko готово</h3>
 <p>Telegram не подставляет текст сам, поэтому скопируйте его и вставьте в чат. Так Yumeko сразу увидит, что вы хотите.</p>
@@ -793,5 +830,12 @@ applySeason(initial(),false);
  box.addEventListener('click',function(e){if(e.target===box)close();});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
+</script>
+<script>
+(function(){var bar=document.querySelector('.sticky');if(!bar)return;var last=window.scrollY;
+window.addEventListener('scroll',function(){var y=window.scrollY;
+if(y<640||y>last+8){bar.classList.add('hidden');bar.setAttribute('inert','');}
+else if(y<last-8){bar.classList.remove('hidden');bar.removeAttribute('inert');}
+last=y;},{passive:true});})();
 </script>
 </body></html>

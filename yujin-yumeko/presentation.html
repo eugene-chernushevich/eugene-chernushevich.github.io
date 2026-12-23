@@ -131,6 +131,25 @@ h1,h2,h3{text-wrap:balance}
 @media(max-width:699px){
  .screen{padding-top:44px;padding-bottom:44px}
 }
+
+/* premium pass 2026-12-23 */
+img{max-width:100%}
+summary{white-space:normal;text-wrap:balance}
+h1,h2,h3{text-wrap:balance}
+.hero h3{white-space:normal}
+.sticky{transition:transform .25s ease,opacity .25s ease}
+.sticky.hidden{transform:translate(-50%,110px);opacity:0;pointer-events:none}
+footer{padding-bottom:130px}
+@media(max-width:699px){
+ .cover .art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+ .cover{padding-top:18px}
+ .screen{padding-top:40px;padding-bottom:40px}
+}
+@media print{
+ .sticky{display:none!important}
+ section,.screen,.cover{break-inside:avoid}
+}
+@media(prefers-reduced-motion:reduce){.sticky{transition:none}}
 </style>
 </head>
 <body>
@@ -285,7 +304,7 @@ h1,h2,h3{text-wrap:balance}
 </footer>
 </main>
 
-<nav class="sticky" aria-label="Быстрый переход"><a href="https://t.me/WithloveHabiba">Написать Yumeko</a></nav>
+<nav class="sticky hidden" inert aria-label="Быстрый переход"><a href="https://t.me/WithloveHabiba">Написать Yumeko</a></nav>
 <script>
 (function(){
  var box=document.createElement('figure');box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
@@ -308,7 +327,7 @@ h1,h2,h3{text-wrap:balance}
 <script>
 (function(){var bar=document.querySelector('.sticky');if(!bar)return;var last=window.scrollY;
 window.addEventListener('scroll',function(){var y=window.scrollY;
-if(y>320&&y>last+8){bar.classList.add('hidden');bar.setAttribute('inert','');}else if(y<last-8||y<320){bar.classList.remove('hidden');bar.removeAttribute('inert');}
+if(y<640||y>last+8){bar.classList.add('hidden');bar.setAttribute('inert','');}else if(y<last-8){bar.classList.remove('hidden');bar.removeAttribute('inert');}
 last=y;},{passive:true});})();
 </script>
 </body>

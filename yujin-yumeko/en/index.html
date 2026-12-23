@@ -487,6 +487,43 @@ h1,h2,h3{text-wrap:balance}
  .hero .btn{padding:12px}
  .hero-first{font-size:14.5px;margin-top:12px}
 }
+
+/* premium pass 2026-12-23: even rhythm, no overlaps, readable hero */
+img{max-width:100%}
+summary{white-space:normal;text-wrap:balance}
+h1,h2,h3{text-wrap:balance}
+.hero .veil{background:linear-gradient(180deg,rgba(13,21,46,.78),rgba(13,21,46,.30) 34%,rgba(13,21,46,.08) 52%,rgba(13,21,46,.82))}
+.btn.ghost{background:rgba(13,21,46,.86)}
+.hero-first{background:rgba(13,21,46,.72);border:1px solid rgba(227,195,122,.45);border-radius:16px;padding:12px 14px}
+.hero-order{background:rgba(13,21,46,.55);border-radius:12px;padding:4px 10px}
+section:before,.dark:before{opacity:.15}
+.rgrid{align-items:stretch}
+.reviews blockquote{display:flex;flex-direction:column;height:100%}
+.reviews small{margin-top:auto;padding-top:16px}
+.faq{gap:10px}
+.faq details{padding:4px 18px}
+.faq summary{padding:14px 0;font-size:16.5px}
+.work figcaption{min-height:3.1em;display:flex;align-items:center}
+.card p{font-size:15px}
+.sticky{left:10px;right:10px;transform:none;width:auto;bottom:calc(10px + env(safe-area-inset-bottom));border:1px solid rgba(227,195,122,.65);border-radius:18px;overflow:hidden;box-shadow:0 16px 38px rgba(13,21,46,.45);transition:transform .25s ease,opacity .25s ease}
+.sticky.hidden{transform:translateY(110px);opacity:0;pointer-events:none}
+.sticky a{font-size:14.5px;min-height:52px;padding:12px 4px}
+.book{padding-bottom:96px}
+@media(max-width:699px){
+ section:before,.dark:before{width:118px;height:86px;top:2px;right:0;opacity:.13}
+ .hero img.bg{height:min(94svh,760px);min-height:600px}
+ .kicker{margin-top:34px}
+ .lead{font-size:19px;line-height:1.5}
+ .opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+ .opt{width:100%;min-height:50px}
+ section{padding:46px 18px 8px}
+ .sub{margin-bottom:22px}
+}
+@media(max-width:380px){
+ .sticky a{font-size:13.5px}
+ .hero .in{padding:16px 18px 20px}
+}
+@media(prefers-reduced-motion:reduce){.sticky{transition:none}}
 </style></head><body><a class="skip" href="#main">Skip to content</a>
 <main class="book" id="main">
 <header class="hero">
@@ -575,7 +612,7 @@ h1,h2,h3{text-wrap:balance}
 <div class="num"><img src="../assets/logo-fan-uchiwa.svg" alt="" decoding="async" width="224" height="224">Chapter five</div>
 <h2>Made to order</h2>
 <p class="sub">Every piece here was made by the hands of the house for one particular person. Nothing ready‑made, nothing borrowed.</p>
-<div class="works"><figure class="work wide"><img src="../assets/real-cookies-600.webp" alt="Cookies for tea, a plate of home sesame cookies" loading="lazy" decoding="async" width="600" height="400"><figcaption>Cookies for tea</figcaption></figure><figure class="work "><img src="../assets/tile-mango-600.webp" alt="Mango mochi, two large mochi with juicy topping" loading="lazy" decoding="async" width="600" height="400"><figcaption>Mango mochi</figcaption></figure><figure class="work "><img src="../assets/island-art-cake-opt.svg" alt="Island art cake with green crumb and jelly" loading="lazy" decoding="async"><figcaption>Island art cake</figcaption></figure><figure class="work "><img src="../assets/real-haori-jacquard.svg" alt="Haori in jacquard with dragons and pagodas" loading="lazy" decoding="async" width="600" height="800"><figcaption>Haori with dragons</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="../assets/yukata-full.webp" alt="Yukata with a blue pattern and obi belt, sewn to measure" loading="lazy" decoding="async" width="632" height="1470"><figcaption>Yukata to measure</figcaption></figure><figure class="work "><img src="../assets/real-mochi-plate-600.webp" alt="A plate of mochi in different flavours" loading="lazy" decoding="async" width="600" height="576"><figcaption>Mochi, many flavours</figcaption></figure><figure class="work "><img src="../assets/ny-yokan-600.webp" alt="Yokan, a Japanese sweet for tea, on a plate" loading="lazy" decoding="async" width="600" height="400"><figcaption>Yokan for tea</figcaption></figure><figure class="work "><img src="../assets/mochi-cake-raspberry-800.svg" alt="Raspberry mochi cake: a chocolate dome under soft mochi dough, raspberries on top" loading="lazy" decoding="async" width="700" height="525"><figcaption>Mochi cake, 120 BYN/kg</figcaption></figure><figure class="work "><img src="../assets/real-dango-gift-600.webp" alt="Dango on skewers for a gift set" loading="lazy" decoding="async" width="600" height="400"><figcaption>Dango for a gift</figcaption></figure></div>
+<div class="works"><figure class="work wide"><img src="../assets/real-cookies-600.webp" alt="Cookies for tea, a plate of home sesame cookies" loading="lazy" decoding="async" width="600" height="400"><figcaption>Cookies for tea</figcaption></figure><figure class="work "><img src="../assets/tile-mango-600.webp" alt="Mango mochi, two large mochi with juicy topping" loading="lazy" decoding="async" width="600" height="400"><figcaption>Mango mochi</figcaption></figure><figure class="work "><img src="../assets/real-jelly-cake-600.webp" alt="Fruit jelly cake with berries" loading="lazy" decoding="async" width="600" height="400"><figcaption>Fruit jelly cake</figcaption></figure><figure class="work "><img src="../assets/real-haori-jacquard.svg" alt="Haori in jacquard with dragons and pagodas" loading="lazy" decoding="async" width="600" height="800"><figcaption>Haori with dragons</figcaption></figure><figure class="work "><img style="object-position:center 16%" src="../assets/yukata-full.webp" alt="Yukata with a blue pattern and obi belt, sewn to measure" loading="lazy" decoding="async" width="632" height="1470"><figcaption>Yukata to measure</figcaption></figure><figure class="work "><img src="../assets/real-mochi-plate-600.webp" alt="A plate of mochi in different flavours" loading="lazy" decoding="async" width="600" height="576"><figcaption>Mochi, many flavours</figcaption></figure><figure class="work "><img src="../assets/ny-yokan-600.webp" alt="Yokan, a Japanese sweet for tea, on a plate" loading="lazy" decoding="async" width="600" height="400"><figcaption>Yokan for tea</figcaption></figure><figure class="work "><img src="../assets/mochi-cake-raspberry-800.svg" alt="Raspberry mochi cake: a chocolate dome under soft mochi dough, raspberries on top" loading="lazy" decoding="async" width="700" height="525"><figcaption>Mochi cake, 120 BYN/kg</figcaption></figure><figure class="work "><img src="../assets/real-dango-gift-600.webp" alt="Dango on skewers for a gift set" loading="lazy" decoding="async" width="600" height="400"><figcaption>Dango for a gift</figcaption></figure></div>
 <p class="calm">The photographs show real works of the house. Yours will be made for your taste, date and measurements, so it will be a little different and only yours.</p>
 </section>
 
@@ -630,7 +667,7 @@ h1,h2,h3{text-wrap:balance}
 <p>Yumeko takes orders.<br>House channel <a href="https://t.me/YUJIN_YUMEKO">@YUJIN_YUMEKO</a><br>What is cooking now and seasonal sets first.<br>Instagram <a href="https://www.instagram.com/yujin.yumeko/">@yujin.yumeko</a></p><div class="contacts"><a href="https://t.me/WithloveHabiba">Telegram @WithloveHabiba</a><a href="https://wa.me/375445732529">WhatsApp</a><a href="viber://chat?number=%2B375445732529">Viber</a><a href="tel:+375445732529">+375 44 573‑25‑29</a></div>
 </footer>
 </main>
-<nav class="sticky" aria-label="Quick links"><a href="#shelves">Menu</a><a class="mid" href="https://t.me/WithloveHabiba">Message Yumeko</a><a href="#order">How to order</a></nav>
+<nav class="sticky hidden" inert aria-label="Quick links"><a href="#shelves">Menu</a><a class="mid" href="https://t.me/WithloveHabiba">Message Yumeko</a><a href="#order">How to order</a></nav>
 <div class="sheet-back" id="sheetBack"><div class="sheet" role="dialog" aria-modal="true" aria-label="Your message to Yumeko is ready">
 <h3>Your message to Yumeko is ready</h3>
 <p>Telegram does not insert the text itself, so copy it and paste it into the chat. That way Yumeko sees at once what you would like.</p>
@@ -785,5 +822,12 @@ applySeason(initial(),false);
  box.addEventListener('click',function(e){if(e.target===box)close();});
  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
 })();
+</script>
+<script>
+(function(){var bar=document.querySelector('.sticky');if(!bar)return;var last=window.scrollY;
+window.addEventListener('scroll',function(){var y=window.scrollY;
+if(y<640||y>last+8){bar.classList.add('hidden');bar.setAttribute('inert','');}
+else if(y<last-8){bar.classList.remove('hidden');bar.removeAttribute('inert');}
+last=y;},{passive:true});})();
 </script>
 </body></html>
