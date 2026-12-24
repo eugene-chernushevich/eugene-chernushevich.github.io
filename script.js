@@ -69,6 +69,8 @@
           window.setTimeout(function () {
             copyBtn.textContent = "Copy Email";
           }, 2000);
+        }).catch(function () {
+          window.location.href = "mailto:" + email;
         });
       } else {
         window.location.href = "mailto:" + email;
