@@ -120,6 +120,7 @@ h1 {
 .btn-primary:hover { background: var(--accent-dark); }
 .btn-secondary:hover, .btn-ghost:hover { border-color: var(--accent); color: var(--accent-dark); }
 .hero-sub { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.6; max-width: 62ch; }
+.hero-sub + .hero-sub { margin-top: 12px; }
 
 /* Snapshot card */
 .hero-dossier {
@@ -140,10 +141,10 @@ h1 {
 }
 .metric-item dd { margin: 0; font-size: 15.5px; line-height: 1.45; color: var(--muted); }
 .metric-item dd strong { color: var(--ink); font-size: 17px; }
-.dossier-foot {
-  margin-top: 6px; padding-top: 14px; border-top: 1px solid var(--border);
-  font-size: 14.5px; line-height: 1.5; color: var(--accent-dark); font-weight: 600;
-}
+.dossier-foot { margin-top: 6px; padding-top: 14px; border-top: 1px solid var(--border); }
+.availability-status { margin: 0 0 8px; font-size: 14.5px; line-height: 1.5; font-weight: 700; color: var(--accent-dark); }
+.target-roles-note { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+.target-roles-note strong { color: var(--ink); }
 
 /* Gap strip */
 .gap-section { padding: 8px 0 44px; }
