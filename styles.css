@@ -1,5 +1,4 @@
-/* Calm prototype, 2026-12-25. One sans, one accent, predictable cards.
-   Content identical to the live page, presentation only. */
+/* Eugene Chernushevich portfolio. One sans, one accent, predictable cards. */
 
 :root {
   --bg: #f7f8f7;
@@ -45,7 +44,7 @@ a:focus-visible, button:focus-visible {
 /* Header */
 .site-header {
   position: sticky; top: 0; z-index: 40;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.98);
   border-bottom: 1px solid var(--border);
 }
 .header-inner {
@@ -194,14 +193,13 @@ h1 {
   font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted);
 }
 .case-tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 14px; }
-.case-tags span {
+.case-tags > span {
   background: var(--tint); border-radius: 999px;
   padding: 5px 11px; font-size: 12.5px; font-weight: 600; color: var(--accent-dark);
 }
 .case-link { font-weight: 700; font-size: 15px; text-decoration: none; }
 .case-link:hover { text-decoration: underline; }
 .case-links-pair { display: flex; flex-wrap: wrap; gap: 8px 20px; }
-.case-card.is-hidden { display: none; }
 .portfolio-footnote { margin: 22px 0 0; color: var(--muted); font-size: 15.5px; line-height: 1.6; max-width: 78ch; }
 
 /* Playbook: numbered, all visible */
@@ -220,7 +218,9 @@ h1 {
   color: var(--accent); flex: none;
 }
 .acc-title { font-size: 17px; font-weight: 700; line-height: 1.35; }
-.acc-icon { display: none; }
+.acc-icon { margin-left: auto; flex: none; font-size: 20px; font-weight: 400; line-height: 1; color: var(--accent); }
+.acc-icon::before { content: "\2212"; }
+.acc-trigger[aria-expanded="false"] .acc-icon::before { content: "+"; }
 .acc-panel { margin: 8px 0 0 40px; }
 .acc-panel p { margin: 0; color: var(--muted); font-size: 15.5px; line-height: 1.58; max-width: 72ch; }
 
@@ -268,7 +268,7 @@ h1 {
   font-family: "IBM Plex Mono", monospace; font-size: 12px;
   letter-spacing: 0.08em; text-transform: uppercase; color: #9fb3c0;
 }
-#email-text { color: #fff; font-weight: 700; font-size: 16.5px; text-decoration: none; word-break: break-all; }
+#email-text { color: #fff; font-weight: 700; font-size: clamp(15px, 4.4vw, 16.5px); text-decoration: none; overflow-wrap: anywhere; }
 .btn-copy { min-height: 42px; padding: 8px 14px; font-size: 14px; margin-left: auto; }
 .direct-contact { display: flex; flex-wrap: wrap; gap: 8px; font-size: 16.5px; margin-bottom: 20px; }
 .direct-contact a { color: #fff; font-weight: 700; text-decoration: none; }
@@ -349,3 +349,50 @@ p, .hero-lead, .hero-sub, .experience-row p, .gap-box span { text-wrap: pretty; 
 @media (max-width: 420px) {
   .eyebrow { font-size: 11px; letter-spacing: 0.05em; }
 }
+
+/* Final QA pass, 2026-12-25: line wraps, tap targets, contact layout */
+:root { color-scheme: light; }
+body { hyphens: none; }
+.keep { white-space: nowrap; }
+.hero-role { display: block; margin: 3px 0; }
+.availability-status > span { display: block; }
+.availability-status > span + span { margin-top: 2px; }
+.gap-box span { text-wrap: wrap; }
+h4, .acc-title, .case-meta, .track-kicker, .proof-source { text-wrap: balance; }
+li, dd, .track-meta, .stack-col p, .credentials-col p, .contact-lead, .contact-note { text-wrap: pretty; }
+.brand-mark { padding: 6px 0; }
+.site-nav a { padding-top: 10px; padding-bottom: 10px; }
+.site-nav .nav-cta { padding-top: 10px; padding-bottom: 10px; }
+.case-link { display: inline-block; padding: 7px 0; }
+.footer-links a { display: inline-block; padding: 8px 0; }
+.acc-trigger { min-height: 44px; align-items: center; }
+::selection { background: #cde8e2; }
+@media (min-width: 900px) and (max-width: 1100px) {
+  h1 { font-size: 38px; }
+}
+@media (max-width: 899px) {
+  .site-nav a { padding-top: 13px; padding-bottom: 13px; }
+  .email-box { flex-direction: column; align-items: stretch; }
+  .btn-copy { margin-left: 0; width: 100%; min-height: 46px; }
+  .direct-contact { flex-direction: column; gap: 12px; }
+  .direct-contact a { padding: 4px 0; }
+  .contact-sep { display: none; }
+}
+@media (max-width: 380px) {
+  .brand-name { font-size: 14.5px; }
+  .brand-initials { width: 32px; height: 32px; }
+  .container { padding: 0 16px; }
+}
+@media print {
+  .site-header, .hero-actions, .contact-links, .btn-copy, .footer-links { display: none !important; }
+  body { background: #fff; font-size: 12pt; }
+  .section { padding: 24px 0; }
+  .track-card, .case-card, .proof-card, .acc-item { break-inside: avoid; }
+  .acc-panel[hidden] { display: block !important; }
+  .section-contact { background: #fff; color: #000; }
+  .section-contact h2, .contact-lead, .contact-note, #email-text, .direct-contact a { color: #000; }
+  a { color: #000; text-decoration: none; }
+}
+
+.case-tags > span { white-space: nowrap; flex: none; }
+.btn { white-space: nowrap; }

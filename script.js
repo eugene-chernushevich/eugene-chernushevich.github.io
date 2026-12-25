@@ -6,41 +6,29 @@
   var navMenu = document.getElementById("primary-nav");
 
   if (navToggle && navMenu) {
+    function setNav(open) {
+      navToggle.setAttribute("aria-expanded", String(open));
+      navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+      navMenu.classList.toggle("is-open", open);
+    }
+
     navToggle.addEventListener("click", function () {
-      var expanded = navToggle.getAttribute("aria-expanded") === "true";
-      navToggle.setAttribute("aria-expanded", String(!expanded));
-      navMenu.classList.toggle("is-open", !expanded);
+      setNav(navToggle.getAttribute("aria-expanded") !== "true");
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && navMenu.classList.contains("is-open")) {
+        setNav(false);
+        navToggle.focus();
+      }
     });
 
     navMenu.querySelectorAll("a").forEach(function (link) {
       link.addEventListener("click", function () {
-        navToggle.setAttribute("aria-expanded", "false");
-        navMenu.classList.remove("is-open");
+        setNav(false);
       });
     });
   }
-
-  // Case study category filter
-  var filterButtons = document.querySelectorAll(".filter-btn");
-  var caseCards = document.querySelectorAll(".case-card");
-
-  filterButtons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      var filter = btn.getAttribute("data-filter");
-
-      filterButtons.forEach(function (b) {
-        var active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
-
-      caseCards.forEach(function (card) {
-        var category = card.getAttribute("data-category");
-        var visible = filter === "all" || category === filter;
-        card.classList.toggle("is-hidden", !visible);
-      });
-    });
-  });
 
   // 7-Rule Delivery Playbook accordion
   var accTriggers = document.querySelectorAll(".acc-trigger");
