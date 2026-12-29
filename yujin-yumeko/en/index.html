@@ -675,12 +675,10 @@ footer{margin-bottom:16px}
 <div class="quiz">
 <div class="quiz-head"><div class="quiz-brand">Yujin &amp; Yumeko</div><div class="quiz-season"><span id="quizSeasonKanji">冬</span><span id="quizSeasonName" style="font-size:19px">winter</span></div></div>
 <div id="quizQuestions"></div>
-<h3 id="guestTitle" style="color:var(--season);font-size:23px;margin-top:26px">Three winter guests</h3>
-<p class="sub" style="margin:8px 0 0">This is a small game. Answer the questions and we will show which taste is closer to you. Then Yumeko will help you choose your order.</p>
-<div class="guests" id="quizGuests"></div>
+<h3 id="resultTitle" style="color:var(--season);font-size:23px;margin-top:26px">A clear first step</h3><div id="quizResult" class="quiz-note" style="font-size:17px"></div>
 <p class="quiz-note" id="quizNeed"></p>
-<div class="quiz-actions"><button type="button" class="quiz-stop" id="quizStop">Stop here - that is enough</button><a class="quiz-send" id="quizSend" href="https://t.me/WithloveHabiba">Send my answers to Yumeko</a></div>
-<p class="quiz-note" id="quizSmell"></p>
+<div class="quiz-actions"><button type="button" class="quiz-stop" id="quizStop">Show my first step</button><a class="quiz-send" id="quizSend" href="https://t.me/WithloveHabiba">Send my answers to Yumeko</a></div>
+
 <p class="quiz-note">Your answers are not stored on this site. You send the ready message to Yumeko yourself.</p>
 </div>
 </section>
@@ -736,31 +734,21 @@ footer{margin-bottom:16px}
 
 <script>
 (function(){
-var D={"base": "../assets/", "send": "Send my answers to Yumeko", "sendNeed": "Answer three questions - and your guest will appear", "steps": ["First step: a mochi XXL mini set for 24 BYN, or the Winter Tea set for 49 BYN.", "First step: a wagashi tasting set from 24 BYN, or truffles, a set of 10 for 60 BYN.", "First step: meals for 3 days for 110 BYN, or home bread from two loaves."], "stop": "Stop here - that is enough", "picked": "This sounds like you", "need": "Answer at least three questions and we will show which guest is closer to you. You can stop after the third question.", "msgHead": "Hello Yumeko. My seasonal questionnaire", "msgGuest": "I sound like: ", "questions": [{"t": "Your childhood taste?", "o": ["draniki, potato pancakes", "rice", "soup", "pancakes", "my own taste"], "free": "One line, if you like"}, {"t": "What is Japan for you?"}, {"t": "Would you try sweet potato, sweet beans, matcha and osmanthus?", "o": ["I will gladly try", "carefully", "not yet"]}, {"t": "What does at home feel like?"}, {"t": "What must you avoid?", "o": ["nothing in particular", "gluten", "lactose", "nuts", "sugar", "something else"], "free": "If something else, write it here"}, {"t": "Who lives at home with you? You may skip this", "o": ["cat", "dog", "others", "nobody"], "free": "A name, if you would like to share"}], "seasons": {"winter": {"name": "winter", "kanji": "冬", "title": "Your winter taste", "intro": "Here are six short questions. Mark what feels closer to you. Almost no writing, and there are no right answers.", "q3": ["snow and a house", "tea and quiet", "the sea", "the forest", "city lights", "things with a story"], "q5": "warm and quiet", "guestTitle": "Three winter guests", "smell": "In winter our house smells of tea and warm baking. Come as you are.", "guests": [["Guest by the window", "Likes things warm, soft and not too sweet. It matters to them not to be hurried."], ["Guest from the market", "Likes to try new things. Sweet potato, sweet beans and osmanthus would suit them."], ["Guest at home", "Likes the taste of childhood and simple home food. They talk when they themselves want to."]], "darkTitle": "Winter in the house", "dark": ["In winter we cook hearty food, bake sweets for tea and put gift sets together with a card.", "Osechi is the Japanese New Year box with food and wishes for the year. We will agree the contents with you in advance, and New Year orders are already open.", "In spring you will find light sweets and pale fabrics for yukata here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a winter room in the house: tea, a candle and a book"}, "spring": {"name": "spring", "kanji": "春", "title": "Your spring taste", "intro": "Here are six short questions. Mark what feels closer to you. Almost no writing.", "q3": ["plum and sakura", "tea and quiet", "first rain", "a garden", "the sea in the morning", "things with a story"], "q5": "bright and quiet", "guestTitle": "Three spring guests", "smell": "In spring our house smells of tea and flowers. Come as you are.", "guests": [["Guest under the plum", "Likes things tender, fresh and light. They like quiet and a calm taste without too much sweetness."], ["Guest of the first rain", "Curious but careful. They try a new taste little by little and must not be hurried."], ["Guest at home", "Likes the taste of childhood and simple home food. They talk when they themselves want to."]], "darkTitle": "Spring in the house", "dark": ["In spring we make light sweets for tea, and the plum is in blossom outside the window.", "In spring you can order light cakes and a yukata in pale fabric. Winter gift sets stay in the catalogue, their prices do not change.", "In summer you will find cold sweets and summer clothing here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a spring room in the house: a window, plum and tea"}, "summer": {"name": "summer", "kanji": "夏", "title": "Your summer taste", "intro": "Here are six short questions. Mark what feels closer to you. Almost no writing.", "q3": ["shade and water", "tea and quiet", "the sea", "a bamboo forest", "evening lights", "things with a story"], "q5": "cool and quiet", "guestTitle": "Three summer guests", "smell": "In summer our house is cool and smells of green leaves. Come as you are.", "guests": [["Guest in the shade", "Likes things light, refreshing and not too sweet. They like it cool and unhurried."], ["Guest by the water", "Likes to try new things. Matcha, sweet potato and osmanthus would suit them."], ["Guest at home", "Likes the taste of childhood and simple home food. They talk when they themselves want to."]], "darkTitle": "Summer in the house", "dark": ["In summer we make light sweets and cold tea.", "In summer you can order a yukata in pale fabric and lighter food. Winter gift sets stay in the catalogue, their prices do not change.", "In autumn you will find sweets with persimmon and warm clothing here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a summer room in the house: green leaves outside and tea"}, "autumn": {"name": "autumn", "kanji": "秋", "title": "Your autumn taste", "intro": "Here are six short questions. Mark what feels closer to you. Almost no writing.", "q3": ["maple and persimmon", "tea and quiet", "mist over water", "a garden after rain", "city lights", "things with a story"], "q5": "warm and quiet", "guestTitle": "Three autumn guests", "smell": "In autumn our house smells of tea and persimmon. Come as you are.", "guests": [["Guest by the maple", "Likes things warm and comforting. They like cosiness, light in the window and a calm conversation."], ["Guest with the harvest", "Likes to try new things. Sweet potato, sweet beans and osmanthus would suit them."], ["Guest at home", "Likes the taste of childhood and simple home food. They talk when they themselves want to."]], "darkTitle": "Autumn in the house", "dark": ["In autumn we cook hearty food and sweets with persimmon.", "In autumn you can order a gift set with a card and sweets for evening tea. The winter osechi box is already in the catalogue, prices unchanged.", "In winter you will find New Year sets and warm clothing here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of an autumn room in the house: maple outside and tea"}}, "q5rest": ["tasty food", "animals nearby", "conversation", "time alone"]};
+var D={"base": "../assets/", "send": "Send my answers to Yumeko", "sendNeed": "Answer three questions", "steps": ["First step: a mochi mini set of 2 for 24 BYN with pickup, or a sweet week for 50 BYN.", "First step: trial food for 3 days for 110 BYN, or a week for 250 BYN. We will build the menu around your taste.", "First step: a midi bento cake for 85 BYN, or a cake without fondant for your date.", "First step: a light summer yukata kimono from 400 BYN, or a haori jacket from 380 BYN for the work, fabric separate."], "stop": "Show my first step", "picked": "This sounds like you", "need": "Answer all three questions and a clear first step will appear here.", "msgHead": "Hello Yumeko. Please help me choose an order", "msgGuest": "First step from the website: ", "questions": [{"t": "Who is it for?", "o": ["for myself", "as a gift", "for my family"]}, {"t": "What sounds closest?", "o": ["sweets for tea", "food for several days", "a cake for a date", "kimono made to measure"]}, {"t": "What should we keep in mind?", "o": ["nothing special", "no white sugar", "no lactose", "no gluten", "no meat", "something else"], "free": "Date or another restriction, if it matters"}], "seasons": {"winter": {"name": "winter", "kanji": "冬", "title": "Not sure what to choose?", "intro": "Answer three questions. We will show a clear first step and prepare a ready message for Yumeko.", "q3": ["snow and a house", "tea and quiet", "the sea", "the forest", "city lights", "things with a story"], "q5": "warm and quiet", "darkTitle": "Winter in the house", "dark": ["In winter we cook hearty food, bake sweets for tea and put gift sets together with a card.", "Osechi is the Japanese New Year box with food and wishes for the year. We will agree the contents with you in advance, and New Year orders are already open.", "In spring you will find light sweets and pale fabrics for yukata here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a winter room in the house: tea, a candle and a book"}, "spring": {"name": "spring", "kanji": "春", "title": "Not sure what to choose?", "intro": "Answer three questions. We will show a clear first step and prepare a ready message for Yumeko.", "q3": ["plum and sakura", "tea and quiet", "first rain", "a garden", "the sea in the morning", "things with a story"], "q5": "bright and quiet", "darkTitle": "Spring in the house", "dark": ["In spring we make light sweets for tea, and the plum is in blossom outside the window.", "In spring you can order light cakes and a yukata in pale fabric. Winter gift sets stay in the catalogue, their prices do not change.", "In summer you will find cold sweets and summer clothing here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a spring room in the house: a window, plum and tea"}, "summer": {"name": "summer", "kanji": "夏", "title": "Not sure what to choose?", "intro": "Answer three questions. We will show a clear first step and prepare a ready message for Yumeko.", "q3": ["shade and water", "tea and quiet", "the sea", "a bamboo forest", "evening lights", "things with a story"], "q5": "cool and quiet", "darkTitle": "Summer in the house", "dark": ["In summer we make light sweets and cold tea.", "In summer you can order a yukata in pale fabric and lighter food. Winter gift sets stay in the catalogue, their prices do not change.", "In autumn you will find sweets with persimmon and warm clothing here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of a summer room in the house: green leaves outside and tea"}, "autumn": {"name": "autumn", "kanji": "秋", "title": "Not sure what to choose?", "intro": "Answer three questions. We will show a clear first step and prepare a ready message for Yumeko.", "q3": ["maple and persimmon", "tea and quiet", "mist over water", "a garden after rain", "city lights", "things with a story"], "q5": "warm and quiet", "darkTitle": "Autumn in the house", "dark": ["In autumn we cook hearty food and sweets with persimmon.", "In autumn you can order a gift set with a card and sweets for evening tea. The winter osechi box is already in the catalogue, prices unchanged.", "In winter you will find New Year sets and warm clothing here. In our Telegram channel we show what we are cooking and sewing now."], "coverAlt": "", "roomAlt": "Illustration of an autumn room in the house: maple outside and tea"}}, "q5rest": ["tasty food", "animals nearby", "conversation", "time alone"]};
 var order=['winter','spring','summer','autumn'];
 var answers={},free={},season='winter',picked=-1;
 function byDate(){var m=new Date().getMonth();return m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn';}
 function initial(){var q=new URLSearchParams(location.search).get('season');if(order.indexOf(q)>-1)return q;return byDate();}
 function el(id){return document.getElementById(id);}
-function optionsFor(i){var s=D.seasons[season];if(i===1)return s.q3;if(i===3)return [s.q5].concat(D.q5rest);return D.questions[i].o;}
+function optionsFor(i){return D.questions[i].o;}
 function answered(){return Object.keys(answers).filter(function(k){return answers[k];}).length;}
-function compute(){
- if(answered()<3)return -1;
- if(answers[2]===D.questions[2].o[0])return 1;
- var home=0;
- if(answers[3]===D.q5rest[0]||answers[3]===D.q5rest[1])home++;
- if(answers[5]&&answers[5]!==D.questions[5].o[3])home++;
- if(answers[0])home++;
- return home>=2?2:0;
-}
+function compute(){if(answered()<3)return -1;return D.questions[1].o.indexOf(answers[1]);}
 function renderQuiz(){
  var s=D.seasons[season];
  el('quizTitle').textContent=s.title;
  el('quizIntro').textContent=s.intro;
  el('quizSeasonName').textContent=s.name;
  el('quizSeasonKanji').textContent=s.kanji;
- el('guestTitle').textContent=s.guestTitle;
- el('quizSmell').textContent=s.smell;
  var wrap=el('quizQuestions');wrap.innerHTML='';
  D.questions.forEach(function(q,i){
   var div=document.createElement('div');div.className='q';
@@ -780,15 +768,8 @@ function renderQuiz(){
   wrap.appendChild(div);
  });
  picked=compute();
- var gw=el('quizGuests');gw.innerHTML='';
- s.guests.forEach(function(g,i){
-  var d=document.createElement('div');d.className='guest'+(i===picked?' picked':'');
-  var badge=document.createElement('span');badge.className='badge';badge.textContent=D.picked;d.appendChild(badge);
-  var b=document.createElement('b');b.textContent=g[0];d.appendChild(b);
-  var sp=document.createElement('span');sp.textContent=g[1];d.appendChild(sp);
-  if(D.steps&&D.steps[i]){var st=document.createElement('span');st.style.display='block';st.style.marginTop='8px';st.style.fontWeight='700';st.style.color='var(--indigo)';st.textContent=D.steps[i];d.appendChild(st);}
-  gw.appendChild(d);
- });
+ var gift=(answers[0]===D.questions[0].o[1])?' For a gift we will add a card and a small sweet gift.':'';
+ el('quizResult').textContent=picked>-1?D.steps[picked]+gift:'';
  el('quizNeed').textContent=picked>-1?'':D.need;
  var sendBtn=el('quizSend');sendBtn.textContent=picked>-1?D.send:D.sendNeed;sendBtn.setAttribute('aria-disabled',picked>-1?'false':'true');sendBtn.style.opacity=picked>-1?'1':'.55';
 }
@@ -801,24 +782,22 @@ function applySeason(next,save){
  el('roomImg').src=D.base+'book-'+season+'-room.svg';el('roomImg').alt=s.roomAlt;
  el('darkTitle').textContent=s.darkTitle;
  el('darkP1').textContent=s.dark[0];el('darkP2').textContent=s.dark[1];el('darkP3').textContent=s.dark[2];
- if(answers[1]&&s.q3.indexOf(answers[1])<0)answers[1]='';
- if(answers[3]&&optionsFor(3).indexOf(answers[3])<0)answers[3]='';
- renderQuiz();
+   renderQuiz();
  if(save){try{var u=new URL(location.href);u.searchParams.set('season',season);history.replaceState(null,'',u);}catch(_){}}
 }
 document.querySelectorAll('.seasons button').forEach(function(b){
  b.addEventListener('click',function(){applySeason(b.getAttribute('data-season'),true);});
 });
-el('quizStop').addEventListener('click',function(){renderQuiz();el('quizGuests').scrollIntoView({behavior:'smooth',block:'center'});});
+el('quizStop').addEventListener('click',function(){renderQuiz();el('quizResult').scrollIntoView({behavior:'smooth',block:'center'});});
 el('quizSend').addEventListener('click',function(e){
  e.preventDefault();
- if(picked<0){el('quizGuests').scrollIntoView({behavior:'smooth',block:'center'});return;}
+ if(picked<0){el('quizResult').scrollIntoView({behavior:'smooth',block:'center'});return;}
  var s=D.seasons[season];var lines=[D.msgHead+' ('+s.name+'):'];
  D.questions.forEach(function(q,i){
   var v=answers[i]||'';var f=(free[i]||'').trim();
   if(v||f)lines.push((i+1)+' - '+(v||'')+(f?(v?', ':'')+f:''));
  });
- if(picked>-1)lines.push(D.msgGuest+s.guests[picked][0]+'.');
+ if(picked>-1)lines.push(D.msgGuest+D.steps[picked]);
  var a=document.createElement('a');
  a.href='https://t.me/WithloveHabiba?text='+encodeURIComponent(lines.join('\n'));
  document.body.appendChild(a);a.click();a.remove();

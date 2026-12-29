@@ -675,12 +675,10 @@ footer{margin-bottom:16px}
 <div class="quiz">
 <div class="quiz-head"><div class="quiz-brand">Yujin &amp; Yumeko</div><div class="quiz-season"><span id="quizSeasonKanji">冬</span><span id="quizSeasonName" style="font-size:19px">зима</span></div></div>
 <div id="quizQuestions"></div>
-<h3 id="guestTitle" style="color:var(--season);font-size:23px;margin-top:26px">Три зимних гостя</h3>
-<p class="sub" style="margin:8px 0 0">Это небольшая игра. Ответьте на вопросы, и мы покажем, какой вкус вам ближе. Потом Yumeko поможет вам выбрать заказ.</p>
-<div class="guests" id="quizGuests"></div>
+<h3 id="resultTitle" style="color:var(--season);font-size:23px;margin-top:26px">Понятный первый шаг</h3><div id="quizResult" class="quiz-note" style="font-size:17px"></div>
 <p class="quiz-note" id="quizNeed"></p>
-<div class="quiz-actions"><button type="button" class="quiz-stop" id="quizStop">Остановиться здесь - уже достаточно</button><a class="quiz-send" id="quizSend" href="https://t.me/WithloveHabiba">Отправить ответы Yumeko</a></div>
-<p class="quiz-note" id="quizSmell"></p>
+<div class="quiz-actions"><button type="button" class="quiz-stop" id="quizStop">Показать первый шаг</button><a class="quiz-send" id="quizSend" href="https://t.me/WithloveHabiba">Отправить ответы Yumeko</a></div>
+
 <p class="quiz-note">Ответы на сайте не хранятся. Готовое сообщение вы сами отправите Yumeko.</p>
 </div>
 </section>
@@ -744,31 +742,21 @@ footer{margin-bottom:16px}
 
 <script>
 (function(){
-var D={"base": "assets/", "send": "Отправить ответы Yumeko", "sendNeed": "Ответьте на три вопроса - и гость появится", "steps": ["Первый шаг: мини-сет моти XXL за 24 BYN или набор «Зимний чай» за 49 BYN.", "Первый шаг: дегустационный сет вагаси от 24 BYN или трюфели, набор 10 штук за 60 BYN.", "Первый шаг: еда на 3 дня за 110 BYN или домашний хлеб от двух буханок."], "stop": "Остановиться здесь - уже достаточно", "picked": "Похоже, это вы", "need": "Ответьте хотя бы на три вопроса, и мы покажем, какой гость вам ближе. Можно остановиться после третьего вопроса.", "msgHead": "Здравствуйте, Yumeko. Мой сезонный опросник", "msgGuest": "Похоже, я - ", "questions": [{"t": "Ваш вкус детства?", "o": ["драники", "рис", "суп", "блины", "свой вкус"], "free": "Одна строка, если хочется"}, {"t": "Что для вас Япония?"}, {"t": "Попробуете батат, фасоль, матча, османтус?", "o": ["попробую с радостью", "осторожно", "пока нет"]}, {"t": "Как дома - это как?"}, {"t": "Что вам нельзя?", "o": ["ничего особенного", "глютен", "лактоза", "орехи", "сахар", "другое"], "free": "Если другое, напишите здесь"}, {"t": "Кто живет у вас дома? Можно не отвечать", "o": ["кот", "собака", "другие", "никто"], "free": "Имя, если хочется поделиться"}], "seasons": {"winter": {"name": "зима", "kanji": "冬", "title": "Ваш зимний вкус", "intro": "Здесь шесть коротких вопросов. Отметьте то, что вам ближе. Писать почти ничего не надо, правильных ответов нет.", "q3": ["снег и дом", "чай и тишина", "море", "лес", "огни города", "вещи с историей"], "q5": "тепло и тихо", "guestTitle": "Три зимних гостя", "smell": "Зимой у нас пахнет чаем и теплой выпечкой. Приходите такими, какие вы есть.", "guests": [["Гость у окна", "Любит тёплое, мягкое и не слишком сладкое. Важно, чтобы никто не торопил."], ["Гость с рынка", "Любит пробовать новое. Подойдут батат, сладкая фасоль и османтус."], ["Гость как дома", "Любит вкус детства и простую домашнюю еду. Разговор - только когда хочется."]], "darkTitle": "Сейчас в доме зима", "dark": ["Зимой мы готовим сытную еду, печём сладости к чаю и собираем подарочные наборы с открыткой.", "О-сэти - это японская новогодняя коробка с едой и пожеланиями на год. Состав мы обсудим с вами заранее, заказы к Новому году мы уже принимаем.", "Весной здесь появятся лёгкие сладости и светлые ткани для юкаты. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация зимней комнаты дома: чай, свеча и книга"}, "spring": {"name": "весна", "kanji": "春", "title": "Ваш весенний вкус", "intro": "Здесь шесть коротких вопросов. Отметьте то, что вам ближе. Писать почти ничего не надо.", "q3": ["слива и сакура", "чай и тишина", "первый дождь", "сад", "море утром", "вещи с историей"], "q5": "светло и тихо", "guestTitle": "Три весенних гостя", "smell": "Весной у нас пахнет чаем и цветами. Приходите такими, какие вы есть.", "guests": [["Гость под сливой", "Любит нежное, свежее и лёгкое. Нравятся тишина и спокойный вкус без лишней сладости."], ["Гость первого дождя", "Любопытный, но осторожный. Новый вкус пробуется понемногу, торопить нельзя."], ["Гость как дома", "Любит вкус детства и простую домашнюю еду. Разговор - только когда хочется."]], "darkTitle": "Сейчас в доме весна", "dark": ["Весной мы готовим лёгкие сладости к чаю, а за окном цветет слива.", "Весной можно заказать лёгкие торты и юкату из светлой ткани. Зимние подарочные наборы остаются в каталоге, цены на них не меняются.", "Летом здесь появятся холодные сладости и летняя одежда. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация весенней комнаты дома: окно, слива и чай"}, "summer": {"name": "лето", "kanji": "夏", "title": "Ваш летний вкус", "intro": "Здесь шесть коротких вопросов. Отметьте то, что вам ближе. Писать почти ничего не надо.", "q3": ["тень и вода", "чай и тишина", "море", "бамбуковый лес", "вечерние огни", "вещи с историей"], "q5": "прохладно и тихо", "guestTitle": "Три летних гостя", "smell": "Летом у нас прохладно и пахнет зеленью. Приходите такими, какие вы есть.", "guests": [["Гость в тени", "Любит лёгкое, освежающее и не слишком сладкое. Нравится, когда прохладно и никто не торопит."], ["Гость у воды", "Любит пробовать новое. Подойдут матча, батат и османтус."], ["Гость как дома", "Любит вкус детства и простую домашнюю еду. Разговор - только когда хочется."]], "darkTitle": "Сейчас в доме лето", "dark": ["Летом мы готовим лёгкие сладости и холодный чай.", "Летом можно заказать юкату из светлой ткани и еду полегче. Зимние подарочные наборы остаются в каталоге, цены на них не меняются.", "Осенью здесь появятся сладости с хурмой и теплая одежда. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация летней комнаты дома: зелень за окном и чай"}, "autumn": {"name": "осень", "kanji": "秋", "title": "Ваш осенний вкус", "intro": "Здесь шесть коротких вопросов. Отметьте то, что вам ближе. Писать почти ничего не надо.", "q3": ["клен и хурма", "чай и тишина", "туман над водой", "сад после дождя", "огни города", "вещи с историей"], "q5": "тепло и тихо", "guestTitle": "Три осенних гостя", "smell": "Осенью у нас пахнет чаем и хурмой. Приходите такими, какие вы есть.", "guests": [["Гость у клена", "Любит тёплое и согревающее. Нравятся уют, свет в окне и спокойный разговор."], ["Гость с урожаем", "Любит пробовать новое. Подойдут батат, сладкая фасоль и османтус."], ["Гость как дома", "Любит вкус детства и простую домашнюю еду. Разговор - только когда хочется."]], "darkTitle": "Сейчас в доме осень", "dark": ["Осенью мы готовим сытную еду и сладости с хурмой.", "Осенью можно заказать подарочный набор с открыткой и сладости к вечернему чаю. Зимняя коробка о-сэти уже есть в каталоге, цены прежние.", "Зимой здесь появятся новогодние наборы и теплая одежда. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация осенней комнаты дома: клен за окном и чай"}}, "q5rest": ["вкусная еда", "животные рядом", "разговоры", "побыть одному"]};
+var D={"base": "assets/", "send": "Отправить ответы Yumeko", "sendNeed": "Ответьте на три вопроса", "steps": ["Первый шаг: мини-сет моти из 2 штук за 24 BYN при самовывозе или сладкая неделя за 50 BYN.", "Первый шаг: пробная еда на 3 дня за 110 BYN или неделя за 250 BYN. Меню соберем под ваши вкусы.", "Первый шаг: миди-бенто за 85 BYN или торт без мастики к вашей дате.", "Первый шаг: легкое летнее кимоно юката от 400 BYN или накидка хаори от 380 BYN за работу без ткани."], "stop": "Показать первый шаг", "picked": "Похоже, это вы", "need": "Ответьте на все три вопроса, и здесь появится понятный первый шаг.", "msgHead": "Здравствуйте, Yumeko. Помогите выбрать заказ", "msgGuest": "Первый шаг с сайта: ", "questions": [{"t": "Для кого выбираете?", "o": ["для себя", "в подарок", "для семьи"]}, {"t": "Что ближе?", "o": ["сладкое к чаю", "еда на несколько дней", "торт к дате", "кимоно по меркам"]}, {"t": "Что важно учесть?", "o": ["ничего особенного", "без белого сахара", "без лактозы", "без глютена", "без мяса", "другое"], "free": "Дата или другое ограничение, если важно"}], "seasons": {"winter": {"name": "зима", "kanji": "冬", "title": "Не знаете, что выбрать?", "intro": "Ответьте на три вопроса. Мы покажем понятный первый шаг и соберем готовое сообщение для Yumeko.", "q3": ["снег и дом", "чай и тишина", "море", "лес", "огни города", "вещи с историей"], "q5": "тепло и тихо", "darkTitle": "Сейчас в доме зима", "dark": ["Зимой мы готовим сытную еду, печём сладости к чаю и собираем подарочные наборы с открыткой.", "О-сэти - это японская новогодняя коробка с едой и пожеланиями на год. Состав мы обсудим с вами заранее, заказы к Новому году мы уже принимаем.", "Весной здесь появятся лёгкие сладости и светлые ткани для юкаты. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация зимней комнаты дома: чай, свеча и книга"}, "spring": {"name": "весна", "kanji": "春", "title": "Не знаете, что выбрать?", "intro": "Ответьте на три вопроса. Мы покажем понятный первый шаг и соберем готовое сообщение для Yumeko.", "q3": ["слива и сакура", "чай и тишина", "первый дождь", "сад", "море утром", "вещи с историей"], "q5": "светло и тихо", "darkTitle": "Сейчас в доме весна", "dark": ["Весной мы готовим лёгкие сладости к чаю, а за окном цветет слива.", "Весной можно заказать лёгкие торты и юкату из светлой ткани. Зимние подарочные наборы остаются в каталоге, цены на них не меняются.", "Летом здесь появятся холодные сладости и летняя одежда. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация весенней комнаты дома: окно, слива и чай"}, "summer": {"name": "лето", "kanji": "夏", "title": "Не знаете, что выбрать?", "intro": "Ответьте на три вопроса. Мы покажем понятный первый шаг и соберем готовое сообщение для Yumeko.", "q3": ["тень и вода", "чай и тишина", "море", "бамбуковый лес", "вечерние огни", "вещи с историей"], "q5": "прохладно и тихо", "darkTitle": "Сейчас в доме лето", "dark": ["Летом мы готовим лёгкие сладости и холодный чай.", "Летом можно заказать юкату из светлой ткани и еду полегче. Зимние подарочные наборы остаются в каталоге, цены на них не меняются.", "Осенью здесь появятся сладости с хурмой и теплая одежда. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация летней комнаты дома: зелень за окном и чай"}, "autumn": {"name": "осень", "kanji": "秋", "title": "Не знаете, что выбрать?", "intro": "Ответьте на три вопроса. Мы покажем понятный первый шаг и соберем готовое сообщение для Yumeko.", "q3": ["клен и хурма", "чай и тишина", "туман над водой", "сад после дождя", "огни города", "вещи с историей"], "q5": "тепло и тихо", "darkTitle": "Сейчас в доме осень", "dark": ["Осенью мы готовим сытную еду и сладости с хурмой.", "Осенью можно заказать подарочный набор с открыткой и сладости к вечернему чаю. Зимняя коробка о-сэти уже есть в каталоге, цены прежние.", "Зимой здесь появятся новогодние наборы и теплая одежда. В канале дома - что готовится и шьётся сейчас, сезонные наборы первыми и тихие окна, когда кухня свободна для заказа."], "coverAlt": "", "roomAlt": "Иллюстрация осенней комнаты дома: клен за окном и чай"}}, "q5rest": ["вкусная еда", "животные рядом", "разговоры", "побыть одному"]};
 var order=['winter','spring','summer','autumn'];
 var answers={},free={},season='winter',picked=-1;
 function byDate(){var m=new Date().getMonth();return m<2||m===11?'winter':m<5?'spring':m<8?'summer':'autumn';}
 function initial(){var q=new URLSearchParams(location.search).get('season');if(order.indexOf(q)>-1)return q;return byDate();}
 function el(id){return document.getElementById(id);}
-function optionsFor(i){var s=D.seasons[season];if(i===1)return s.q3;if(i===3)return [s.q5].concat(D.q5rest);return D.questions[i].o;}
+function optionsFor(i){return D.questions[i].o;}
 function answered(){return Object.keys(answers).filter(function(k){return answers[k];}).length;}
-function compute(){
- if(answered()<3)return -1;
- if(answers[2]===D.questions[2].o[0])return 1;
- var home=0;
- if(answers[3]===D.q5rest[0]||answers[3]===D.q5rest[1])home++;
- if(answers[5]&&answers[5]!==D.questions[5].o[3])home++;
- if(answers[0])home++;
- return home>=2?2:0;
-}
+function compute(){if(answered()<3)return -1;return D.questions[1].o.indexOf(answers[1]);}
 function renderQuiz(){
  var s=D.seasons[season];
  el('quizTitle').textContent=s.title;
  el('quizIntro').textContent=s.intro;
  el('quizSeasonName').textContent=s.name;
  el('quizSeasonKanji').textContent=s.kanji;
- el('guestTitle').textContent=s.guestTitle;
- el('quizSmell').textContent=s.smell;
  var wrap=el('quizQuestions');wrap.innerHTML='';
  D.questions.forEach(function(q,i){
   var div=document.createElement('div');div.className='q';
@@ -788,15 +776,8 @@ function renderQuiz(){
   wrap.appendChild(div);
  });
  picked=compute();
- var gw=el('quizGuests');gw.innerHTML='';
- s.guests.forEach(function(g,i){
-  var d=document.createElement('div');d.className='guest'+(i===picked?' picked':'');
-  var badge=document.createElement('span');badge.className='badge';badge.textContent=D.picked;d.appendChild(badge);
-  var b=document.createElement('b');b.textContent=g[0];d.appendChild(b);
-  var sp=document.createElement('span');sp.textContent=g[1];d.appendChild(sp);
-  if(D.steps&&D.steps[i]){var st=document.createElement('span');st.style.display='block';st.style.marginTop='8px';st.style.fontWeight='700';st.style.color='var(--indigo)';st.textContent=D.steps[i];d.appendChild(st);}
-  gw.appendChild(d);
- });
+ var gift=(answers[0]===D.questions[0].o[1])?' Для подарка добавим открытку и маленький сладкий подарок.':'';
+ el('quizResult').textContent=picked>-1?D.steps[picked]+gift:'';
  el('quizNeed').textContent=picked>-1?'':D.need;
  var sendBtn=el('quizSend');sendBtn.textContent=picked>-1?D.send:D.sendNeed;sendBtn.setAttribute('aria-disabled',picked>-1?'false':'true');sendBtn.style.opacity=picked>-1?'1':'.55';
 }
@@ -809,24 +790,22 @@ function applySeason(next,save){
  el('roomImg').src=D.base+'book-'+season+'-room.svg';el('roomImg').alt=s.roomAlt;
  el('darkTitle').textContent=s.darkTitle;
  el('darkP1').textContent=s.dark[0];el('darkP2').textContent=s.dark[1];el('darkP3').textContent=s.dark[2];
- if(answers[1]&&s.q3.indexOf(answers[1])<0)answers[1]='';
- if(answers[3]&&optionsFor(3).indexOf(answers[3])<0)answers[3]='';
- renderQuiz();
+   renderQuiz();
  if(save){try{var u=new URL(location.href);u.searchParams.set('season',season);history.replaceState(null,'',u);}catch(_){}}
 }
 document.querySelectorAll('.seasons button').forEach(function(b){
  b.addEventListener('click',function(){applySeason(b.getAttribute('data-season'),true);});
 });
-el('quizStop').addEventListener('click',function(){renderQuiz();el('quizGuests').scrollIntoView({behavior:'smooth',block:'center'});});
+el('quizStop').addEventListener('click',function(){renderQuiz();el('quizResult').scrollIntoView({behavior:'smooth',block:'center'});});
 el('quizSend').addEventListener('click',function(e){
  e.preventDefault();
- if(picked<0){el('quizGuests').scrollIntoView({behavior:'smooth',block:'center'});return;}
+ if(picked<0){el('quizResult').scrollIntoView({behavior:'smooth',block:'center'});return;}
  var s=D.seasons[season];var lines=[D.msgHead+' ('+s.name+'):'];
  D.questions.forEach(function(q,i){
   var v=answers[i]||'';var f=(free[i]||'').trim();
   if(v||f)lines.push((i+1)+' - '+(v||'')+(f?(v?', ':'')+f:''));
  });
- if(picked>-1)lines.push(D.msgGuest+s.guests[picked][0]+'.');
+ if(picked>-1)lines.push(D.msgGuest+D.steps[picked]);
  var a=document.createElement('a');
  a.href='https://t.me/WithloveHabiba?text='+encodeURIComponent(lines.join('\n'));
  document.body.appendChild(a);a.click();a.remove();
